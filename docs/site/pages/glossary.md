@@ -31,7 +31,7 @@ The state's main aid program for public schools. It is the largest part of Brook
 [[state aid]].
 
 ### Cropper-McKibben
-The demographers who prepared the School Department's 2023 enrollment forecast. Their forecast
+The demographers who prepared a 2023 enrollment forecast for the School Department. Their forecast
 has enrollment rising again to about 7,400 by FY2034. See [the three forecasts compared](@topic-enrollment).
 
 ### Debt exclusion

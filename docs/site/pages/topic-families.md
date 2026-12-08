@@ -18,7 +18,7 @@ updated: 2026-10-16
 ---
 
 The base case assumes Brookline keeps drawing young families at about its recent rate. The
-School Department's forecast expects more births, about 600 a year against the
+Cropper-McKibben forecast expects more births, about 600 a year against the
 {{fact:ind_births}} counted in {{fact:ind_births_year}}. If births stay near the counted level,
 its FY2034 kindergarten would need about {{fact:cm_kpb_fy2034}} kindergartners for every birth,
 more than Newton or Belmont draw today. This page looks at why towns differ in how many families

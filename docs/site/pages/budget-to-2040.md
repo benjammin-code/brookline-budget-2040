@@ -57,7 +57,7 @@ design and the school budget:
   school staff fall about half as fast, as they did from FY2019 to FY2025. Holding staff at the
   FY2027 level instead would cost {{fact:fy40_staff_keep_abs}} a year by FY2040, and letting
   enrollment-linked positions follow enrollment fully would add {{fact:fy40_staff_follow_abs}}. If
-  enrollment instead rebounds as the School Department's forecast projects and staff follow it up,
+  enrollment instead rebounds as Cropper-McKibben's forecast projects and staff follow it up,
   FY2040 worsens by {{fact:fy40_enroll_cm_staff_abs}}.
 - **What the health plan costs**, which Brookline controls only through its share of the premium
   and its plan design: 6.5% a year instead of 8% from FY2030 improves FY2040 by

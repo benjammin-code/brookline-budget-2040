@@ -1,0 +1,111 @@
+Mortality scale on MA 2019 life tables: 0.634 (unscaled 2020-25 deaths would be 2729)
+Their child migration vs the 2010s pattern (multipliers): births->0-4 1.068, 0-4->5-9 1.118, 5-9->10-14 0.903
+Birth-rate level: theirs 0.957, actual 2020-24 0.757 (21% lower). Implied TFR on the peer pattern: 1.15 vs 0.91
+
+Population, total and by age
+                                                          2020    2025    2030    2035
+  Cropper-McKibben, total                                63190   65630   68430   70920
+  A their births, 2010s migration                        63191   66146   68664   71680
+  B their births, their child migration (replication)    63191   66312   69119   71915
+  C actual births, their child migration                 63191   65633   67518   69276
+  D actual births, 2010s migration                       63191   65509   67237   69311
+  E actual births, arrivals partly a count               63191   65587   67556   69890
+  F actual births, arrivals a fixed count                63191   65752   68070   70679
+  Cropper-McKibben, 0-4                                   3080    3230    3450    3440
+  A their births, 2010s migration, 0-4                    3063    3042    3187    3249
+  B their births, their child migration (repli, 0-4       3063    3248    3403    3469
+  C actual births, their child migration, 0-4             3063    2569    2533    2543
+  D actual births, 2010s migration, 0-4                   3063    2406    2373    2384
+  E actual births, arrivals partly a count, 0-4           3063    2496    2467    2476
+  F actual births, arrivals a fixed count, 0-4            3063    2666    2646    2653
+  Cropper-McKibben, 5-9                                   3460    3320    3490    3660
+  A their births, 2010s migration, 5-9                    3428    2951    2931    3071
+  B their births, their child migration (repli, 5-9       3428    3301    3500    3667
+  C actual births, their child migration, 5-9             3428    3301    2768    2730
+  D actual births, 2010s migration, 5-9                   3428    2951    2318    2287
+  E actual births, arrivals partly a count, 5-9           3428    3011    2524    2499
+  F actual births, arrivals a fixed count, 5-9            3428    3118    2870    2858
+  Cropper-McKibben, 10-14                                 3640    3610    3520    3710
+  A their births, 2010s migration, 10-14                  3626    4021    3462    3438
+  B their births, their child migration (repli, 10-14     3626    3632    3498    3709
+  C actual births, their child migration, 10-14           3626    3632    3498    2933
+  D actual births, 2010s migration, 10-14                 3626    4021    3462    2719
+  E actual births, arrivals partly a count, 10-14         3626    3950    3548    3069
+  F actual births, arrivals a fixed count, 10-14          3626    3836    3642    3487
+
+Components per five years (births / deaths / net migration)
+  Cropper-McKibben                                      2940  1730  1230    3080  1830  1540    3140  1980  1310
+  A their births, 2010s migration                       2940  1730  1745    3080  1983  1421    3140  2204  2080
+  B their births, their child migration (replication)   2940  1730  1911    3080  1983  1710    3140  2203  1859
+  C actual births, their child migration                2325  1728  1845    2293  1980  1572    2302  2201  1657
+  D actual births, 2010s migration                      2325  1728  1722    2293  1981  1415    2304  2201  1972
+  E actual births, arrivals partly a count              2325  1728  1800    2293  1981  1656    2303  2201  2231
+  F actual births, arrivals a fixed count               2325  1728  1964    2293  1981  2005    2303  2201  2507
+
+Backtest, kindergarten and grade 1 (fall 2024-2026) from each population x their ratios
+  FY2025  actual 473/470   theirs 502/473   B 499/470   C 499/470   D 457/430   E 464/437   F 477/449
+  FY2026  actual 453/491   theirs 497/505   B 494/502   C 494/502   D 442/449   E 451/458   F 467/474
+  FY2027  actual 410/468   theirs 507/496   B 505/494   C 483/472   D 427/418   E 440/431   F 464/454
+
+K-8 enrollment by run
+  FY    1 replication             2 start from fall 2026    3 actual births           4 2010s child migration   5 recent grade ratios     6 arrivals partly a count 7 arrivals a fixed count  Cropper-McKibben          actual                    
+  2025  4575                                                                                                                                                                                  4581                      4583                      
+  2026  4602                                                                                                                                                                                  4611                      4564                      
+  2027  4578                      4436                      4436                      4436                      4436                      4436                      4436                      4588                      4436                      
+  2028  4625                      4577                      4488                      4370                      4386                      4427                      4497                      4635                                                
+  2029  4649                      4623                      4444                      4260                      4285                      4359                      4482                      4659                                                
+  2030  4676                      4644                      4351                      4097                      4130                      4247                      4434                      4684                                                
+  2031  4727                      4736                      4304                      3975                      4013                      4177                      4427                      4733                                                
+  2032  4823                      4800                      4233                      3827                      3863                      4076                      4390                      4827                                                
+  2033  4955                      4902                      4192                      3710                      3756                      4014                      4384                      4955                                                
+  2034  5080                      5051                      4185                      3623                      3656                      3959                      4380                      5075                                                
+  2035  5192                      5192                      4163                      3523                      3558                      3907                      4376                                                                          
+
+High school (9-12) by run
+  2028  1995                      2079                      2079                      2079                      2092                      2093                      2095                      1995                      
+  2030  2110                      2111                      2111                      2111                      2138                      2137                      2136                      2110                      
+  2032  2162                      2134                      2134                      2134                      2133                      2132                      2131                      2162                      
+  2034  2107                      2103                      2103                      2103                      2049                      2063                      2083                      2113                      
+
+Grade-to-grade ratios: theirs FY2028 / FY2033 vs actual average FY2023-27
+  1->2  1.014 / 1.022   1.020
+  2->3  1.000 / 1.007   1.012
+  3->4  1.013 / 1.021   1.011
+  4->5  1.014 / 1.026   0.996
+  5->6  0.979 / 0.991   0.982
+  6->7  1.024 / 1.031   0.998
+  7->8  0.996 / 1.004   0.999
+  8->9  0.986 / 0.986   1.019
+  9->10  1.033 / 1.035   1.019
+  10->11  0.989 / 0.989   1.004
+  11->12  1.008 / 1.009   1.001
+
+Summer flows, grades K-7 -> 1-8 (DESE attrition x October 1 counts); arrivals = this October's grade
+  minus the part of last year's grade below that stayed
+  fall   enrolled  departures  arrivals   dep%   arr%
+  2009     3912        306        271    7.8    6.9
+  2010     4078        354        374    8.7    9.2
+  2011     4195        346        374    8.2    8.9
+  2012     4400        379        380    8.6    8.6
+  2013     4621        375        350    8.1    7.6
+  2014     4734        422        356    8.9    7.5
+  2015     4846        451        437    9.3    9.0
+  2016     4958        496        393   10.0    7.9
+  2017     4906        447        413    9.1    8.4
+  2018     4913        387        374    7.9    7.6
+  2019     4958        509        393   10.3    7.9
+  2020     4881        792        126   16.2    2.6
+  2021     4148        414        351   10.0    8.5
+  2022     4073        353        487    8.7   12.0
+  2023     4153        367        353    8.8    8.5
+  2024     4099        377        388    9.2    9.5
+  2025     4110        326        327    7.9    8.0
+  2010-19 average: enrolled 4661, departures 417, arrivals 384; 2023-25: 4121, 356, 356
+  Arrivals elasticity to enrolled (0 = a fixed count, 1 = a rate): 0.63. Departures over five years: 37.4%
+  Grades 1-12 from DESE, 2010-19 vs 2023-25:
+    enrolled 6561 -> 6246 (-5%), departures 532 -> 453 (-15%), arrivals 502 -> 480 (-4%)
+K per child 5-9: theirs 0.150-0.169; ours on run D 0.152. Grade 1: theirs 0.141-0.161; ours 0.163
+
+Families moving in, the budget forecast's setting nearest each run (PK-12 gain over run 5, FY2028-35)
+  6 arrivals partly a count: best fit 0.76 point a year; the forecast uses 0.75, at most 37 students off a year
+  7 arrivals a fixed count: best fit 1.80 point a year; the forecast uses 1.75, at most 63 students off a year

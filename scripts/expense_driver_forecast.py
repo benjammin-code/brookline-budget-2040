@@ -168,7 +168,7 @@ ACTUAL_OCT_2025 = 6949  # PSB October 1, 2025 (brookline.news report; FY2026)
 # count (6,889: BEEP 252 + K-8 4,458 + BHS 2,177) on 2026-10-27.
 ACTUAL_OCT_2026 = 6833
 # Cropper-McKibben 2023 forecast, PK-12, school years 2026-27 to 2033-34
-# (FY2027-FY2034): the projection the School Department plans with
+# (FY2027-FY2034): Cropper-McKibben's 2023 study for the School Department
 # (FY27-29 PSB budget summary, Table 7; override slides p.14). It bottoms out in
 # 2027-28 and rises toward pre-pandemic levels. Its misses so far: -0.6%
 # (2024-25), -0.3% (2025-26), +1.2% (2026-27 October 1 count).
@@ -396,6 +396,13 @@ def load():
 
 
 MIGRATION_FROM = 2027   # families moving in, the lever: compounds from the FY2027 count on
+# Families moving in, as the setting nearest the cohort model's arrivals runs (fit checked in
+# cohort_component_model.py against output/cohort_model_enrollment.csv, FY2028-35, within 0.1 point;
+# the sensitivity list repeats them as literals, and the assert below keeps the two in step):
+MIGRATION_MEASURED = 0.0075      # run 6: arrivals fall about 0.63 as fast as enrollment (DESE, 2010-19 vs 2023-25)
+MIGRATION_FIXED_COUNT = 0.0175   # run 7: the same number arriving every year
+assert "dict(migration=%s)" % MIGRATION_MEASURED in open(__file__).read() \
+    and "dict(migration=%s)" % MIGRATION_FIXED_COUNT in open(__file__).read(), "sensitivity list out of step"
 
 
 def nesdec_grades():
@@ -473,14 +480,22 @@ def run(a, data, growth_frame):
     chca_on = 0.0 if a.get("chca", "approved") == "in_trend" else 1.0
     Y0 = ANCHOR_YEAR
 
-    ip = lambda rate, rates=None: index_path(rate, first_growth_year=Y0 + 1, rates=rates)
-    W = ip(a["pay"])
-    Wdep = ip(a["pay"] + a.get("dept_pay_adj", 0.0))
-    Wps = ip(a["pay"] + a.get("dept_pay_adj", 0.0) + a["pay_ps_premium"])
-    Wsch = ip(a["pay"] + a["school_pay_drift"])
-    C = ip(a["cpi"])
-    Cnp = ip(a["cpi"] + a["sch_np_extra"])
-    prem = ip(a["premium_long"], rates={2028: a["premium_near"], 2029: a["premium_near"]})
+    # Optional year-by-year deviations from each rate (articles/resilience, 2026-11-05): a["devs"] maps
+    # "pay", "cpi" and "premium" to {fiscal year: deviation}. Absent, every path is exactly as before.
+    devs = a.get("devs") or {}
+
+    def ip(rate, rates=None, dev=None):
+        if dev:
+            rates = {y: (rates.get(y, rate) if rates else rate) + dev.get(y, 0.0) for y in YEARS}
+        return index_path(rate, first_growth_year=Y0 + 1, rates=rates)
+    dpay, dcpi = devs.get("pay"), devs.get("cpi")
+    W = ip(a["pay"], dev=dpay)
+    Wdep = ip(a["pay"] + a.get("dept_pay_adj", 0.0), dev=dpay)
+    Wps = ip(a["pay"] + a.get("dept_pay_adj", 0.0) + a["pay_ps_premium"], dev=dpay)
+    Wsch = ip(a["pay"] + a["school_pay_drift"], dev=dpay)
+    C = ip(a["cpi"], dev=dcpi)
+    Cnp = ip(a["cpi"] + a["sch_np_extra"], dev=dcpi)
+    prem = ip(a["premium_long"], rates={2028: a["premium_near"], 2029: a["premium_near"]}, dev=devs.get("premium"))
     w25 = (1 + a["pay"]) ** (Y0 - 2025)   # FY2025-dollar inputs to FY2027
     ps25 = (1 + a["pay"] + a.get("dept_pay_adj", 0.0) + a["pay_ps_premium"]) ** (Y0 - 2025)
 
@@ -549,12 +564,19 @@ def run(a, data, growth_frame):
     # added only once total enrollment is back above FY2027 (Ben's choice of capacity
     # level, 2026-10-06; FY2027 K-8 classes already had ~945 seats open at the School
     # Committee's class-size guidelines, AdvCom Schools write-up, April 2026).
+    # Seats students from growth can fill without a new section, "half" mode: half the decline's seats
+    # (staff cover the other half) plus a["open_seats"], seats open in today's sections (articles/
+    # resilience, 2026-11-05: Ben's tiers, about $7,760 a student into an existing section, the staffed
+    # cost only once a new section is needed). Rising enrollment uses up today's open seats first.
+    # Absent, open_seats is 0 and this is the earlier fill rule exactly.
+    o0 = a.get("open_seats", 0.0)
+    room_half = {y: 0.5 * max(e0 - enroll[y], 0) + max(o0 - max(enroll[y] - e0, 0), 0) for y in YEARS}
     if a.get("fill_capacity") and a["ratio_mode"] == "keep":
         staff_var = {y: staff0 + max(E[y] - e0, 0) / ratio0 for y in YEARS}
     elif a.get("fill_capacity") and a["ratio_mode"] == "half":
         staff_var = {y: staff0 + (0.5 / SCHOOL_VARIABLE_SHARE) * min(enroll[y] - e0, 0) / ratio0
                      + max(enroll[y] - e0, 0) / ratio0
-                     + max(extra[y] - 0.5 * max(e0 - enroll[y], 0), 0) / ratio0 for y in YEARS}
+                     + max(extra[y] - room_half[y], 0) / ratio0 for y in YEARS}
     elif a["ratio_mode"] == "half":
         # half as fast on the way down only; a rise is staffed as "hold" does (2026-10-14: the
         # FY2019-25 evidence is about a decline, and FY2011-19 staff rose faster than students)
@@ -569,7 +591,7 @@ def run(a, data, growth_frame):
     if a.get("fill_capacity") and a["ratio_mode"] == "keep":
         unstaffed = {y: max(min(extra[y], e0 - enroll[y]), 0.0) for y in YEARS}
     elif a.get("fill_capacity") and a["ratio_mode"] == "half":
-        unstaffed = {y: min(extra[y], 0.5 * max(e0 - enroll[y], 0.0)) for y in YEARS}
+        unstaffed = {y: min(extra[y], room_half[y]) for y in YEARS}
     else:
         unstaffed = {y: 0.0 for y in YEARS}
     fill_add = FILL_SEAT_COST_FY27 - A.SCHOOLS * (1 - SCHOOL_PERSONNEL_SHARE) * SCHOOL_VARIABLE_SHARE / e0
@@ -988,6 +1010,13 @@ def main():
         ("Families moving in: each class 0.35 point a year larger, the rate since COVID (base: NESDEC's rate)", dict(migration=0.0035)),
         ("Families moving in: each class 1 point a year larger (base: NESDEC's rate)", dict(migration=0.01)),
         ("Families moving in: each class 0.5 point a year smaller (base: NESDEC's rate)", dict(migration=-0.005)),
+        # 2026-11-09: arrivals as the state's summer counts show them (cohort_component_model.py run 6:
+        # departures a share of each class, arrivals falling about 0.63 as fast as enrollment), and as a
+        # fixed number (run 7), each expressed as the nearest Explorer setting; that script checks the fit
+        # against MIGRATION_MEASURED and MIGRATION_FIXED_COUNT (literals here: export_dashboard_data.py evals them).
+
+        ("Families moving in at the measured pace: each class 0.75 point a year larger (base: NESDEC's rate)", dict(migration=0.0075)),
+        ("Families moving in, the same number every year: each class 1.75 points a year larger (base: NESDEC's rate)", dict(migration=0.0175)),
         ("Cropper-McKibben enrollment, staff follow it", dict(enroll_mode="cm", ratio_mode="hold")),
         ("School pay at PSB's forecast, about 5%/yr (base 3.7%)", dict(school_pay_drift=0.02)),
         ("School and Public Safety pay held to the 3.0% Town target (base 3.7% and 3.5%)", dict(school_pay_drift=0.0, pay_ps_premium=0.0)),

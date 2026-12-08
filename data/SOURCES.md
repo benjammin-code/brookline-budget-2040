@@ -586,6 +586,7 @@ not republished. Its project names and statuses come from the Town's public page
 Table 1.1 (Chapter 40B approvals 2014–2023) for how earlier approvals turned out.
 
 
+
 ## School seats map sources (October 2026)
 
 Used by `school-seats-map/` (private working map; method in `school-seats-map/METHODOLOGY.md`):
@@ -1221,3 +1222,300 @@ All from https://www.brooklinema.gov (fetched through Chrome; the site returns 4
 - BEU successor-contract bargaining documents, downloaded 2026-11-01, in `data/psb_budget/`:
   - BEU "Salary and Wage Proposal" presentation (Unit A, Unit B, para schedules; posted by Brookline.News with its June 24, 2026 article https://brookline.news/as-educator-contract-talks-continue-town-tries-to-take-on-healthcare-costs/): https://brookline.news/wp-content/uploads/2026/06/BEU-Salary-and-Wage-Presenation-REVISED.pptx.pdf → `BEU_salary_wage_proposal_2026-06.pdf`. The union's proposal, not an agreement.
   - From the School Committee's bargaining page https://www.psbma.org/district/school-committee/collective-bargaining (via https://www.psbma.org/fs/resource-manager/view/<id>): press release Oct. 30, 2026 (a68fb38c-562e-49e1-82ec-674c3bd991c8) → `SC_bargaining_press_release_2026-10-30.pdf`; primer (182e3911-e480-4dea-953d-ef1fa91c9354) → `SC_collective_bargaining_primer_2026.pdf`; Message No. 1, Jan. 12, 2026 (3b77d73d-8fd3-47fa-89bb-053100d35a39) → `SC_bargaining_message1_2026-01-12.pdf`. The School Committee's own wage proposals are not posted as documents; they exist only in the session recordings on that page.
+
+## Cohort-component model inputs (added 2026-11-03)
+
+Used by `scripts/cohort_component_model.py`.
+- `data/demographics/life_tables/MA_2019_male.xlsx`, `MA_2019_female.xlsx`: NCHS, U.S. State Life Tables, 2019
+  (NVSR vol. 70 no. 18), Massachusetts tables 2 and 3. Downloaded 2026-11-03:
+  https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Publications/NVSR/70-18/MA2.xlsx and .../MA3.xlsx
+  (2019 chosen over the 2020 tables in 71-02, which carry COVID mortality).
+- `data/demographics/acs5yr/ma_towns_b13016_2024.csv`: ACS 2020-2024 5-year table-based summary file, table B13016
+  (women 15 to 50 years who had a birth in the past 12 months, by age), Massachusetts county subdivisions
+  (GEO_ID 0600000US25...). Downloaded 2026-11-03 (national file, filtered and deleted):
+  https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/acsdt5y2024-b13016.dat
+- Deaths, 337 in 2024: Town Clerk, Vital Statistics, `data/Brookline_2024_Annual_Town_Report.pdf`.
+- `data/dese_enrollment/attrition_brookline.csv`: DESE "Student Attrition", Brookline district, by grade and
+  student group, school years 2010-2026 (the share of students enrolled at the end of one year, by grade, who
+  are not enrolled in the district on October 1 of the next; includes moves to private schools). Education-to-Career
+  data hub, dataset 4as3-w39x. Downloaded 2026-11-09:
+  https://educationtocareer.data.mass.gov/resource/4as3-w39x.csv?$limit=5000&$where=dist_code='00460000' AND org_type='District'
+- `data/dese_enrollment/district_grade_enrollment.csv`: DESE October 1 enrollment by district and grade, every
+  Massachusetts district, school years 1992-2026, same hub, dataset t8td-gens (org_type=District). Summer
+  arrivals are derived from it and the attrition file: this October's grade minus the part of last year's grade
+  below that stayed.
+- Summer withdrawals and new students, 2023/24 to 2026/27: PSB Enrollment Reports to the School Committee,
+  November 6, 2025 (`data/School Committee minutes 2025-11-06 (PSB Enrollment Report).pdf`) and October 28, 2026
+  (`data/psb_enrollment/Oct 2026 PSB enrollment data.pdf`).
+
+## Open space plans (downloaded 2026-11-04 through Chrome; brooklinema.gov returns 403 to scripts)
+
+Saved in `data/open_space/` with `pdftotext -layout` extractions. Findings in `notes/open_space_75_acres.md`.
+- `brookline_parks_strategic_master_plan_2020.pdf` (272 pp.): 2020 Parks, Open Space, and Recreation Strategic Master Plan Update, https://www.brooklinema.gov/DocumentCenter/View/23568/Parks-Open-Space-and-Recreation-Strategic-Master-Plan-2020 (linked from https://www.brooklinema.gov/2025/Publications). Source of the "73 - 105 additional acres" target (p. 103) and "73.76 acres over the next ten years" (p. 101).
+- `brookline_athletic_fields_master_plan_2020.pdf` (230 pp.): 2020 Athletic Fields Needs Assessment and Master Plan, November 2020, https://www.brooklinema.gov/DocumentCenter/View/23572/Fields-Assessment-2020
+- `brookline_osrp_2025_final.pdf` (367 pp.; not backed up, re-download through a browser if lost; `brookline_osrp_2025_final.txt` is backed up): Open Space and Recreation Plan 2025, Conservation Commission, https://www.brooklinema.gov/DocumentCenter/View/60517 (page: https://www.brooklinema.gov/664/Open-Space-Recreation-Plan; per-section PDFs also listed there). Target "36-58 additional acres" (p. 38).
+- `data/major_parcels/major_parcel_study_2018_{part1..4,appendix}.pdf`: Town of Brookline 2018 Major Parcel Study, from https://www.brooklinema.gov/1313/Strategic-Asset-Plan-Major-Parcel-Study (DocumentCenter/View/33033, 33034, 33030, 33035, 33032), downloaded through Chrome 2026-11-04. Part 4 has per-parcel restricted area (wetland buffers, easements, CRs, Art. 97) and the Town action options (ROFR bylaw, land bank, TDR).
+
+## Open space map (fetched 2026-11-04 by scripts in `open-space-map/`)
+- `data/gis/open_space_2026-11-04/massgis_openspace.geojson`: MassGIS Protected and Recreational OpenSpace (polygons),
+  https://arcgisserver.digital.mass.gov/arcgisserver/rest/services/AGOL/openspace/FeatureServer/0 , envelope query around
+  Brookline plus 0.5 mile (`fetch_open_space.py`).
+- `data/gis/open_space_2026-11-04/heat/`: USGS Landsat 8/9 Collection 2 Level-2 surface temperature (ST_B10, QA_PIXEL),
+  read from Microsoft Planetary Computer, https://planetarycomputer.microsoft.com/api/stac/v1 (collection
+  `landsat-c2-l2`, path 12 rows 30-31); dates used listed in `scenes.csv` (`fetch_heat.py`).
+- `open-space-map/site/maplibre-gl.css`: https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css
+
+## Zoning best practice for density-for-open-space (2026-11-04, subagent)
+
+Downloaded to a temporary scratch folder only (not saved in the project) and read for
+`notes/zoning_best_practice_open_space.md`:
+- Urban Institute, "How Big Upzonings Affect Housing Supply" (April 2026): https://www.urban.org/sites/default/files/2026-04/How%20Big%20Upzonings%20Affect%20Housing%20Supply.pdf
+- Urban Institute, "Influencers, Bias, and Equity in Rezoning Cases" (Nov. 2022): https://www.urban.org/sites/default/files/2022-11/Influencers,%20Bias,%20and%20Equity%20in%20Rezoning%20Cases.pdf
+- Urban Institute, "Advancing Pro-Housing Land-Use Policy at the State Level" (July 2025): https://www.urban.org/sites/default/files/2025-07/Advancing_Pro-Housing_Land-Use_Policy_at_the_State_Level.pdf
+- Urban Institute, "Land Use Reforms for Housing Supply" (Oct. 2020): https://www.urban.org/sites/default/files/2023-08/Land%20Use%20Reforms%20for%20Housing%20Supply.pdf
+- Urban Institute, "Breaking Barriers, Boosting Supply" (Sept. 2020): https://www.urban.org/sites/default/files/publication/102963/breaking-barriers-boosting-supply_0.pdf
+- Boston Indicators, "An Early Look at the MBTA Communities Permitting Pipeline" (Jan. 2026): https://www.bostonindicators.org/-/media/indicators/boston-indicators-reports/report-files/2026/mbtac_012726_v2.pdf
+- Kestelman, TOC slides, JCHS (Nov. 2025): https://www.jchs.harvard.edu/sites/default/files/media-files/2025-11/kestelman_transit-oriented_incentives_slides_jchs.pdf
+- Somerville Civic Space Design Guide to POPS (rev. Nov. 2024): https://s3.amazonaws.com/somervillema-live/s3fs-public/POPS-Civic-Space-Design-Guide_0.pdf
+- Somerville Zoning Ordinance as of 01/02/22 (third-party host): https://www.groveplace.org/wp-content/uploads/2022/07/2021-21-31-Somerville-Zoning-Ordinance.pdf
+- Somerville staff memo, 120-132 Middlesex Ave (Aug. 20, 2026): https://s3.amazonaws.com/somervillema-live/s3fs-public/2026-08/MiddlesexAve120-132_ZP26-000038_UpdatedStaffMemo_08202026.pdf
+- Seattle incentive zoning overviews: https://seattle.gov/Documents/Departments/OPCD/Vault/IncentiveZoningUpdate/IncentiveZoningOverview.pdf and https://seattle.gov/documents/Departments/OPCD/OngoingInitiatives/IncentiveZoningUpdate/OPCDIncentiveZoningUpdate-Overview.pdf
+- M.G.L. c.40A §§1A, 3A, 5, 9 and c.40R §§6, 9, 11 (HTML): https://malegislature.gov/Laws/GeneralLaws/PartI/TitleVII/Chapter40A/Section9 (and sibling URLs)
+Blocked by bot checks or 403 (not worked around): core.ac.uk copy of Dain 2019, mercatus.org/media/181261/download,
+chicago.gov NOB reports, pew.org, mass.gov, newtonma.gov, brooklinema.gov, ecode360.com.
+
+## Zoning and permitting sources (2026-11-04)
+- `data/zoning_reports/dain_2019_multifamily_zoning_greater_boston.pdf` (123 pp.): Amy Dain, "The State of Zoning for
+  Multi-Family Housing in Greater Boston," June 2019, full report, from the MMA:
+  https://www.mma.org/wp-content/uploads/2019/06/Multi-Family_Housing_Report_Final_June2019.pdf (linked from
+  https://www.mma.org/new-study-assesses-zoning-picture-for-multi-family-housing-in-greater-boston/). 14% by right / 57%
+  special permit, PDF text lines ~388-394. No per-town permitting table; Brookline is mentioned only in passing.
+- Downloaded by Ben 2026-11-04 (project root): `Town of Brookline MA bylaws as of Nov 2025.pdf` (Zoning By-law, 823 pp.,
+  from https://ecode360.com/BR2945); `Permitting-Reform-Paper-06132025.pdf` (Furth & Mikula, Mercatus, "How to Streamline
+  Housing Permitting in Massachusetts"); `somerville zoning 7.pdf`, `somerville zoning 8.pdf`, `somerville zoning 12.pdf`
+  (Somerville Zoning Ordinance articles 7, 8, 12); `newton 30 Zoning  Volume II  2017 Revise.pdf` (Newton Ordinances
+  ch. 30, last amended 12-01-25).
+
+## Building code: mass timber heights (downloaded by Ben 2026-11-04, project root)
+- `10th-Edition-Chapter-5-General-Building-Heights-and-Areas.pdf` and `10th-Edition-Chapter-6-Types-of-Construction.pdf`: 780 CMR Massachusetts amendments to IBC 2021 (unofficial copies, mass.gov BBRS 780 CMR page). Ch 6: no amendments; Ch 5: none to Tables 504.3/504.4 or 510.2.
+- `10th-Edition-Residential-Chapter-5/6-...Amendments.pdf`: residential code (1-2 family); not relevant to apartments.
+- `CHAPTER 5 GENERAL BUILDING HEIGHTS AND AREAS - 2021 INTERNATIONAL BUILDING CODE (IBC).pdf`: from codes.iccsafe.org (IBC 2021 ch. 5). R-2 sprinklered: III-A 5 stories/85 ft; IV-C 8/85; IV-B 12/180; IV-A 18/270; 510.2 podium.
+- `10th-Edition-Chapter-1-Scope-and-Administration-of-Amendments.pdf` (and residential Ch 1): 780 CMR Ch 1 amendments, mass.gov BBRS. §101.4.5 lists only M.G.L. c.148 sprinkler statutes (26A high-rise, 26G, 26G1/2, 26H, 26I); no construction-type limit. §105.9 requires independent structural peer review for high-rise buildings.
+
+## 1270 Commonwealth Ave, Boston (added to the town 3D maps 2026-11-04)
+- BPDA project page: https://www.bostonplans.org/projects/development-projects/1270-commonwealth-avenue (6 stories, about 70 ft, about 206 homes, 189,000 sq ft, 55,275 sq ft lot).
+- BPDA board-approved memorandum, Aug. 17, 2023, inside the Dec. 12, 2023 ZBA recommendations packet: https://www.bostonplans.org/getattachment/6b9e0fc9-404d-408b-aa15-eabb78543859 (BCDC approval June 27, 2023; about 68 at-grade parking spaces).
+- TOCCI selected as construction manager (July 2025): https://www.tocci.com/projects/1270-commonwealth-avenue
+
+## 1168 Commonwealth Ave status (checked 2026-11-04)
+
+- Town parcel layer (data/gis/town_layers_2026-10-29/parcels.geojson), lot 070-23-25: owner Atlanta Real Estate Holdings LLC c/o Asbury Automotive Group, class 330 auto sales, 92,489 sf lot, sold for $38,100,000 (sale date July 2025, grantor William Rapaport).
+- Herb Chambers BMW of Boston at 1168 Commonwealth Ave: https://www.herbchambersbmw.com/dealership/directions.htm
+- Asbury closed the Herb Chambers acquisition, including real estate, July 21, 2025: https://www.sec.gov/Archives/edgar/data/1144980/000114498025000119/ex991herbchamberspressrele.htm and the FY2025 10-K https://www.sec.gov/Archives/edgar/data/1144980/000114498026000051/abg-20251231.htm
+- New Herb Chambers Porsche, 90,000 sf, at 1172 Commonwealth Ave, Boston (CM&B contract, March 2025): https://www.nerej.com/cm-b-awarded-herb-chambers-porsche-contract
+- Porsche store moved temporarily to Natick from May 4, 2025 during construction: https://www.herbchambers.com/blog/2025/april/23/herb-chambers-porsche-boston-temporarily-relocates-to-natick-may-4th.htm
+
+## School staffing by job class, FY2008-FY2026 (DESE), pulled 2026-11-07
+
+`data/dese_staffing_history/`, built into `output/school_staffing_by_*_fy08_26.csv` and
+`output/brookline_staffing_vs_peers_fy08_26.csv` by `scripts/school_staffing_history.py --fetch`.
+Same 22 districts as the school peer comparison, every year DESE publishes (sy 2008-2026).
+- Staffing by job class (October 1 FTE): https://educationtocareer.data.mass.gov/resource/j5ue-xkfn.csv (dataset page https://educationtocareer.data.mass.gov/d/j5ue-xkfn)
+- Enrollment (October 1 headcount): https://educationtocareer.data.mass.gov/resource/t8td-gens.csv (dataset page https://educationtocareer.data.mass.gov/d/t8td-gens)
+Query: `$where=org_code in(<22 codes>) AND sy >= '2008'`, `$limit=50000`.
+
+Brookline Transportation Access Plan Guidelines (Transportation Division, effective 2018-01-01), read in Chrome 2026-11-08
+(not saved locally; the site returns 403 to scripts): https://www.brooklinema.gov/documentcenter/view/13703.
+Section III.C.1.a, p. 6: base-case, no-build and build scenarios; "projects planned or under construction should be listed, and
+the trips generated by them should be included as 'background development.'" Used in notes/2026-11-05_wa15_usual_process.md.
+
+- **Combined Reports, November 17, 2026 Special Town Meeting** (`Combined%20Reports%20November%202026%20Special%20Town%20Meeting.pdf`,
+  repo root of brookline-finances). Supplied by Ben 2026-11-08; public URL not recorded. Art. 15 and 16 reviewed in
+  `notes/2026-11-08_wa15_combined_reports_review.md`.
+
+## Teachers by program area and PSB program budgets (fetched 2026-11-08)
+
+- `output/dese_teachers_by_program_area_fy08_26.csv` via `scripts/fetch_dese_teachers_by_program_area.py`:
+  DESE Profiles "Teachers by Program Area", https://profiles.doe.mass.edu/statereport/programareastaffing.aspx
+  (year dropdown postback, District view, FTE). Teachers only (matches the teacher.aspx totals, e.g. 674.6 in FY2021).
+  Brookline's program coding is unreliable: Special Ed teachers 66 (FY08) -> 6, 1, 0 (FY11-13) -> 81 (FY14) ->
+  54 (FY25) -> 100 (FY26). Peers show similar breaks (Cambridge 19.7% -> 5.4% in FY22).
+- `data/psb_history/FY2018_PSB_superintendent_recommended_budget_2017-03-24.pdf`: Wayback copy of
+  https://www.brookline.k12.ma.us/cms/lib/MA01907509/Centricity/Domain/62/FY2018%20Public%20Schools%20of%20Brookline%20-%20Final%20Superintendent%20Recommended%20Budget%203-24-2017.pdf
+  Program budget with FTE by program; Special Education program 32760 = 338.90 (FY16 actual), 358.62 (FY17), 358.90 (FY18), general fund, incl. OT/PT, speech, aides.
+- `data/psb_history/FY2024_PSB_budget_book_v1_2023-01-17.pdf`: https://www.brookline.k12.ma.us/cms/lib/MA01907509/Centricity/Domain/51/FY2024%20Budget%20Book%20-%20Version%201_1.17.23.pdf
+  General-fund staffing table 4d (FY23/FY24): K-8 SpEd 205.60, 9-12 SpEd 80.89, Therapeutic 49.60, Psych 22.70.
+- `data/psb_history/FY22_PSB_financial_plan_ATM_2021-05.pdf`: https://www.brookline.k12.ma.us/fs/resource-manager/view/01fa65ab-461d-40b8-a510-745d6172b541
+  FTE by bargaining unit only (no program split).
+- PSB budget books pulled 2026-11-08 from the Wayback Machine (old site brookline.k12.ma.us, now offline), saved in
+  `data/psb_history/`. Earliest captures (Jan 2022) are truncated at 1 MB; use the 2024-25 captures.
+  - FY2012 book: `.../site/handlers/filedownload.ashx?moduleinstanceid=2326&dataid=2880&FileName=FY12BudgetBook03152011.pdf` (snapshot 20251016065359). General Fund Staffing FY92-FY12 by program (p.38-39), projected staffing by role (p.34).
+  - FY2013 book: `...moduleinstanceid=2325&dataid=2876&FileName=FY13-Budget-Book.pdf` (20240425040939)
+  - FY2015 book: `...moduleinstanceid=2322&dataid=2865&FileName=FY15Budget_BookFINAL_3-5-20143-13-2014_FINAL3-17-2014.pdf` (20240424151413)
+  - FY2016 book: `http://brookline.k12.ma.us/cms/lib8/MA01907509/Centricity/Domain/4/FY16_Budget_Book_Superintendents_Recommended_Budget_5_19_2015.pdf` (20151026235405). FY94-FY16 program staffing table p.36-37.
+  - FY2023 book: `https://www.brookline.k12.ma.us/cms/lib/MA01907509/Centricity/Domain/51/PSBBudgetBook1.1FINAL-min.pdf` (20220812180053). FY2023 LEA FTE by program p.63.
+  - FY2020 staffing presentation (central/office staff only, FY05-FY20): `.../Domain/51/Staffing%20SC%20Budget%20Presentation%201.9.2020.pdf`
+  - Not found in the archive: FY2008-FY2011, FY2014, FY2017 (book), FY2019-FY2022 program budgets.
+  Derived: `output/psb_sped_staffing_fy08_27.csv`, `output/psb_sped_staffing_roles.csv` (see `output/psb_sped_staffing_methodology.md`).
+
+## Washington Square ground-floor uses (fetched 2026-11-11)
+- `data/washington_square/ground_floor_uses_osm_2026-11-11.csv`: 34 shops, restaurants, offices and services within 450 m of Beacon St and Washington St, from OpenStreetMap through the Overpass API (https://overpass-api.de/api/interpreter; © OpenStreetMap contributors, ODbL). OSM is volunteer-maintained and may be stale or incomplete. The `still_open` and `ground_floor` columns are for a walk-through or a Google Maps check by hand.
+
+- `DIMENSIONAL REQUIREMENTS.pdf` (project root, supplied by Ben 2026-11-11): Brookline Zoning By-law Article 5, downloaded from https://ecode360.com/BR2945 on 2026-11-11 (eCode360 blocks automated fetches). Used for §5.09.3.c.6 transportation studies on the upzoning-process page.
+- `Transportation%20Access%20Plan%20Guideline%202018_1.pdf` (project root, supplied by Ben 2026-11-11): Brookline Transportation Access Plan Guidelines, effective Jan 1, 2018 (12 pp.). Required by Zoning §5.09.3.c.6. Background development ("projects planned or under construction") pp. 5-6; transit and pedestrian analysis p. 8. URL: https://www.brooklinema.gov/DocumentCenter/View/13703/Transportation-Access-Plan-Guidelines-2018-PDF
+
+## National tract density and rail-station comparison (added 2026-11-14)
+
+Used by `scripts/national_tract_density.py` and `scripts/rail_station_tract_density.py` (Washington Square density
+benchmarks). Downloaded 2026-11-14 to a scratch folder; the filtered results are kept, the raw files are not.
+- ACS 2020-2024 5-year table-based summary files, national, tables B01003 (population), B25001 (housing units),
+  B25024 (units in structure), B25035 (median year built):
+  https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/acsdt5y2024-b01003.dat
+  (same path for b25001, b25024, b25035).
+- 2024 Census Gazetteer, tracts and places (land area, internal points):
+  https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_tracts_national.zip and
+  .../2024_Gaz_place_national.zip
+- Outputs: `data/demographics/national/tract_density_acs2024.csv` (84,291 tracts),
+  `density_band_matches_2026-11-14.csv`, `density_shortlist_2026-11-14.csv` (neighborhood names from OpenStreetMap
+  Nominatim reverse geocoding, https://nominatim.openstreetmap.org/reverse, tract internal points only, 1 request a
+  second), `rail_station_tracts_2026-11-14.csv`.
+- Rail stations: OpenStreetMap via Overpass (https://overpass-api.de/api/interpreter), nodes railway=station/halt with
+  station=subway|light_rail|monorail, plus railway=tram_stop, per metro bounding box (in the script); cached in
+  `data/gis/osm_rail_stations_2026-11-14/`. © OpenStreetMap contributors, ODbL.
+
+## Aerial imagery for trees (added 2026-11-14)
+
+USDA NAIP via Microsoft Planetary Computer (STAC collection "naip"; SAS token from
+https://planetarycomputer.microsoft.com/api/sas/v1/token/naip), read in place, not saved:
+- 2025-08-02, 60 cm, RGB+NIR: https://naipeuwest.blob.core.windows.net/naip/v002/ma/2025/ma_060cm_2025/42071/m_4207147_ne_19_060_20250802.tif
+- 2021-08-26, 60 cm (used to check the loss patches): .../ma/2021/ma_060cm_2021/42071/m_4207147_ne_19_060_20210826.tif
+- Also available: 2023-07-07, 30 cm (.../ma/2023/ma_030cm_2023/42071/m_4207147_ne_19_030_20230707_20231116.tif).
+Used by `open-space-map/trees_naip_washington_square.py`.
+
+## Traffic and car ownership, Washington Square (added 2026-11-14)
+
+Used by `articles/washington-square-package/traffic_screen.py`.
+- Driscoll School Expansion Transportation Impact Assessment, Vanasse & Associates, Dec 2018:
+  https://www.brookline.k12.ma.us/cms/lib/MA01907509/Centricity/Domain/722/Driscoll%20Final%20Traffic.pdf (now 404s;
+  retrieved from the Web Archive, https://web.archive.org/web/20220303120804id_/ + that URL). Saved in
+  `data/traffic/driscoll_tia/`.
+- ITE Trip Generation Manual, 11th ed., LU 221 Multifamily (Mid-Rise) Not Close to Rail Transit, General
+  Urban/Suburban, PM peak hour of adjacent street: a TripGen printout filed with the Essex Junction, VT Development
+  Review Board, https://www.essexjunction.gov/fileadmin/files/Development_Review_Board/Meetings/ITE_Trip_Gen.pdf.
+  Saved in `data/traffic/ite_excerpts/`.
+- ACS 2020-2024 5-year table-based summary files B25044 (tenure by vehicles available) and B08301 (means of
+  transportation to work), same URL pattern as the national tract files above (acsdt5y2024-b25044.dat, -b08301.dat).
+  The Census API (api.census.gov) redirected without data on 2026-11-14.
+
+## Parks access, Washington Square (added 2026-11-14)
+
+`articles/washington-square-package/parks_access.py` reuses MassGIS open space (`data/gis/open_space_2026-11-04/`),
+OSM streets (`data/gis/osm_town_2026-10-29/`) and the 2020 census blocks (`data/demographics/blocks/`); no new
+downloads.
+- General By-law Art. 8.42, Tree Preservation By-law (adopted 2022 STM Art. 10, amended 2024 STM Art. 16): https://ecode360.com/50175429 (link from Ben 2026-11-16); text also in `Town of Brookline MA bylaws as of Nov 2025.pdf`. Cited in the upzoning-process permitting table.
+- General By-law Art. 8.26, Stormwater Management: https://ecode360.com/41145922 (link from Ben 2026-11-16). Cited in the upzoning-process permitting table.
+
+## Census redistricting files, `census_cache/` (downloaded 2026-09-28; URLs logged 2026-11-17)
+Not backed up (listed under `@regenerable` in the root `.gitignore`); download again and unzip into
+`census_cache/pl2010/` and `census_cache/pl2020/` if lost. Sizes matched the saved zips on 2026-11-17.
+- `ma2010.pl.zip` (16.2 MB): 2010 Census P.L. 94-171 Redistricting Data, Massachusetts,
+  https://www2.census.gov/census_2010/01-Redistricting_File--PL_94-171/Massachusetts/ma2010.pl.zip
+- `ma2020.pl.zip` (21.0 MB): 2020 Census P.L. 94-171 Redistricting Data, Massachusetts,
+  https://www2.census.gov/programs-surveys/decennial/2020/data/01-Redistricting_File--PL_94-171/Massachusetts/ma2020.pl.zip
+
+## Citygate LAFD Standards of Cover, `fire_reports/` (provenance traced 2026-11-17)
+- `fire_reports/Citygate_2023_LAFD_Standards_of_Cover_Vol1_UHU30pct_p92.pdf` (288 pp., 225 MB):
+  Citygate Associates, *LAFD Standards of Cover Analysis, Vol. 1 Technical Report*, June 2023,
+  as transmitted by the LA Board of Fire Commissioners (board file 23-055) to City Council,
+  **Council File 23-0601**. The PDF metadata (ABBYY scan, 2023-06-06) matches the clerk's
+  attachment `23-0601_misc_6-6-06-23.pdf`, but that URL
+  (https://cityclerk.lacity.org/onlinedocs/2023/23-0601_misc_6-6-06-23.pdf) now redirects to
+  "no longer available"; the clerk's files moved to https://lms.lacity.gov/home (search 23-0601).
+  No working download link confirmed, so this file stays backed up to iCloud.
+
+## data/raw/bridle_path/ (Beacon Street bridle path, added 2026-11-17)
+- `feasibility_2021.pdf`: Brookline Bridle Path Feasibility Study Report (2021),
+  https://www.brooklinema.gov/DocumentCenter/View/38281/BrooklineBridlePath_FeasibilityStudyReport_FINAL
+  (fetched from the Wayback Machine, `https://web.archive.org/web/2025id_/<that URL>`; the Town site returns 403 to scripts).
+- `concept_plan_2021.pdf`: Bridle Path Concept Plan (2021), DocumentCenter/View/38282/BrooklineBridlePath_ConceptPlan_FINAL (Wayback, as above).
+- `2025.10.14_Walk-Talk%20Slides.pdf`: Talk & Walk slides, Oct 14 2025,
+  https://www.brooklinema.gov/DocumentCenter/View/59855/20251014_Walk-Talk-Slides (downloaded by Ben in a browser).
+- `Walk and Talk Discussion Boards.pdf`: Talk & Walk discussion boards, Oct 2025,
+  https://www.brooklinema.gov/DocumentCenter/View/59888/Walk-and-Talk-Discussion-Boards (downloaded by Ben in a browser).
+- `storymap.json`, `img/`: Toole Design story map, https://storymaps.arcgis.com/stories/58e8a1dddf224f9aa50ef3d6711a8dbe
+  (item JSON and resources from https://www.arcgis.com/sharing/rest/content/items/58e8a1dddf224f9aa50ef3d6711a8dbe).
+- Green Line track geometry: `data/gis/osm_greenline_2026-11-17/` from the Overpass API (OpenStreetMap), 2026-11-17.
+
+## 2026-11-18 Special Town Meeting, night 2 (WA 15/16 debate and votes)
+- Video: https://www.youtube.com/watch?v=ucVkZ-6iL6A ("Brookline Special Town Meeting Night 2 - November 18, 2026", 4:15:04, posted 2026-11-19)
+- YouTube auto-captions pulled 2026-11-19 with yt-dlp; cleaned to 30-second blocks in
+  `notes/2026-11-18_stm_night2_transcript_autocaptions.txt`. WA 15/16 runs 00:34-02:14. Names and numbers are
+  machine-transcribed: check against the video before quoting.
+
+## May 28, 2026 Town Meeting video, Chestnut Hill commercial area (added 2026-11-20)
+- "2026 Brookline Annual Town Meeting, Night 3 - May 28, 2026", https://www.youtube.com/watch?v=xGbUqVpMdEI (4:13:53).
+  YouTube auto-captions pulled with yt-dlp, cleaned to 30-second blocks: `notes/2026-05-28_atm_night3_chca_transcript_autocaptions.txt`.
+  Special Town Meeting 1, Articles 1-2 (Chestnut Hill commercial overlay and City Realty agreements), 0:20 to 1:27.
+  Votes as heard in the captions: AC substitute removing the TOM sub-district failed 63-175-4; main motion (two-thirds) 217-26;
+  Article 2 carried, captions read "230 666" (likely 230-6-6, unconfirmed).
+- Zoning By-law full text: `Town of Brookline MA bylaws as of Nov 2025.pdf` (project root, see above) is also saved as text in
+  `data/zoning_bylaw/brookline_zoning_bylaw_2025-11.txt` (pdftotext -layout, 2026-11-24) so it can be grepped. §4.08
+  (affordable housing) starts near line 2446. Spring 2026 and Nov 2026 Town Meeting amendments are not in this copy
+  (e.g. cash in lieu raised to under 20 homes; see notes/2026-11-stm-briefs/brief_art14.md).
+- Affordable Housing Standards and Guidelines (DRAFT, approval dates blank), pursuant to §4.08: project root
+  `DraftAffordableHousingGuidelines-%20HAB.pdf`, from https://www.brooklinema.gov/DocumentCenter/View/52058/Draft-Affordable-Housing-Standards--Guidelines
+  (link from Ben 2026-11-24); text in `data/zoning_bylaw/affordable_housing_guidelines_draft.txt`. Cash in lieu
+  (§6): contribution factor 0.5%-8% of each unit's sale price for 1-10 units; supplemental payments (§4) 4% / 6% / 8%.
+
+- `data/gis/boston_condo_sales_extract.csv` (2026-12-01): Boston condo sales 2019-2022 (use 102, >$200k) extracted by
+  `scripts/border_sales.py` from MassGIS L3 Boston M035 FY2023 (`M035Assess_CY22_FY23.dbf`, sales through Aug 2022):
+  https://s3.us-east-1.amazonaws.com/download.massgis.digital.mass.gov/shapefiles/l3parcels/L3_SHP_M035_BOSTON.zip
+  (Last-Modified 2026-10-30). The full zip is not kept; rerun the script with the dbf path to rebuild.
+
+## Ground-floor retail rents (gathered 2026-12-01, for the zone / Washington Square pro formas)
+- `ATB 2021 Shaws v Brookline (1717 Beacon retail rent).pdf` — Appellate Tax Board, Shaw's Supermarkets v. Brookline
+  Assessors (ATB 2021-114 ff., decided 2021-03-31), from https://archives.lib.state.ma.us/handle/2452/850313.
+  Board found NNN market rent $38.00/sf FY2017, $39.00 FY2018 (15,416 sf store), 4% vacancy, 6.0% cap rate; cites
+  "$40.00 to $50.00" for smaller spaces in Washington Square. Checked against the PDF text.
+- Town DPCD Commercial Area Vibrancy Reports (CoStar, town-wide average NNN asking): FINAL 2024 (Jan 29, 2025)
+  https://www.brooklinema.gov/DocumentCenter/View/54400/2024-Commercial-Area-Vibrancy-Report p.7, $43.42;
+  DRAFT 2025 (memo Dec 1, 2025) https://www.brooklinema.gov/DocumentCenter/View/63346 p.7, $31.03; p.4 storefront
+  vacancy by area. Read in a browser by the research agent (Cloudflare blocks scripted download); not re-checked.
+- Listings (asking, 2026): 473 Harvard St $48/sf (1,500 sf sublet, Crexi 1111302); 1035-1037 Commonwealth Ave,
+  Boston, $60/sf new-construction shell (LoopNet 43378698); 1430-1440 Commonwealth Ave $39 NNN (LoopNet 33786725);
+  462 Washington St Brighton $65 NNN (LoopNet 4102226); 23 Commonwealth Ave Chestnut Hill $50 (LoopNet 34973590);
+  1290 Boylston Newton $50 (LoopNet 32031707); 1524 VFW Pkwy $20 NNN (LoopNet 24152301). Most Brookline storefront
+  listings show "rate on request".
+
+## Step 7: exempt and institutional lots (added 2026-12-04)
+
+Used by `scripts/exempt_lots_comm_ave.py` and `notes/2026-12-04_step7_comm_ave_exempt_memo_DRAFT.md`. Read online
+(not saved in data/; working copies in the session scratchpad only):
+- M.G.L. c.40A s.3 (the Dover Amendment), https://malegislature.gov/Laws/GeneralLaws/PartI/TitleVII/Chapter40A/Section3
+- M.G.L. c.59 s.5, Clause Third (charitable exemption), https://malegislature.gov/Laws/GeneralLaws/PartI/TitleIX/Chapter59/Section5
+- City of Boston PILOT program guidelines (25% of full tax, $15M threshold, up to 50% community-benefit credit),
+  https://www.boston.gov/finance/payment-lieu-tax-pilot-program
+- City of Boston and BU five-year PILOT agreement (July 21, 2026: $6.3M FY25 to $8.3M FY30, $104.3M over five years),
+  https://www.boston.gov/news/city-boston-and-boston-university-announce-new-landmark-five-year-pilot-agreement
+- Needham Select Board packet, May 27, 2020: Boston Children's Hospital PILOT Agreement tied to a zoning amendment
+  (full-tax PILOT at office value, runs with the land, covers leases to exempt users),
+  https://needhamma.gov/ArchiveCenter/ViewFile/Item/7870
+Already in data/: Assessor extracts FY2015-FY2026 (above), MassGIS L3 FY2027, Brookline zoning by-law (Table 4.07 Use 10;
+s.9.11), FY2026 and FY2027 Financial Plans (PILOT pages), BFAC Report 2020-02-05 (pp. 44-45, PILOTs and the One
+Brookline Place tax-certainty agreement).
+
+## Height and construction cost research (2026-12-07)
+Findings, quotes and confidence flags in `notes/2026-12-07_height_cost_research.md`. Key sources (read online, not saved):
+- 780 CMR 10th ed. Ch 2 definitions (MA high-rise = "more than 70 feet in height above grade plane"): https://www.mass.gov/doc/10th-edition-chapter-2-definitions/download
+- 780 CMR 10th ed. Ch 4 and Ch 10 amendments: https://www.mass.gov/doc/10th-edition-chapter-4-special-detailed-requirements-based-on-use-and-occupancy/download , https://www.mass.gov/doc/10th-edition-chapter-10-means-of-egress/download
+- IBC 2021 Ch 2, 4, 9, 10 (codes.iccsafe.org; blocks curl and headless Chrome, readable in Claude in Chrome).
+- RLB Quarterly Construction Cost Report Q3 2026: https://www.rlb.com/wp-content/uploads/sites/4/2026/09/Q3-2026-QCR.pdf
+- Terner Center, Hard Construction Costs (Mar 2020): https://ternercenter.berkeley.edu/wp-content/uploads/2020/08/Hard_Construction_Costs_March_2020.pdf
+- BPDA Boston Mass Timber Accelerator Final Report (Apr 2024): https://www.bostonplans.org/getattachment/32d87fce-1912-4e7a-8558-9f52b9f4524a
+
+- **DLS Tax Rates by Class** (Municipal Databank), checked 2026-12-07:
+  `dls-gw.dor.state.ma.us/reports/rdPage.aspx?rdReport=PropertyTaxInformation.taxratesbyclass.taxratesbyclass&iclMuni=Brookline&iclYear=2025`
+  (add more `iclYear=` params for other years). Brookline, per $1,000, residential / CIP:
+  FY2021 9.80/15.99, FY2022 10.19/16.56, FY2023 9.97/16.70, FY2024 9.77/16.41, FY2025 9.87/16.56,
+  FY2026 10.24/17.16, FY2027 10.71/17.94. FY2025 rates equal the per-class rates implied by the
+  FY2026 classification hearing's new growth slide (new growth taxed at prior-year rates).

@@ -88,7 +88,7 @@ console.log(csv); console.log(csv2);
   fs.writeFileSync("../output/new_growth_housing_fill_fy2040.csv", csv4);
   console.log("var seatsHist = " + JSON.stringify(hist) + ";");
   console.log("var seatsProj = " + JSON.stringify(proj) + ";");
-  // the School Department's forecast (Cropper-McKibben 2023), scaled to the Sept 2026 count
+  // Cropper-McKibben's 2023 forecast, scaled to the Sept 2026 count
   // as the model's enroll_mode "cm" does; it ends in FY2034
   const cm = years.filter(y => y <= 2034).map(y => [y, Math.round(D.enrollment.cm[y])]);
   console.log("var seatsCM = " + JSON.stringify(cm) + ";");

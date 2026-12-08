@@ -16,6 +16,12 @@ The rebuild reads only a small part of the original documents. The rest of its i
 | `demographics/acs5yr/` | American Community Survey 5-year tables for Massachusetts towns |
 | `dese_enrollment/`, `dese_peers/` | Enrollment by district and grade, from the Massachusetts Department of Elementary and Secondary Education |
 | `FY2026 Property Assessments….xlsx` | The Town Assessor's FY2026 property assessments (see below) |
+| `demographics/census2010_sf1/`, `census2020_dhc/` | Brookline's population by age and sex in the 2010 and 2020 Censuses (Summary File 1 and the Demographic and Housing Characteristics File, Brookline rows only), for the rebuild of Cropper-McKibben's enrollment forecast |
+| `demographics/life_tables/` | Massachusetts 2019 life tables by sex, from the National Center for Health Statistics, for the same rebuild |
+| `demographics/acs5yr/ma_towns_b13016_2024.csv` | Births in the past year by mother's age, ACS 2020 to 2024, for Brookline and similar towns, for the same rebuild's birth rates |
+| `dese_enrollment/attrition_brookline.csv` | Students leaving Brookline's schools each summer, by grade, from DESE; with October counts it gives the summer arrivals and departures on the enrollment page |
+
+`scripts/cohort_component_model.py` (the step "Cropper-McKibben forecast rebuilt") rebuilds the School Department's 2023 demographic study with its own method from these files; `output/cohort_model_methodology.md` explains the method and its checks.
 
 ### Students per home (outside the rebuild)
 

@@ -64,8 +64,8 @@ assumptions:
   Police cost grows a little with each new home. Other Town departments stay at their FY2027 staffing.
 - **Enrollment.** The forecast by the district's consultant, [[NESDEC]], updated for the births
   since counted (2022 to 2024 averaged {{fact:births_ahead}} a year; NESDEC had estimated about 500),
-  falling to {{fact:enroll_fy2040_about}} by FY2040. The School Department plans with a different
-  forecast that expects a rebound; [Enrollment: three forecasts compared](@topic-enrollment) sets
+  falling to {{fact:enroll_fy2040_about}} by FY2040. Cropper-McKibben's 2023 study for the School
+  Department expects a rebound; [Enrollment: three forecasts compared](@topic-enrollment) sets
   the three side by side.
 - **New growth.** The Town's budgeted $2.5 million in FY2027, then {{fact:trend_growth_rate}} of
   the levy a year, Brookline's rate over FY2022 to FY2026, with the Chestnut Hill development

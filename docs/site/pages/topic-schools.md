@@ -102,7 +102,7 @@ one project.
 
 Two demographers produced forecasts for the district in 2023, and they point in opposite
 directions ([Enrollment: three forecasts compared](@topic-enrollment) sets them side by side with the base case). [[NESDEC]] projects enrollment falling to about 6,130 by 2033–34.
-[[Cropper-McKibben]], the forecast the School Department plans with, projects a low in 2027–28
+[[Cropper-McKibben]], in a study for the School Department, projects a low in 2027–28
 and a rise to about 7,440. Both have been close so far.
 
 | School year | Actual | NESDEC | Cropper-McKibben |

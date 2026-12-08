@@ -4,11 +4,11 @@ path: forecast/watch
 title: What to watch
 layer: short
 question: Which readings show what is coming, early enough to adjust?
-answer: Births, permits, open seats, and pay and health costs show whether the forecast is holding, some of them years ahead, so plans can adjust early. The first two are already in: building permits show less construction than expected in the next few years, and births remain well below what the School Department's forecast assumes.
+answer: Births, permits, open seats, and pay and health costs show whether the forecast is holding, some of them years ahead, so plans can adjust early. The first two are already in: building permits show less construction than expected in the next few years, and births remain well below what Cropper-McKibben's forecast assumes.
 summary:
 - Building permits show new growth about two years ahead. Taxable permits in 2024 and 2025 were the two lowest years since at least 2018.
 - They point to FY2027 new growth about at the Town's budgeted figure, which the base case already uses, and FY2028 new growth well under what the base case assumes. FY2028 would then have {{fact:fy2028_after_permits}} instead of {{fact:room_fy2028}} of room, and, since each year's levy builds on the last, FY2040 {{fact:pl_effect_fy2040}} less even if growth returns to its usual pace afterward.
-- Births remain well below what the School Department's forecast assumes, so enrollment is likely to keep falling.
+- Births remain well below what Cropper-McKibben's forecast assumes, so enrollment is likely to keep falling.
 - Open classroom seats, fire and medical calls, and pay and health costs are the other readings, most of them published once a year.
 related: next-few-years, topic-growth-links, topic-enrollment, explorer
 updated: 2026-10-14
@@ -46,7 +46,7 @@ would follow about two years later.
 A year's births set the kindergarten class about five years later, and that class's size through
 grade 12. Brookline residents had {{fact:ind_births}} babies in {{fact:ind_births_year}}, a little below
 the {{fact:births_ahead}} a year the base case assumes (the 2022 to 2024 average), and well below the
-{{fact:ind_births_nesdec}} NESDEC assumed and the {{fact:ind_births_cm}} in the School Department's
+{{fact:ind_births_nesdec}} NESDEC assumed and the {{fact:ind_births_cm}} in Cropper-McKibben's
 forecast. If births stay near that level, enrollment keeps falling and the schools keep open
 seats. Each new year's count is a test of the base case's assumption. The base case already
 assumes school staff fall about half as fast as enrollment, as they did from FY2019 to FY2025, so

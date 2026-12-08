@@ -10,7 +10,7 @@ The chain every enrollment forecast here uses (NESDEC's method, and the base cas
 Sheets:
   How it works   the chain in plain words, the colour legend, and where each number comes from
   By year        FY2005-FY2040 side by side: actual, NESDEC (published Oct 2023), the base case
-                 (NESDEC adjusted for actual births) and the School Department's forecast
+                 (NESDEC adjusted for actual births) and Cropper-McKibben's forecast for the School Department
                  (Cropper-McKibben), with births, kindergarten per birth and enrollment per birth
   Your scenario  a live cohort model from the FY2026 actual grades: change the inputs and every
                  year to FY2040 recalculates
@@ -84,7 +84,7 @@ HIST = {
 }
 HIST_NOTE = {2027: "October 1, 2026 (SIMS submission to DESE), as reported by the School Department; "
                    "the 11 ungraded high school students are in the total but not in a grade."}
-# The School Department's forecast: Cropper-McKibben, Demographic Study 2023 (revised 04/03/2024),
+# Cropper-McKibben's forecast for the School Department: Demographic Study 2023 (revised 04/03/2024),
 # Appendix D, district total by grade. Years to FY2024 are its history; FY2025 on are forecast.
 # Excludes its 19 special-program students, which its PK-12 totals include.
 CM_GRADES = {
@@ -286,7 +286,7 @@ COLS = ["Fiscal year", "School year", "K class born in", "K-12 classes born in",
         "Kindergarten", "Total PK-12", "Enrollment per birth"]
 groups = [(3, 6, "Births"), (7, 10, "Actual"), (11, 14, "NESDEC, published Oct 2023"),
           (15, 17, "Base case (NESDEC adjusted for actual births)"),
-          (18, 21, "School Department's forecast (Cropper-McKibben, 2023)"), (22, 24, "Your scenario (live)")]
+          (18, 21, "Cropper-McKibben's forecast (2023)"), (22, 24, "Your scenario (live)")]
 for a_, b_, lab in groups:
     by.merge_cells(start_row=3, start_column=a_, end_row=3, end_column=b_)
     x = by.cell(3, a_, lab)
@@ -372,7 +372,7 @@ grade_table("Base case: NESDEC adjusted for actual births, scaled to the October
             "Each class born 2022 or later scaled by actual / NESDEC births (2022: 482/459; 2023: 422/518; 2024: "
             f"443/507; 2025 on: the 2022-24 average, 449 a year); extended past FY2034 with NESDEC's average ratios; all x {scale:.3f} so "
             "FY2027 matches 6,833. The model also adds about 30 children from the Chestnut Hill homes, not shown by grade.")
-grade_table("The School Department's forecast (Cropper-McKibben, 2023)", CM_GRADES,
+grade_table("Cropper-McKibben's forecast (2023)", CM_GRADES,
             "Appendix D, district total. FY2020-FY2024 are its history; FY2025 on are its forecast. Excludes its 19 "
             "special-program students.")
 
@@ -425,12 +425,12 @@ put(rh, r, 2, round(nesdec_kratio, 3), "0.00", BLUE)
 for i in range(12):
     put(rh, r, 3 + i, round(nesdec_ratio[i], 3), "0.000", BLUE)
 cm_ratio = [sum(CM_GRADES[y + 1][i + 2] / CM_GRADES[y][i + 1] for y in range(2024, 2034)) / 10 for i in range(12)]
-put(rh, r + 1, 1, "School Department's forecast", font=BOLD)
+put(rh, r + 1, 1, "Cropper-McKibben", font=BOLD)
 for i in range(12):
     put(rh, r + 1, 3 + i, round(cm_ratio[i], 3), "0.000", BLUE)
 for rr in (r, r + 1):
     put(rh, rr, 15, f"=PRODUCT(C{rr}:N{rr})", "0.00", BOLD)
-put(rh, r + 1, 2, "see note", note="The School Department's forecast projects births from a population model, so its "
+put(rh, r + 1, 2, "see note", note="Cropper-McKibben's forecast projects births from a population model, so its "
     "kindergarten per actual birth rises from about 1.0 to about 1.35 by FY2034 (607 kindergartners from 2028 births "
     "the base case puts at about 449).")
 put(rh, r + 3, 1, "Read across a summary row to see what happens to a class: multiply its ratios together. Before "
@@ -456,7 +456,7 @@ intro = [
     "So 415 becomes 415 x 1.029 = 427 in grade 1, then 427 x 1.023 = 437 in grade 2, and so on. The 'Change' columns "
     "show each year's ratio. The base case follows the same steps, from NESDEC's numbers scaled up 1.7% to match the "
     "October 1, 2026 count (2021 births were already counted, so this class needs no births adjustment).",
-    "The School Department's forecast starts the same class at 507 and keeps it growing: its ratios assume more "
+    "Cropper-McKibben's forecast starts the same class at 507 and keeps it growing: its ratios assume more "
     "families moving in at every age. The actual kindergarten on October 1, 2026 was 410.",
 ]
 for i, t in enumerate(intro):
@@ -467,7 +467,7 @@ for i, t in enumerate(intro):
     st.row_dimensions[3 + i].height = 32
 hr = 9
 head(st, hr, ["Fiscal year", "School year", "Grade", "NESDEC", "Change (ratio)", "Base case", "Change (ratio)",
-              "School Department", "Change (ratio)", "Your scenario", "Actual"],
+              "Cropper-McKibben", "Change (ratio)", "Your scenario", "Actual"],
      [13, 11, 8, 11, 12, 11, 12, 14, 12, 13, 10])
 for k in range(13):
     y = 2027 + k
@@ -519,7 +519,7 @@ lines = [
     ("NESDEC (October 2023) runs that chain with births it estimated for 2023 onward, about 500 a year.", NORM),
     ("The base case uses NESDEC's chain but replaces its estimated births with the actual 422 (2023) and 443 "
      "(2024), and holds later births at the 2022-24 average, 449. That lowers every class born from 2023 on.", NORM),
-    ("The School Department's forecast (Cropper-McKibben, 2023) expects enrollment to rise again to about 7,400 "
+    ("Cropper-McKibben's 2023 forecast for the School Department expects enrollment to rise again to about 7,400 "
      "by FY2034, which needs far more families moving in for each birth than Brookline has seen.", NORM),
     ("A useful single number is enrollment per birth (By year, column H and others): total students divided by "
      "the births of the 13 years that feed K-12. It was 0.74 in FY2005, about 0.90 at the FY2016-19 peak and "

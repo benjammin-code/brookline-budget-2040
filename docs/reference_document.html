@@ -6039,6 +6039,9 @@ for permanently enlarging the levy, only the first does.&#160;<a class="footnote
   var seatsHist = [[2010,6472],[2011,6627],[2012,6875],[2013,7112],[2014,7288],[2015,7508],[2016,7668],[2017,7695],[2018,7801],[2019,7855],[2020,7777],[2021,6891],[2022,6928],[2023,7060],[2024,7039],[2025,7023],[2026,6949]];
   var seatsProj = [[2027,6833],[2028,6662],[2029,6501],[2030,6402],[2031,6262],[2032,6176],[2033,6064],[2034,5941],[2035,5821],[2036,5694],[2037,5599],[2038,5484],[2039,5450],[2040,5415]];
   var seatsCM = [[2027,6833],[2028,6802],[2029,6849],[2030,6964],[2031,7032],[2032,7157],[2033,7255],[2034,7354]];
+  // the School Department's own projection for FY2028 (PSB Enrollment Report, Oct 28, 2026): 167 below
+  // the October 1, 2026 count of 6,833, on the same basis (excludes out-of-district and under-3 students)
+  var seatsPSB = [2028, 6666];
   var seatsNesdec = [[2027,6833],[2028,6642],[2029,6563],[2030,6520],[2031,6420],[2032,6358],[2033,6271],[2034,6180]];
   var seatsBase = [[2027,0],[2028,108],[2029,217],[2030,328],[2031,439],[2032,678],[2033,917],[2034,1156],[2035,1267],[2036,1378],[2037,1488],[2038,1598],[2039,1708],[2040,1817]];
   var seatsLevel = 6833;
@@ -6077,7 +6080,7 @@ for permanently enlarging the levy, only the first does.&#160;<a class="footnote
       var t = svgEl("text", { x: tx, y: ty, class: "tick-label", "font-size": "11", "text-anchor": anchor || "start" });
       t.textContent = txt; svg.appendChild(t);
     }
-    // the School Department's forecast, for comparison
+    // Cropper-McKibben's 2023 forecast, for comparison
     var cp = seatsCM.map(function (d) { return x(d[0]) + "," + y(d[1]); }).join(" L");
     svg.appendChild(svgEl("path", { d: "M" + cp, fill: "none", stroke: css("--line-levy-actual"), "stroke-width": 2.5, "stroke-dasharray": "7,5", "stroke-linecap": "round" }));
     // NESDEC's forecast as published, before the base case replaced its estimated births with counted ones
@@ -6096,7 +6099,11 @@ for permanently enlarging the levy, only the first does.&#160;<a class="footnote
     var last = seatsProj[seatsProj.length - 1];
     lab(x(2040) + 8, y(last[1]) + 4, "Projected, " + last[1].toLocaleString("en-US"));
     lab(x(2035.5), y((seatsLevel + 6187) / 2) + 4, "Empty seats", "middle");
-    lab(x(cl[0]), y(cl[1]) - 10, "School Department's forecast, " + cl[1].toLocaleString("en-US"), "middle");
+    lab(x(cl[0]), y(cl[1]) - 10, "Cropper-McKibben, " + cl[1].toLocaleString("en-US"), "middle");
+    // the School Department's own projection for next fall: a single point
+    var sx = x(seatsPSB[0]), sy = y(seatsPSB[1]);
+    svg.appendChild(svgEl("path", { d: "M" + sx + "," + (sy - 8) + " L" + (sx + 8) + "," + sy + " L" + sx + "," + (sy + 8) + " L" + (sx - 8) + "," + sy + " Z", fill: css("--ink"), stroke: css("--paper"), "stroke-width": 1.5 }));
+    lab(sx - 14, sy + 4, "School Department, FY2028: " + seatsPSB[1].toLocaleString("en-US"), "end");
     var tooltip = document.getElementById("seats-tooltip"), wrap = document.getElementById("seats-wrap");
     var all = seatsHist.concat(seatsProj);
     var cross = svgEl("line", { y1: m.top, y2: m.top + ih, stroke: css("--ink-faint"), "stroke-width": 1, "stroke-dasharray": "3,3", opacity: 0 });
@@ -6112,7 +6119,8 @@ for permanently enlarging the levy, only the first does.&#160;<a class="footnote
       var h = '<div class="tt-title">FY' + yr + (yr > 2026 ? ", projected" : "") + '</div><div class="tt-row"><span>Enrollment</span><span>' + d[1].toLocaleString("en-US") + '</span></div>';
       var rr = seatsRoom.filter(function (q) { return q[0] === yr; })[0];
       var cm = seatsCM.filter(function (q) { return q[0] === yr; })[0];
-      if (cm && yr > 2027) h += '<div class="tt-row"><span>School Department\'s forecast</span><span>' + cm[1].toLocaleString("en-US") + '</span></div>';
+      if (yr === seatsPSB[0]) h += '<div class="tt-row"><span>School Department, Oct. 2026</span><span>' + seatsPSB[1].toLocaleString("en-US") + '</span></div>';
+      if (cm && yr > 2027) h += '<div class="tt-row"><span>Cropper-McKibben</span><span>' + cm[1].toLocaleString("en-US") + '</span></div>';
       var ns = seatsNesdec.filter(function (q) { return q[0] === yr; })[0];
       if (ns && yr > 2027) h += '<div class="tt-row"><span>NESDEC as published</span><span>' + ns[1].toLocaleString("en-US") + '</span></div>';
       if (rr && rr[1] > 0) h += '<div class="tt-row"><span>Empty seats</span><span>' + (seatsLevel - d[1]).toLocaleString("en-US") + '</span></div><div class="tt-row"><span>Homes beyond the trend that fill them</span><span>about ' + (Math.round(rr[1] / 100) * 100).toLocaleString("en-US") + '</span></div>';
@@ -6124,20 +6132,21 @@ for permanently enlarging the levy, only the first does.&#160;<a class="footnote
     hit.addEventListener("mouseleave", function () { tooltip.style.opacity = 0; cross.setAttribute("opacity", 0); });
     var legend = document.getElementById("seats-legend");
     legend.innerHTML = "";
-    [["Enrollment, actual then projected (NESDEC, the base case)", "--line-total"], ["School Department's forecast (Cropper-McKibben, 2023)", "--line-levy-actual"], ["NESDEC's forecast as published (2023), before the births update", "--line-ref"], ["FY2027 level, what the schools are staffed for", "--line-education"]].forEach(function (item) {
+    [["Enrollment, actual then projected (NESDEC, the base case)", "--line-total"], ["Cropper-McKibben's forecast (2023)", "--line-levy-actual"], ["The School Department's projection for FY2028 (October 2026)", "--ink", "diamond"], ["NESDEC's forecast as published (2023), before the births update", "--line-ref"], ["FY2027 level, what the schools are staffed for", "--line-education"]].forEach(function (item) {
       var el = document.createElement("div"); el.className = "legend-item";
       var sw = document.createElement("span"); sw.className = "legend-swatch"; sw.style.background = css(item[1]);
+      if (item[2] === "diamond") { sw.style.width = "9px"; sw.style.height = "9px"; sw.style.transform = "rotate(45deg)"; sw.style.margin = "0 6px 0 3px"; }
       el.appendChild(sw); var t = document.createElement("span"); t.textContent = item[0]; el.appendChild(t);
       legend.appendChild(el);
     });
     var tbl = document.getElementById("seats-table");
     if (tbl) {
-      var t = '<table><thead><tr><th>Year</th><th>Enrollment (base case)</th><th>School Department\'s forecast</th><th>NESDEC as published</th><th>Empty seats vs FY2027</th><th>Homes beyond trend that fill them</th></tr></thead><tbody>';
+      var t = '<table><thead><tr><th>Year</th><th>Enrollment (base case)</th><th>School Department, Oct. 2026</th><th>Cropper-McKibben</th><th>NESDEC as published</th><th>Empty seats vs FY2027</th><th>Homes beyond trend that fill them</th></tr></thead><tbody>';
       all.forEach(function (d) {
         var rr = seatsRoom.filter(function (q) { return q[0] === d[0]; })[0];
         var cm = seatsCM.filter(function (q) { return q[0] === d[0]; })[0];
         var ns = seatsNesdec.filter(function (q) { return q[0] === d[0]; })[0];
-        t += '<tr><td>FY' + d[0] + (d[0] > 2026 ? " (projected)" : "") + '</td><td>' + d[1].toLocaleString("en-US") + '</td><td>' + (cm ? cm[1].toLocaleString("en-US") : "") + '</td><td>' + (ns ? ns[1].toLocaleString("en-US") : "") + '</td><td>' + (rr ? (seatsLevel - d[1]).toLocaleString("en-US") : "") + '</td><td>' + (rr ? rr[1].toLocaleString("en-US") : "") + '</td></tr>';
+        t += '<tr><td>FY' + d[0] + (d[0] > 2026 ? " (projected)" : "") + '</td><td>' + d[1].toLocaleString("en-US") + '</td><td>' + (d[0] === seatsPSB[0] ? seatsPSB[1].toLocaleString("en-US") : "") + '</td><td>' + (cm ? cm[1].toLocaleString("en-US") : "") + '</td><td>' + (ns ? ns[1].toLocaleString("en-US") : "") + '</td><td>' + (rr ? (seatsLevel - d[1]).toLocaleString("en-US") : "") + '</td><td>' + (rr ? rr[1].toLocaleString("en-US") : "") + '</td></tr>';
       });
       tbl.innerHTML = t + '</tbody></table>';
     }
@@ -6621,7 +6630,7 @@ for permanently enlarging the levy, only the first does.&#160;<a class="footnote
     for (var yr = 2005; yr <= x1; yr += 5) {
       var tl = svgEl("text", { x: x(yr), y: m.top + ih + 22, class: "tick-label", "text-anchor": "middle", "font-size": "11" }); tl.textContent = String(yr); svg.appendChild(tl);
     }
-    var names = { actual: "Actual births", base: "Base case", nesdec: "NESDEC", cm: "School Department's forecast" }, ends = [];
+    var names = { actual: "Actual births", base: "Base case", nesdec: "NESDEC", cm: "Cropper-McKibben" }, ends = [];
     EA_SERIES.forEach(function (s) {
       var D = E[s[0]]; if (!D || !D.length) return;
       var a = { d: "M" + D.map(function (p) { return x(p[0]) + "," + y(p[1]); }).join(" L"), fill: "none", stroke: css(s[2]),
@@ -6647,12 +6656,84 @@ for permanently enlarging the levy, only the first does.&#160;<a class="footnote
     }).join("");
     var lastOf = function (k) { var D = E[k]; return Math.round(D[D.length - 1][1]); };
     svg.setAttribute("aria-label", "Line chart of births to Brookline residents, " + E.actual[0][0] + " to " + act[0] + ", and what each enrollment forecast assumes. Actual births fell from about 690 a year in 2008 to 13 to " +
-      act[1] + " in " + act[0] + ". The base case holds " + lastOf("base") + " a year, NESDEC assumed about " + lastOf("nesdec") + ", and the School Department's forecast about " + lastOf("cm") + ".");
+      act[1] + " in " + act[0] + ". The base case holds " + lastOf("base") + " a year, NESDEC assumed about " + lastOf("nesdec") + ", and Cropper-McKibben about " + lastOf("cm") + ".");
     var yrs = {}; EA_SERIES.forEach(function (s) { (E[s[0]] || []).forEach(function (p) { yrs[p[0]] = 1; }); });
-    fillTable("births-watch-table", ["Year", "Actual", "Base case", "NESDEC", "School Department's forecast"],
+    fillTable("births-watch-table", ["Year", "Actual", "Base case", "NESDEC", "Cropper-McKibben"],
       Object.keys(yrs).map(Number).sort(function (a, b) { return a - b; }).map(function (yr) {
         return [String(yr)].concat(["actual", "base", "nesdec", "cm"].map(function (k) { var p = (E[k] || []).filter(function (q) { return q[0] === yr; })[0]; return p ? String(Math.round(p[1])) : "&ndash;"; }));
       }));
+  }
+
+  // ---- STUDENTS LEAVING AND ARRIVING EACH SUMMER, grades 1-8 (2026-11-09, topic-enrollment).
+  // [fall, enrolled in grades K-7 the June before, left, arrived], from DESE attrition rates and
+  // October 1 counts (cohort_component_model.dese_flows); synced by sync_chart_data.py.
+  var summerFlows = [[2009,3912,305.9,270.9],[2010,4078,353.7,373.7],[2011,4195,345.9,373.9],[2012,4400,379.1,380.1],[2013,4621,374.6,349.6],[2014,4734,422.1,356.1],[2015,4846,450.9,436.9],[2016,4958,495.9,392.9],[2017,4906,446.6,412.6],[2018,4913,387.5,374.5],[2019,4958,508.8,392.8],[2020,4881,791.9,125.9],[2021,4148,413.6,350.6],[2022,4073,353.5,487.5],[2023,4153,366.8,352.8],[2024,4099,376.7,387.7],[2025,4110,325.8,326.8]];
+  function drawSummerFlowsChart() {
+    var svg = document.getElementById("sflows-svg"); if (!svg) return;
+    if (!svg || !summerFlows.length) return;
+    while (svg.firstChild) svg.removeChild(svg.firstChild);
+    var F = summerFlows, W = 900, H = 380, m = { top: 24, right: 130, bottom: 40, left: 56 };
+    var iw = W - m.left - m.right, ih = H - m.top - m.bottom, x0 = F[0][0], x1 = F[F.length - 1][0], lo = 0, hi = 900;
+    var x = function (yr) { return m.left + (yr - x0) / (x1 - x0) * iw; }, y = function (v) { return m.top + (hi - Math.min(v, hi)) / (hi - lo) * ih; };
+    for (var g = lo; g <= 800; g += 200) {
+      svg.appendChild(svgEl("line", { x1: m.left, x2: m.left + iw, y1: y(g), y2: y(g), class: "gridline" }));
+      var gl = svgEl("text", { x: m.left - 8, y: y(g) + 4, class: "tick-label", "text-anchor": "end", "font-size": "11" }); gl.textContent = g; svg.appendChild(gl);
+    }
+    F.forEach(function (d) {
+      if (d[0] % 2 === 1 || d[0] === x1) {
+        var t = svgEl("text", { x: x(d[0]), y: m.top + ih + 22, class: "tick-label", "text-anchor": "middle", "font-size": "11" }); t.textContent = String(d[0]); svg.appendChild(t);
+      }
+    });
+    // the pandemic fall: shade it so its spike reads as an exception
+    svg.appendChild(svgEl("rect", { x: x(2019.5), y: m.top, width: x(2020.5) - x(2019.5), height: ih, fill: css("--ink-faint"), opacity: 0.12 }));
+    var pl = svgEl("text", { x: x(2020), y: m.top + 12, class: "tick-label", "text-anchor": "middle", "font-size": "11" }); pl.textContent = "Pandemic"; svg.appendChild(pl);
+    var S = [{ i: 2, name: "Left", col: "--line-benefits" }, { i: 3, name: "Arrived", col: "--line-education" }];
+    S.forEach(function (s) {
+      svg.appendChild(svgEl("path", { d: "M" + F.map(function (d) { return x(d[0]) + "," + y(d[s.i]); }).join(" L"), fill: "none",
+        stroke: css(s.col), "stroke-width": 2.5, "stroke-linejoin": "round", "stroke-linecap": "round" }));
+      F.forEach(function (d) { svg.appendChild(svgEl("circle", { cx: x(d[0]), cy: y(d[s.i]), r: 3, fill: css(s.col), stroke: css("--paper"), "stroke-width": 1.5 })); });
+    });
+    // end labels: the two lines finish within a few students of each other, so stack them
+    var L = F[F.length - 1], ends = S.map(function (s) { return { s: s, v: L[s.i], y: y(L[s.i]) }; }).sort(function (a, b) { return b.v - a.v; });
+    ends[0].ly = Math.min(ends[0].y, ends[1].y) - 8; ends[1].ly = Math.max(ends[0].y, ends[1].y) + 14;
+    if (ends[1].ly - ends[0].ly < 18) ends[1].ly = ends[0].ly + 18;
+    ends.forEach(function (e) {
+      var t = svgEl("text", { x: x(L[0]) + 10, y: e.ly, "font-size": "12.5", fill: css("--ink") });
+      t.textContent = e.s.name + ", " + Math.round(e.v); svg.appendChild(t);
+    });
+    var cv = F.filter(function (d) { return d[0] === 2020; })[0];
+    var tooltip = document.getElementById("sflows-tooltip"), wrap = document.getElementById("sflows-wrap");
+    var cross = svgEl("line", { y1: m.top, y2: m.top + ih, stroke: css("--ink-faint"), "stroke-width": 1, "stroke-dasharray": "3,3", opacity: 0 });
+    svg.appendChild(cross);
+    var hit = svgEl("rect", { x: m.left - 10, y: m.top, width: iw + 20, height: ih, fill: "transparent" });
+    svg.appendChild(hit);
+    hit.addEventListener("mousemove", function (e) {
+      var rect = svg.getBoundingClientRect(), mx = (e.clientX - rect.left) * (W / rect.width);
+      var yr = Math.max(x0, Math.min(x1, Math.round(x0 + (mx - m.left) / iw * (x1 - x0))));
+      var d = F.filter(function (q) { return q[0] === yr; })[0]; if (!d) return;
+      cross.setAttribute("x1", x(yr)); cross.setAttribute("x2", x(yr)); cross.setAttribute("opacity", 1);
+      var row = function (sw, k, v) { return '<div class="tt-row"><span>' + (sw ? '<span class="tt-swatch" style="background:' + css(sw) + '"></span>' : '') + k + '</span><span>' + v + '</span></div>'; };
+      tooltip.innerHTML = '<div class="tt-title">Summer ' + yr + (yr === 2020 ? ", pandemic" : "") + '</div>' +
+        row("--line-benefits", "Left", Math.round(d[2]) + " (" + (100 * d[2] / d[1]).toFixed(1) + "%)") +
+        row("--line-education", "Arrived", Math.round(d[3]) + " (" + (100 * d[3] / d[1]).toFixed(1) + "%)") +
+        row("", "In grades K&ndash;7 in June", Math.round(d[1]).toLocaleString("en-US"));
+      tooltip.style.opacity = 1;
+      var wr = wrap.getBoundingClientRect(), tx = e.clientX - wr.left + 14;
+      if (tx > wr.width - 230) tx = e.clientX - wr.left - 230;
+      tooltip.style.left = tx + "px"; tooltip.style.top = (e.clientY - wr.top - 10) + "px";
+    });
+    hit.addEventListener("mouseleave", function () { tooltip.style.opacity = 0; cross.setAttribute("opacity", 0); });
+    var leg = document.getElementById("sflows-legend");
+    if (leg) leg.innerHTML = S.map(function (s) {
+      return '<div class="legend-item"><span class="legend-swatch" style="background:' + css(s.col) + '"></span><span>' +
+        (s.i === 2 ? "Students who left over the summer" : "Students who arrived over the summer") + '</span></div>';
+    }).join("");
+    var avg = function (a, b, i) { var r = F.filter(function (d) { return d[0] >= a && d[0] <= b; }); return Math.round(r.reduce(function (t, d) { return t + d[i]; }, 0) / r.length); };
+    svg.setAttribute("aria-label", "Line chart of students in grades 1 to 8 who left and arrived over each summer, " + x0 + " to " + x1 +
+      ". From 2010 to 2019, about " + avg(2010, 2019, 2) + " left and " + avg(2010, 2019, 3) + " arrived each summer; from 2023 to 2025, about " +
+      avg(2023, 2025, 2) + " left and " + avg(2023, 2025, 3) + " arrived. In the pandemic summer of 2020, " + Math.round(cv[2]) + " left and " + Math.round(cv[3]) + " arrived.");
+    fillTable("sflows-table", ["Summer", "In grades K&ndash;7 in June", "Left", "Arrived"],
+      F.map(function (d) { return [String(d[0]), Math.round(d[1]).toLocaleString("en-US"), String(Math.round(d[2])), String(Math.round(d[3]))]; }));
   }
 
   // ---- BIRTHS BY TOWN GROUP, indexed to the 2005-09 average (families_by_town.py)
@@ -7666,6 +7747,7 @@ for permanently enlarging the levy, only the first does.&#160;<a class="footnote
     drawWhoSetsChart();
     drawEnrollAssumeChart();
     drawBirthsWatchChart();
+    drawSummerFlowsChart();
     drawBirthsTownsChart();
     drawKpbHousingChart();
     drawStudentsBedroomsChart();

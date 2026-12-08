@@ -53,6 +53,7 @@ STEPS = [
     ("Explorer data", ["python3", "export_dashboard_data.py"]),
     ("chart data in charts.js", ["python3", "sync_chart_data.py"]),
     ("enrollment workbook (and its chart data)", ["python3", "build_enrollment_workbook.py"]),
+    ("Cropper-McKibben forecast rebuilt (cohort-component model)", ["python3", "cohort_component_model.py"]),
     ("towns compared (births, families, housing)", ["python3", "families_by_town.py"]),
     ("what new homes do, year by year", ["python3", "growth_links.py"]),
     ("spending growth by cause, FY2011-25", ["python3", "expense_drivers_tree.py"]),

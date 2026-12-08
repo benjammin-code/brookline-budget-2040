@@ -120,6 +120,8 @@ const SENS = [
   ["families_recent", /^Families moving in: each class 0\.35 point/],
   ["families_more", /^Families moving in: each class 1 point/],
   ["families_fewer", /^Families moving in: each class 0\.5 point a year smaller/],
+  ["families_measured", /^Families moving in at the measured pace/],
+  ["families_fixed", /^Families moving in, the same number every year/],
 ];
 const sens = csv("../output/expense_driver_forecast_sensitivity_fy40.csv");
 for (const [key, re] of SENS) {
@@ -133,7 +135,7 @@ for (const [key, re] of SENS) {
 // enrollment at each families-moving-in level, FY2040 (the Explorer's "Families moving in")
 { const en = m => { const r = runModel(D, Object.assign({}, BASE, { migration: m }), {}); return r.enrollment[r.years.indexOf(2040)]; };
   const e0 = en(0), fmt = v => Math.round(v / 10) * 10;
-  for (const [k, m] of [["recent", 0.0035], ["more", 0.01], ["fewer", -0.005]]) {
+  for (const [k, m] of [["recent", 0.0035], ["more", 0.01], ["fewer", -0.005], ["measured", 0.0075], ["fixed", 0.0175]]) {
     put(`enroll_fy2040_families_${k}`, fmt(en(m)).toLocaleString("en-US"));
     put(`enroll_fy2040_families_${k}_change`, (en(m) >= e0 ? "+" : "−") + fmt(Math.abs(en(m) - e0)).toLocaleString("en-US"));
   } }
@@ -229,6 +231,8 @@ put("runs_out_pay_up1", firstNegative(byLabel(/^Pay growth \+1 point/)));
 put("runs_out_school_pay_psb", firstNegative(byLabel(/^School pay at PSB's forecast/)));
 put("runs_out_staff_keep", firstNegative(byLabel(/^School staff held at the FY2027 level/)));
 put("runs_out_homes_none", firstNegative(byLabel(/^No new homes built/)));
+put("runs_out_families_measured", firstNegative({ ...BASE, migration: 0.0075 }));
+put("runs_out_families_fixed", firstNegative({ ...BASE, migration: 0.0175 }));
 { const r = runModel(D, byLabel(/^School staff held at the FY2027 level/), {});
   put("room_fy2040_staff_keep", signed(r.room[r.years.indexOf(2040)])); }
 put("runs_out_pay_up1_premiums_high", firstNegative({ ...BASE, pay: 0.04, premium_long: 0.10 }));
@@ -348,7 +352,7 @@ const DECIDE = [
   ["staff_follow", "School staff follow enrollment down fully", "base: staff fall half as fast as enrollment", "decide"],
   ["pay_down_half", "Pay growth half a point lower for every group", "base: Town 3.0%", "decide"],
   ["premiums_low", "Health premiums 6.5% a year from FY2030", "base: 8%", "outside"],
-  ["enroll_cm_staff", "Enrollment rebounds, staff follow", "base: NESDEC's decline; rebound per the School Department's forecast", "outside"],
+  ["enroll_cm_staff", "Enrollment rebounds, staff follow", "base: NESDEC's decline; rebound per Cropper-McKibben's forecast", "outside"],
   ["peer_commercial", "Faster growth, led by commercial space", "base: the recent 1.23% a year", "growth"],
   ["peer_even", "Faster growth, half homes and half commercial", "base: the recent 1.23% a year", "growth"],
   ["peer_housing", "Faster growth, led by new homes", "base: the recent 1.23% a year", "growth"],
@@ -403,7 +407,7 @@ put("enroll_fy2034", Math.round(enr(2034)).toLocaleString("en-US"));
       + Math.abs(+r.fy2040_gain_students_staffed_m).toFixed(1) + " million");
     put(`fill_${k}_seats`, (+r.fy2040_gain_students_fill_seats_m < 0 ? "−$" : "$")
       + Math.abs(+r.fy2040_gain_students_fill_seats_m).toFixed(1) + " million"); }); }
-// the two enrollment forecasts' gap in FY2034 (School Department's vs the base case)
+// the two enrollment forecasts' gap in FY2034 (Cropper-McKibben vs the base case)
 { const m = fs.readFileSync("../docs/_build/charts.js", "utf8").match(/var seatsCM = (\[.*?\]);/);
   const cm = JSON.parse(m[1]).find(r => r[0] === 2034)[1];
   put("cm_gap_fy2034", "about " + (Math.round((cm - enr(2034)) / 100) * 100).toLocaleString("en-US")); }

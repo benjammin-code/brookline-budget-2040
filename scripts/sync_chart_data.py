@@ -9,6 +9,7 @@ one from its source:
     seatsNesdec, seatsBase, seatsLevel, seatsRoom, seatsSPH, housingFillData   <- node new_growth_page_data.js
     unitBeData                                          <- output/housing_unit_breakeven_curve.csv
     decisionsData, decisionsRoom                        <- output/expense_driver_forecast_sensitivity_fy40.csv
+    summerFlows                                         <- DESE attrition and October counts (cohort_component_model.dese_flows)
 
 Prints which arrays changed. Run from scripts/ after export_dashboard_data.py and
 housing_unit_breakeven.py:  python3 sync_chart_data.py
@@ -61,6 +62,11 @@ def generated():
     lines["decisionsRoom"] = json.dumps(round(
         float(next(r for r in csv.DictReader(open(HERE.parent / "output" / "expense_driver_forecast_fy26_40.csv"))
                    if r["fiscal_year"] == "2040")["surplus_deficit"]) / 1e6, 1))
+    # students leaving and arriving each summer, grades 1-8 (2026-11-09; topic-enrollment)
+    import cohort_component_model as ccm
+    fl = ccm.dese_flows()
+    lines["summerFlows"] = json.dumps([[f, round(e), round(dp, 1), round(ar, 1)] for f in sorted(fl)
+                                       for e, dp, ar in [ccm.flow_summary(fl, [f])]], separators=(",", ":"))
     return lines
 
 

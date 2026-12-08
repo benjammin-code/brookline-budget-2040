@@ -93,17 +93,17 @@ estimated 518 and 507), has enrollment falling to {{fact:enroll_fy2040_about}} b
 
 {{chart:enroll-seats}}
 
-**Why the base case does not use the School Department's forecast.** The School
-Department plans with a 2023 forecast by Cropper-McKibben, the orange dashed line. It has been
+**Why the base case does not use Cropper-McKibben's forecast.** Cropper-McKibben's 2023
+forecast for the School Department is the orange dashed line. It has been
 closer than NESDEC on total enrollment for the last two years, though NESDEC has been closer for
 kindergarten through grade 8, and it has enrollment rising from FY2029 to
 about 7,400 by FY2034. In the report's own words, the rise comes from new apartments, older
 owners selling homes to families, and young households continuing to move in; it assumes
 about 1,500 new homes from 2020 to 2034, fewer than Brookline's recent pace. The base case
 uses NESDEC because its decline follows births. The children who will start kindergarten
-through fall 2030 are already born, and births have stayed low. The School Department's forecast assumes more births than have been
+through fall 2030 are already born, and births have stayed low. Cropper-McKibben assumes more births than have been
 counted, about 600 a year. If births stay near the counted level, reaching about 7,400 would take
-more families moving in, for every child born here, than at any time in the last twenty years. If the School Department's forecast
+more families moving in, for every child born here, than at any time in the last twenty years. If Cropper-McKibben
 is right, enrollment passes the FY2027 level by FY2029 even without extra homes, and
 the usual math applies. Brookline draws fewer young families than the suburbs mainly because fewer of its homes are
 family-sized; for each family-sized home it has about as many school-age children as Lexington

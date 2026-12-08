@@ -149,11 +149,11 @@ one assumption moves and everything else stays at the base case; a minus sign me
   base case scales each of those classes, and later ones, down to the births that actually
   happened, holding births from 2025 at the 2022 to 2024 average, {{fact:births_ahead}} a year. The 2025
   count, 423, came in a little below that; the base case keeps the average.
-- **Alternative:** The School Department's own forecast ([[Cropper-McKibben]]) has enrollment
+- **Alternative:** [[Cropper-McKibben]]'s 2023 forecast for the School Department has enrollment
   rising again to about 7,400 by FY2034, mostly because it projects more births (about 600 a year).
   If births stay near the counted level, that enrollment would take about
   {{fact:cm_per_birth_fy2034}} students for every resident birth, against a twenty-year high of 0.90.
-- **If it is wrong:** enrollment rebounds as the School Department forecasts, and staff rise with
+- **If it is wrong:** enrollment rebounds as Cropper-McKibben forecasts, and staff rise with
   it, {{fact:fy40_enroll_cm_staff}}. (Staff fall half as fast as enrollment only while it falls;
   students added when it rises are staffed in full.)
 - **More:** [Enrollment: three forecasts compared](@topic-enrollment).
@@ -170,13 +170,21 @@ one assumption moves and everything else stays at the base case; a minus sign me
   assumes. Brookline's Census blocks show children per home rising about a fifth from 2010 to
   2020 within every kind of home, so more families with children can move into the homes Brookline
   already has. These families add students and cost but no new tax revenue, since their homes are
-  already taxed.
+  already taxed. NESDEC's rates also treat arrivals as a share of each class, but state records
+  since 2010 show students arriving each summer falling only about half as fast as enrollment, and
+  most come from outside Massachusetts. As the smaller classes born since 2020 move through the
+  schools, that works out to about 0.75 point a year; if the same number arrived every year, 1.75
+  ([Rebuilding Cropper-McKibben's forecast](@topic-enrollment#rebuilding-cropper-mckibbens-forecast)).
 - **If it is wrong:** each class 0.35 point a year larger, the rate since COVID, enrollment
   {{fact:enroll_fy2040_families_recent}} in FY2040 ({{fact:enroll_fy2040_families_recent_change}}),
   {{fact:fy40_families_recent}}; 1 point a year larger, {{fact:enroll_fy2040_families_more}}
   ({{fact:enroll_fy2040_families_more_change}}), {{fact:fy40_families_more}}; 0.5 point a year smaller,
   {{fact:enroll_fy2040_families_fewer}} ({{fact:enroll_fy2040_families_fewer_change}}),
-  {{fact:fy40_families_fewer}}. The setting applies to children of every age from birth, so
+  {{fact:fy40_families_fewer}}; 0.75 point a year larger, the pace the state's counts show,
+  {{fact:enroll_fy2040_families_measured}} ({{fact:enroll_fy2040_families_measured_change}}),
+  {{fact:fy40_families_measured}}; 1.75 points, the same number arriving every year,
+  {{fact:enroll_fy2040_families_fixed}} ({{fact:enroll_fy2040_families_fixed_change}}),
+  {{fact:fy40_families_fixed}}, with the room running out for good in {{fact:runs_out_families_fixed}}. The setting applies to children of every age from birth, so
   kindergartners per birth move with it.
 - **More:** [Aging homeowners and family-sized homes](@topic-homes-changing-hands),
   [Students from new homes](@topic-new-home-students) and

@@ -1,0 +1,22 @@
+run,period,births,deaths,net_migration,population_end
+"A their births, 2010s migration",2020-2025,2940,1730,1745,66146
+"A their births, 2010s migration",2025-2030,3080,1983,1421,68664
+"A their births, 2010s migration",2030-2035,3140,2204,2080,71680
+"B their births, their child migration (replication)",2020-2025,2940,1730,1911,66312
+"B their births, their child migration (replication)",2025-2030,3080,1983,1710,69119
+"B their births, their child migration (replication)",2030-2035,3140,2203,1859,71915
+"C actual births, their child migration",2020-2025,2325,1728,1845,65633
+"C actual births, their child migration",2025-2030,2293,1980,1572,67518
+"C actual births, their child migration",2030-2035,2302,2201,1657,69276
+"D actual births, 2010s migration",2020-2025,2325,1728,1722,65509
+"D actual births, 2010s migration",2025-2030,2293,1981,1415,67237
+"D actual births, 2010s migration",2030-2035,2304,2201,1972,69311
+"E actual births, arrivals partly a count",2020-2025,2325,1728,1800,65587
+"E actual births, arrivals partly a count",2025-2030,2293,1981,1656,67556
+"E actual births, arrivals partly a count",2030-2035,2303,2201,2231,69890
+"F actual births, arrivals a fixed count",2020-2025,2325,1728,1964,65752
+"F actual births, arrivals a fixed count",2025-2030,2293,1981,2005,68070
+"F actual births, arrivals a fixed count",2030-2035,2303,2201,2507,70679
+Cropper-McKibben Appendix C,2020-2025,2940,1730,1230,65630
+Cropper-McKibben Appendix C,2025-2030,3080,1830,1540,68430
+Cropper-McKibben Appendix C,2030-2035,3140,1980,1310,70920
