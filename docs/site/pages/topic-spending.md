@@ -80,8 +80,8 @@ Three things follow.
 and
 350,000 square feet of commercial space added {{fact:cause_m_new_homes_commercial_space}} a year of
 service cost, {{fact:cause_pct_new_homes_commercial_space}} of the increase. New homes add real costs; they are small
-next to inflation, debt service and staffing levels. [Growth: when a new home pays
-for itself](@topic-growth) takes up whether they pay for themselves.
+next to inflation, debt service and staffing levels. [Growth: when a new home covers its
+costs](@topic-growth) takes up whether they cover their costs.
 
 **About a third was Brookline's own choice.** Staffing levels, routine and
 voter-approved borrowing, retiree health prefunding, and pay and benefits

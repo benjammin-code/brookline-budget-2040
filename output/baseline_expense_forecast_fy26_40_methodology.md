@@ -310,10 +310,10 @@ FY2026 total expenditure: town_assumptions $419,608,130,
 trend_corrected $429,919,228 (identical, as
 expected — both scenarios share the Town's FY2026-2031 base, and only
 diverge starting FY2032). By FY2040: town_assumptions
-$799,006,264, trend_corrected
-$706,929,697 — implied FY2026-2040 CAGR is
+$799,005,703, trend_corrected
+$706,718,456 — implied FY2026-2040 CAGR is
 4.71% (town_assumptions) vs.
-3.62% (trend_corrected).
+3.61% (trend_corrected).
 
 For reference, Phase 1's revenue forecast (`baseline_revenue_forecast_fy26_40.csv`)
 implies a FY2026-2040 CAGR of 2.95% (town_assumptions) / 3.68%

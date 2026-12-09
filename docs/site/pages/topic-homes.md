@@ -13,7 +13,7 @@ summary:
 - The forecast adds {{fact:homes_pace}} homes a year, apartments and condominiums in their recent proportions, each adding about {{fact:homes_value}} of assessed value and 0.244 school children.
 - The Town's list of projects (October 2026) holds about 1,650 net new homes. The base case's next ten years, about 1,430 homes, are about what the list gives when each project is weighted by how often projects at its stage have been built, with Chestnut Hill counted in full; the whole list, or projects not yet proposed, would be over and above it.
 related: topic-growth-links, new-homes, topic-growth, topic-growth-value, topic-enrollment
-updated: 2026-10-31
+updated: 2026-12-09
 ---
 
 ## Five ways of counting
@@ -205,7 +205,7 @@ and 2023 and have no building permit yet.
 |---|---|---|
 | 654-678 Brookline Avenue (micro units over shops) | 154 | Design review, first meeting July 2026 |
 | The Coolidge, Waldo Street | 143 | On hold; the 40B version would be 299 homes |
-| 26 Pleasant Street | 96 | Zoning overlay before the November 17, 2026 Special Town Meeting |
+| 26 Pleasant Street | 96 | Zoning overlay and agreement approved by Town Meeting, November 2026; Planning Board special permit next |
 | Hampton Court, 1223 Beacon Street | 53 | On hold at the applicant's request (123 homes replacing 70) |
 | 429 Harvard Street | 40 | Before the Zoning Board of Appeals |
 | 31 Harvard Street | 1 | Before the Planning Board |

@@ -82,7 +82,12 @@ FIRE_COMPANY_HOMES = round(161 / 5.16 * 1000, -2)
 FIRE_COMPANY_FIREFIGHTERS = 20
 FIRE_COMPANY_COST_FY25 = 3_038_292
 PS_POSITION_COST_FY25 = 123_639
-POLICE_BUDGET_FY27 = 128
+# Sworn police funded by the FY2027 budget as adopted (with the override): 130. The February FY2027
+# Financial Plan, a no-override budget, had 128; the override refills the six positions held open to fund
+# the FY25-27 contract two a year, reaching 134 in FY2029 (Combined Reports, Nov 17, 2026 STM, pp. 20-12
+# and 20-16: "The current budget funds 130 positions"). Changed from 128 on 2026-12-08; the dollars were
+# already right, since FY2027 spending is the adopted budget's.
+POLICE_BUDGET_FY27 = 130
 FIRE_BUDGET_FY27 = 160
 FIRE_COMPANY_OVERTIME_FY25 = 565_512   # the company's own overtime, inside FIRE_COMPANY_COST_FY25
 PS_RESTORE_POSITIONS = {"police": 136 - POLICE_BUDGET_FY27, "fire": 168 - FIRE_BUDGET_FY27}

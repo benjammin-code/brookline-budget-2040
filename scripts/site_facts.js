@@ -159,29 +159,43 @@ function firstShort(a) {
 }
 const byLabel = re => { const t = T.tests.find(t => re.test(t.label)); if (!t) throw new Error("no test " + re); return t.a; };
 put("runs_out_base", firstNegative(BASE));
-// what building permits already say about FY2027-28 new growth (permit_leading_indicator.py)
+// what building permits already say about FY2028 new growth, and how FY2027 came in (permit_leading_indicator.py)
 { const pl = JSON.parse(fs.readFileSync("../output/permit_leading_indicator.json"));
   const tb = csv("../output/permit_leading_indicator.csv");
   const M = v => "$" + Math.round(v / 1e6) + " million", M5 = v => "about $" + Math.round(v / 5e6) * 5 + " million";
   const M1 = v => "$" + (v / 1e6).toFixed(1) + " million";
-  for (const fy of ["2027", "2028"]) { const y = pl.years[fy];
+  // FY2027 is certified: what the 2024 permits had pointed to, and what came in (real estate only)
+  { const c = pl.check_fy2027;
+    put("pl_2027_expected", M5(c.expected_valuation.mid));
+    put("pl_2027_range", M(c.expected_valuation.low) + " to " + M(c.expected_valuation.high));
+    put("pl_2027_certified", M(c.certified_real_estate));
+    put("ng_fy2027_certified", "$" + (pl.certified.applied / 1e6).toFixed(2) + " million");
+    put("pl_2027_miss_pct", Math.round(Math.abs(c.certified_real_estate / c.expected_valuation.mid - 1) * 100) + "%"); }
+  for (const fy of ["2028", "2029"]) { const y = pl.years[fy];
     put(`pl_${fy}_expected`, M5(y.expected_valuation.mid));
     put(`pl_${fy}_range`, M(y.expected_valuation.low) + " to " + M(y.expected_valuation.high));
     put(`pl_${fy}_base`, M5(y.base_valuation));
     put(`pl_${fy}_shortfall`, M1(y.shortfall.mid)); }
   put("pl_effect_fy2028", M1(pl.effect_fy2028.mid));
-  { const v = +byYear[2028].surplus_deficit - pl.effect_fy2028.mid;
-    put("room_fy2028_after_permits", money(Math.abs(v)));
+  put("pl_effect_fy2029", M1(pl.effect_fy2029.mid));
+  // FY2028 sits near zero (2026-12-09, Ben: say "about break-even"): the detail in brackets, room or shortfall
+  { const v = +byYear[2028].surplus_deficit;
+    put("fy2028_balance", v >= 0 ? "about " + money(v) + " of room" : "about " + money(v) + " short"); }
+  put("room_fy2029_trend", money(+byYear[2029].surplus_deficit + pl.effect_fy2029.mid));
+  // since 2026-12-08 the base case's FY2028 already follows the permits (middle of past ratios): what the trend
+  // would have left, and what the lowest past ratio would leave
+  put("room_fy2028_trend", money(+byYear[2028].surplus_deficit + pl.effect_fy2028.mid));
+  { const v = +byYear[2028].surplus_deficit - (pl.years["2028"].shortfall.low - pl.years["2028"].shortfall.mid);
     // reads after "FY2028 would have": room or a shortfall, whichever the numbers give
-    put("fy2028_after_permits", v >= 0 ? "about " + money(v) + " of room" : "a shortfall of about " + money(-v)); }
+    put("fy2028_low_permits", v >= 0 ? "about " + money(v) + " of room" : "a shortfall of about " + money(-v)); }
   put("pl_effect_fy2040", "about " + M1(pl.effect_fy2040.mid).replace(".0 ", " "));
   put("pl_effect_fy2040_range", M1(pl.effect_fy2040.high) + " to " + M1(pl.effect_fy2040.low));
   const tx = y => +tb.find(r => +r.permit_year === y).taxable_permits;
   put("pl_taxable_2024", M(tx(2024))); put("pl_taxable_2025", M(tx(2025)));
   const fitv = tb.filter(r => +r.permit_year >= 2018 && +r.permit_year <= 2023).map(r => +r.taxable_permits);
   put("pl_taxable_fit_range", M(Math.min(...fitv)) + " to " + M(Math.max(...fitv)));
-  put("pl_fy2026_certified", M(pl.certified.valuation));
-  put("pl_fy2026_real_estate", M(pl.certified.real_estate_valuation));
+  put("pl_fy2027_certified", M(pl.certified.valuation));
+  put("pl_fy2027_real_estate", M(pl.certified.real_estate_valuation));
   put("pl_ratio_range", pl.ratio_min.toFixed(2) + " to " + pl.ratio_max.toFixed(2));
   if (pl.partial_year) { put("pl_partial_year", String(pl.partial_year.year));
     put("pl_partial_to_date", M(pl.partial_year.taxable_to_date)); put("pl_partial_annualized", "about " + M5(pl.partial_year.annualized).replace("about ", "")); }
@@ -353,9 +367,9 @@ const DECIDE = [
   ["pay_down_half", "Pay growth half a point lower for every group", "base: Town 3.0%", "decide"],
   ["premiums_low", "Health premiums 6.5% a year from FY2030", "base: 8%", "outside"],
   ["enroll_cm_staff", "Enrollment rebounds, staff follow", "base: NESDEC's decline; rebound per Cropper-McKibben's forecast", "outside"],
-  ["peer_commercial", "Faster growth, led by commercial space", "base: the recent 1.23% a year", "growth"],
-  ["peer_even", "Faster growth, half homes and half commercial", "base: the recent 1.23% a year", "growth"],
-  ["peer_housing", "Faster growth, led by new homes", "base: the recent 1.23% a year", "growth"],
+  ["peer_commercial", "Faster growth, led by commercial space", "base: the recent " + facts.trend_growth_rate + " a year", "growth"],
+  ["peer_even", "Faster growth, half homes and half commercial", "base: the recent " + facts.trend_growth_rate + " a year", "growth"],
+  ["peer_housing", "Faster growth, led by new homes", "base: the recent " + facts.trend_growth_rate + " a year", "growth"],
   ["school_np_extra", "School non-personnel 2 points above prices", "base: prices", "outside"],
   ["inflation_high", "Prices rising 3.5% a year", "base: 2.5%", "outside"],
   ["chca_in_trend", "Chestnut Hill counted inside trend growth", "base: added on top", "growth"],
@@ -363,8 +377,8 @@ const DECIDE = [
   ["homes_none", "No new homes built", "base: about the recent pace; renovation and commercial continue", "growth"],
   ["cost_home_rkg", "Town cost of a new home $1,109 (RKG)", "base: $660, with police and fire in steps", "growth"],
   ["cost_home_low", "Town cost of a new home $230", "base: $660", "growth"],
-  ["ps_restore", "Police and fire back to earlier staffing", "base: FY2027 budget, 128 police and 160 firefighters", "decide"],
-  ["police_step", "Police grow with homes, at the peer ratio", "base: 128 police, with police cost growing a little per home", "decide"],
+  ["ps_restore", "Police and fire back to earlier staffing", "base: FY2027 budget, 130 police rising to 134, and 160 firefighters", "decide"],
+  ["police_step", "Police grow with homes, at the peer ratio", "base: 134 police from FY2029, with police cost growing a little per home", "decide"],
   ["pension_slip", "Pension full funding two years late", "base: FY2030", "outside"],
 ];
 const decisions = DECIDE.map(([key, label, base, kind]) => {

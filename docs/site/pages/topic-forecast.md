@@ -4,7 +4,7 @@ path: forecast/topics/forecast
 title: The forecast: method and results
 layer: topic
 question: How is the forecast built, and how does it compare with the Town's plan?
-answer: The forecast starts from the FY2027 budget Town Meeting adopted and moves each part of it with what drives it, continuing Brookline's FY2011 to FY2025 record. It shows room every year to 2040 where the Town's plan shows a widening gap, and almost all of the difference is the override and school pay.
+answer: The forecast starts from the FY2027 budget Town Meeting adopted and moves each part of it with what drives it, continuing Brookline's FY2011 to FY2025 record. It is about break-even in FY2028 and shows room every year after, to 2040, where the Town's plan shows a widening gap, and almost all of the difference is the override and school pay.
 related: base-case, budget-to-2040, assumptions, explorer
 updated: 2026-10-14
 ---
@@ -77,7 +77,7 @@ plan and apply each difference in turn:
 |---|---|---|---|
 | Start | The Town's plan, FY2031 | | **−$42.7M** |
 | 1. The override | Passed May 2026, four months after the Town's plan was presented. It phases in over three years ($9.9 million in FY2027, $5.6 million in FY2028, $7.8 million in FY2029), and each piece grows with the levy, so by FY2031 it is worth $27.3 million a year | +$27.3M | −$15.5M |
-| 2. New growth | The Town's plan assumes a flat $2.5 million a year; the base case uses the same $2.5 million in FY2027, then continues Brookline's FY2022–26 rate, 1.23% of the levy a year, which grows as the levy does (about {{fact:walk_ng_fy2028}} in FY2028, rising to about {{fact:walk_ng_fy2031}} in FY2031), and adds Chestnut Hill from FY2032 | {{fact:walk_ng}} | {{fact:walk_run2}} |
+| 2. New growth | The Town's plan assumes a flat $2.5 million a year; the base case uses the {{fact:ng_fy2027_certified}} the state certified for FY2027, then continues Brookline's FY2018–27 rate, {{fact:trend_growth_rate}} of the levy a year, which grows as the levy does (about {{fact:walk_ng_fy2028}} in FY2028, rising to about {{fact:walk_ng_fy2031}} in FY2031), and adds Chestnut Hill from FY2032 | {{fact:walk_ng}} | {{fact:walk_run2}} |
 | 3. Other revenue | Both budget local receipts well below what is collected. The difference is growth: the Town's plan grows budgeted receipts about 1.5% a year from FY2027; the base case lets collections grow at their FY2019–25 pace with investment income held flat (budgeted receipts about 1.3% a year) and returns each year's surplus as free cash two years later. By the Town's free cash policy, the free cash left after the capital and reserve uses already counted goes to capital and one-time uses, so the base case does not count it as room. Both grow state aid 2.5% a year. In FY2031: receipts {{fact:walk_rev_receipts}}, free cash {{fact:walk_rev_fc}}, state aid {{fact:walk_rev_sa}}, {{fact:walk_rev_fc_policy}} | {{fact:walk_rev}} | {{fact:walk_run3}} |
 | 4. Schools | The Town's plan uses the School Department's pre-efficiency forecast, with salaries rising about 5% a year, enrollment flat and staffing held constant. The base case has salaries rising about 3.7% a year, enrollment following NESDEC's projected decline, and school staff falling half as fast as enrollment, as they did from FY2019 to FY2025. The 3.7% is the middle of the School Department's own arithmetic for the current contract | {{fact:walk_schools}} | {{fact:walk_run4}} |
 | 5. Town departments | The Town's plan grows Town department spending slowly: matching it would take raises of only about 1.5% a year with staff flat. The base case uses 3.0% (3.5% for Public Safety, plus the fire steps and police positions already agreed), so on this step the base case is the more cautious one | {{fact:walk_town}} | {{fact:walk_run5}} |
@@ -203,7 +203,7 @@ policy.
 | Pensions, retiree health, debt | Town schedules to FY2031; then pensions at the yearly cost of new benefits, growing 3.65% a year (the actuary's payroll growth plus an allowance for longer lives), and retiree health at the Town plan's $43.0 million a year until its liability is paid off, after which that money is held for a decision rather than counted as room | Pension full funding in FY2030; the shift to retiree health in FY2031. The retiree health liability is rolled forward from the FY2024 audit |
 | State aid | 2.5% a year from the adopted FY2027 figure | The Town plan's rate. State aid grew 3.5% a year over FY2015–25, but that includes a one-year rise of 8.6% in FY2019; since FY2019 it has grown 2.0% a year |
 | Free cash, reserves and other non-departmental lines | By Town policy | The reserve fund is 1% of the prior year's net revenue; free cash left after the capital and reserve uses goes to capital and one-time uses |
-| New growth | The Town's budgeted $2.5 million in FY2027; then trend, about 1.23% of the levy a year | FY2022–26 average; Chestnut Hill added from FY2032, per the Planning Department's pipeline. Building permits point to about $2.5 million for FY2027 and lower for FY2028 (below) |
+| New growth | {{fact:ng_fy2027_certified}} in FY2027, as certified; then trend, about {{fact:trend_growth_rate}} of the levy a year | FY2018–27 average, ten years; Chestnut Hill added from FY2032, per the Planning Department's pipeline. FY2027 came in close to what building permits pointed to; they point lower for FY2028 (below) |
 | Cost of a new home | $660 a year of Town services, plus students | The [breakeven test](@topic-growth#the-breakeven-test-and-how-to-apply-it-yourself) |
 
 The base case is deliberately not the most favorable one. A version in which
@@ -221,18 +221,19 @@ directions are shown below as decisions.
 | Spending | {{fact:spending_fy2027}} | {{fact:spending_fy2028}} | {{fact:spending_fy2031}} | {{fact:spending_fy2035}} | {{fact:spending_fy2040}} |
 | **Room** | {{fact:room_fy2027_short}} | **{{fact:room_fy2028_short}}** | **{{fact:room_fy2031_short}}** | {{fact:room_fy2035_short}} | **{{fact:room_fy2040_short}}** |
 
-Read left to right: revenue runs about {{fact:room_fy2028}} ahead of spending in
-FY2028, {{fact:room_2030s_low}} to {{fact:room_2030s_high}} a year from FY2031 through FY2038, and
+Read left to right: revenue is about even with spending in FY2028 ({{fact:fy2028_balance}}), and
+runs {{fact:room_2030s_low}} to {{fact:room_2030s_high}} a year from FY2031 through FY2038, and
 {{fact:room_fy2040}} in FY2040, about 2% of revenue. No further override is
 needed before 2040 if costs keep behaving as they have.
 
-The near years are the thinnest, and the first risk to them is already
-visible. Building permits in 2024 and 2025 were the lowest since at least
-2018. The base case holds FY2027's new growth at the Town's budgeted $2.5 million, about what they
-point to, but they also point to FY2028 new growth well below the trend. If it comes in there,
-FY2028 would have {{fact:fy2028_after_permits}} instead of {{fact:room_fy2028}} of room, and
-because each year's levy builds on the last, the shortfall would carry forward: {{fact:pl_effect_fy2040}} a year by FY2040. The state certifies
-FY2027's new growth this fall, the first test. [What to watch](@watch) follows it.
+The near years are the thinnest. Building permits in 2024 and 2025 were the lowest since at least
+2018. FY2027's new growth, now certified, came in close to what the 2024 permits pointed to, and
+the base case uses it; the 2025 permits and the 2026 permits so far point to new growth well below
+the trend in FY2028 and FY2029, and the base case follows them. FY2028 is about break-even instead of
+having the {{fact:room_fy2028_trend}} of room the trend would give, FY2029 has {{fact:room_fy2029}}
+instead of {{fact:room_fy2029_trend}}, and because each year's levy builds on the last, the shortfall
+carries forward: {{fact:pl_effect_fy2040}} a year by FY2040. The state certifies
+FY2028's new growth in fall 2027. [What to watch](@watch) follows it.
 
 The room grows through the mid-2030s, peaks at about {{fact:room_2030s_high}} in FY2036–38, and
 then narrows a little, mainly because health insurance keeps compounding at
@@ -401,8 +402,8 @@ because voters approved a separate tax that pays that debt service exactly.
 ## The menu of levers
 
 The forecast above sets the terms these levers are measured against, and they are
-not a deficit. On the base case, the override leaves room of about {{fact:room_fy2028}}
-to {{fact:room_2030s_high}} a year through 2040, and no further override is
+not a deficit. On the base case, the override leaves FY2028 about break-even and room of up to
+{{fact:room_2030s_high}} a year after it, through 2040, and no further override is
 needed within the window. Against that, four decisions are each worth {{fact:four_decisions_low}}
 to {{fact:four_decisions_high}} a year by FY2040. So the question is not "how do we
 close a gap." It is: **which decisions use the room, which protect it, and
@@ -591,7 +592,7 @@ it is worth repeating here because the balance sheet is the most
 encouraging finding in the forecast and it is the one most exposed to a
 single omission.
 
-**Which per-pupil cost basis is right at scale.** [Growth: when a new home pays for itself](@topic-growth) covers this
+**Which per-pupil cost basis is right at scale.** [Growth: when a new home covers its costs](@topic-growth) covers this
 properly, and it is repeated here only because it propagates: the
 difference between {{fact:student_cost}} marginal and $26,683 average per pupil decides
 every marginal residential project, and the correct basis shifts from the

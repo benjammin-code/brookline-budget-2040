@@ -6,7 +6,7 @@ layer: topic
 question: When would Brookline need another override, and what would prevent it?
 answer: Not in the base case. It would if pay or health costs run higher than the base case assumes, if school staff are held steady as enrollment falls, or if enrollment rebounds and staff follow it; faster growth from commercial space would cover pay running a point high.
 summary:
-- In the base case, no: revenue covers spending every year to 2040, with school staff falling about half as fast as enrollment, as they have since FY2019.
+- In the base case, no: revenue is about even with spending in FY2028 and covers it every year after, to 2040, with school staff falling about half as fast as enrollment, as they have since FY2019.
 - Held at the FY2027 level instead, school staff would leave FY2028 a little short and use up the room for good from {{fact:runs_out_staff_keep}}.
 - If pay runs one point higher for all staff, the budget falls short in FY2028 and for good from {{fact:runs_out_pay_up1}}. Closing the gap would take an override of about {{fact:bill_override_amount}}, about {{fact:bill_override_sf_extra_fy2040}} a year on the median single-family bill by FY2040.
 - Other risks run out sooner or later: health premiums at 10% in {{fact:runs_out_premiums_high}}, enrollment rebounding with staff following in {{fact:runs_out_enroll_cm_staff}}, school pay at the School Department's forecast in {{fact:runs_out_school_pay_psb}}, and pay and premiums both high in {{fact:runs_out_pay_up1_premiums_high}}.
@@ -16,15 +16,17 @@ related: topic-growth, topic-forecast, explorer
 updated: 2026-10-15
 ---
 
-The [base case](@base-case) leaves room every year to 2040. This page changes one assumption
+The [base case](@base-case) is about break-even in FY2028 and leaves room every year after, to 2040. This page changes one assumption
 at a time and asks when that room would run out, and what would keep it from running out.
 
-The nearest years are the thinnest. FY2028 has {{fact:room_fy2028}} of room. The base case holds
-FY2027's new growth at the Town's budgeted $2.5 million, about what building permits in 2024 and
-2025 point to, but the permits also point to FY2028 new growth well below the trend. If FY2028's
-comes in that low, FY2028 would have {{fact:fy2028_after_permits}}, and each later year less, growing to
-{{fact:pl_effect_fy2040}} by FY2040. That alone would not bring an override, but it leaves little margin
-for anything else in those years.
+The nearest years are the thinnest. FY2027's new growth, now certified, came in close to what
+building permits in 2024 pointed to, and the base case uses it. The 2025 permits and the 2026
+permits so far point to new growth well below the trend in FY2028 and FY2029, and the base case
+follows them, so FY2028 is about break-even ({{fact:fy2028_balance}}) and FY2029 has
+{{fact:room_fy2029}} of room; at the trend they would have had {{fact:room_fy2028_trend}} and
+{{fact:room_fy2029_trend}}. Those weak years carry into every later levy and leave
+{{fact:pl_effect_fy2040}} less room by FY2040. It does not
+bring an override, but it leaves little margin for anything else in those years.
 
 ## What could use up the room
 
@@ -77,8 +79,8 @@ design and the school budget:
 | Pay one point higher, with growth at the peer rate from new homes | {{fact:runs_out_pay_up1_housing}} |
 | Pay one point higher, with growth at the peer rate from commercial space | {{fact:runs_out_pay_up1_commercial}} |
 
-Each year shown is when the room goes below zero and stays there through FY2040. With only
-{{fact:room_fy2028}} of room in FY2028, most of these settings also leave that year a little short.
+Each year shown is when the room goes below zero and stays there through FY2040. FY2028 is about
+break-even in the base case, so most of these settings leave that year a little short as well.
 
 The last two rows are where commercial building matters to a household. New commercial property
 pays its own tax, so under [[Proposition 2½]] it raises the town's total without raising anyone
@@ -103,13 +105,13 @@ Roadmap's fiscal goal.
 ## Growth helps, and its kind matters
 
 Brookline's tax base has grown from new growth at about {{fact:trend_growth_rate}} of the levy a
-year over FY2022 to FY2026, slower than most comparable towns. Growth builds slowly, because each
+year over the ten years FY2018 to FY2027, slower than most comparable towns. Growth builds slowly, because each
 year's addition stacks on the last: at the pace of the fastest-growing fifth of Massachusetts
 towns, {{fact:peer_growth_rate}} of the levy a year, it adds about
 {{fact:growth_peer_even_gain_fy2030}} a year of room by FY2030 and {{fact:fy40_peer_even_abs}} by
 FY2040. What is built matters as much as how much: reaching that pace through commercial space
 would add {{fact:fy40_peer_commercial_abs}} a year by FY2040, and through new homes alone,
-{{fact:fy40_peer_housing_abs}}. [Growth: when a new home pays for itself](@topic-growth) explains the
+{{fact:fy40_peer_housing_abs}}. [Growth: when a new home covers its costs](@topic-growth) explains the
 difference. Building fewer homes than the recent pace would not help: with half as many, FY2040
 would have {{fact:fy40_homes_half_abs}} less room, and with none, {{fact:fy40_homes_none_abs}} less.
 

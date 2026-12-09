@@ -1,541 +1,541 @@
 growth_scenario,fiscal_year,growth_type,annual_revenue,annual_cost,net
-trend_continues,2026,New residential units,602333,515050,87283
-trend_continues,2026,Residential renovation,1870298,0,1870298
-trend_continues,2026,New commercial space,24546,3390,21156
-trend_continues,2026,Commercial renovation,391820,0,391820
-trend_continues,2026,Personal property,699368,0,699368
+trend_continues,2026,New residential units,667485,569008,98477
+trend_continues,2026,Residential renovation,1659868,0,1659868
+trend_continues,2026,New commercial space,26720,3691,23029
+trend_continues,2026,Commercial renovation,455603,0,455603
+trend_continues,2026,Personal property,732201,0,732201
 trend_continues,2026,Chestnut Hill (CHCA),0,0,0
-trend_continues,2027,New residential units,1037034,858417,178618
-trend_continues,2027,Residential renovation,3220084,0,3220084
-trend_continues,2027,New commercial space,42261,5742,36518
-trend_continues,2027,Commercial renovation,674596,0,674596
-trend_continues,2027,Personal property,1204099,0,1204099
+trend_continues,2027,New residential units,1260178,1020289,239889
+trend_continues,2027,Residential renovation,3133747,0,3133747
+trend_continues,2027,New commercial space,50446,6666,43780
+trend_continues,2027,Commercial renovation,860156,0,860156
+trend_continues,2027,Personal property,1382358,0,1382358
 trend_continues,2027,Chestnut Hill (CHCA),0,0,0
-trend_continues,2028,New residential units,1734468,1446392,288076
-trend_continues,2028,Residential renovation,5385681,0,5385681
-trend_continues,2028,New commercial space,70682,9775,60908
-trend_continues,2028,Commercial renovation,1128279,0,1128279
-trend_continues,2028,Personal property,2013889,0,2013889
+trend_continues,2028,New residential units,1833113,1461725,371388
+trend_continues,2028,Residential renovation,4558490,0,4558490
+trend_continues,2028,New commercial space,73381,9587,63795
+trend_continues,2028,Commercial renovation,1251222,0,1251222
+trend_continues,2028,Personal property,2234610,0,2234610
 trend_continues,2028,Chestnut Hill (CHCA),0,0,0
-trend_continues,2029,New residential units,2486034,2088720,397313
-trend_continues,2029,Residential renovation,7719360,0,7719360
-trend_continues,2029,New commercial space,101310,14244,87066
-trend_continues,2029,Commercial renovation,1617176,0,1617176
-trend_continues,2029,Personal property,2886531,0,2886531
+trend_continues,2029,New residential units,2464859,1960840,504020
+trend_continues,2029,Residential renovation,6129487,0,6129487
+trend_continues,2029,New commercial space,98670,12895,85775
+trend_continues,2029,Commercial renovation,1682432,0,1682432
+trend_continues,2029,Personal property,3150534,0,3150534
 trend_continues,2029,Chestnut Hill (CHCA),0,0,0
-trend_continues,2030,New residential units,3299008,2784517,514491
-trend_continues,2030,Residential renovation,10243719,0,10243719
-trend_continues,2030,New commercial space,134440,19212,115228
-trend_continues,2030,Commercial renovation,2146020,0,2146020
-trend_continues,2030,Personal property,3830474,0,3830474
+trend_continues,2030,New residential units,3355682,2651657,704025
+trend_continues,2030,Residential renovation,8344741,0,8344741
+trend_continues,2030,New commercial space,134329,17666,116663
+trend_continues,2030,Commercial renovation,2290478,0,2290478
+trend_continues,2030,Personal property,4138895,0,4138895
 trend_continues,2030,Chestnut Hill (CHCA),0,0,0
-trend_continues,2031,New residential units,4160350,3532042,628307
-trend_continues,2031,Residential renovation,12918264,0,12918264
-trend_continues,2031,New commercial space,169541,24621,144920
-trend_continues,2031,Commercial renovation,2706327,0,2706327
-trend_continues,2031,Personal property,4830577,0,4830577
+trend_continues,2031,New residential units,4299613,3393982,905631
+trend_continues,2031,Residential renovation,10692062,0,10692062
+trend_continues,2031,New commercial space,172116,22861,149254
+trend_continues,2031,Commercial renovation,2934775,0,2934775
+trend_continues,2031,Personal property,5185792,0,5185792
 trend_continues,2031,Chestnut Hill (CHCA),0,0,0
-trend_continues,2032,New residential units,5072316,4334730,737586
-trend_continues,2032,Residential renovation,15750001,0,15750001
-trend_continues,2032,New commercial space,206705,30502,176204
-trend_continues,2032,Commercial renovation,3299565,0,3299565
-trend_continues,2032,Personal property,5889460,0,5889460
-trend_continues,2032,Chestnut Hill (CHCA),2308294,521309,1786985
-trend_continues,2033,New residential units,6041375,5196252,845123
-trend_continues,2033,Residential renovation,18759016,0,18759016
-trend_continues,2033,New commercial space,246196,36914,209282
-trend_continues,2033,Commercial renovation,3929943,0,3929943
-trend_continues,2033,Personal property,7014634,0,7014634
-trend_continues,2033,Chestnut Hill (CHCA),4728803,1081466,3647337
-trend_continues,2034,New residential units,7070340,6120544,949796
-trend_continues,2034,Residential renovation,21954047,0,21954047
-trend_continues,2034,New commercial space,288128,43899,244229
-trend_continues,2034,Commercial renovation,4599289,0,4599289
-trend_continues,2034,Personal property,8209365,0,8209365
-trend_continues,2034,Chestnut Hill (CHCA),7266310,1682952,5583357
-trend_continues,2035,New residential units,8162152,7111820,1050333
-trend_continues,2035,Residential renovation,25344224,0,25344224
-trend_continues,2035,New commercial space,332621,51500,281122
-trend_continues,2035,Commercial renovation,5309518,0,5309518
-trend_continues,2035,Personal property,9477068,0,9477068
-trend_continues,2035,Chestnut Hill (CHCA),7440598,1746313,5694284
-trend_continues,2036,New residential units,9315438,8174599,1140839
-trend_continues,2036,Residential renovation,28925279,0,28925279
-trend_continues,2036,New commercial space,379620,59731,319889
-trend_continues,2036,Commercial renovation,6059736,0,6059736
-trend_continues,2036,Personal property,10816147,0,10816147
-trend_continues,2036,Chestnut Hill (CHCA),7619112,1812415,5806697
-trend_continues,2037,New residential units,10533009,9306450,1226559
-trend_continues,2037,Residential renovation,32705948,0,32705948
-trend_continues,2037,New commercial space,429238,68637,360601
-trend_continues,2037,Commercial renovation,6851773,0,6851773
-trend_continues,2037,Personal property,12229867,0,12229867
-trend_continues,2037,Chestnut Hill (CHCA),7801957,1881400,5920557
-trend_continues,2038,New residential units,11817797,10519253,1298544
-trend_continues,2038,Residential renovation,36695333,0,36695333
-trend_continues,2038,New commercial space,481595,78265,403330
-trend_continues,2038,Commercial renovation,7687534,0,7687534
-trend_continues,2038,Personal property,13721634,0,13721634
-trend_continues,2038,Chestnut Hill (CHCA),7989237,1953418,6035819
-trend_continues,2039,New residential units,13172857,11818546,1354312
-trend_continues,2039,Residential renovation,40902916,0,40902916
-trend_continues,2039,New commercial space,536816,88668,448149
-trend_continues,2039,Commercial renovation,8569007,0,8569007
-trend_continues,2039,Personal property,15294993,0,15294993
-trend_continues,2039,Chestnut Hill (CHCA),8181064,2028631,6152433
-trend_continues,2040,New residential units,14601371,13202063,1399308
-trend_continues,2040,Residential renovation,45338578,0,45338578
-trend_continues,2040,New commercial space,595031,99898,495132
-trend_continues,2040,Commercial renovation,9498262,0,9498262
-trend_continues,2040,Personal property,16953638,0,16953638
-trend_continues,2040,Chestnut Hill (CHCA),8377546,2107207,6270339
-peer_target_residential_led,2026,New residential units,2918063,2486955,431108
-peer_target_residential_led,2026,Residential renovation,1870298,0,1870298
-peer_target_residential_led,2026,New commercial space,24546,3390,21156
-peer_target_residential_led,2026,Commercial renovation,391820,0,391820
-peer_target_residential_led,2026,Personal property,699368,0,699368
+trend_continues,2032,New residential units,5299127,4185256,1113871
+trend_continues,2032,Residential renovation,13177606,0,13177606
+trend_continues,2032,New commercial space,212127,28511,183615
+trend_continues,2032,Commercial renovation,3617012,0,3617012
+trend_continues,2032,Personal property,6293948,0,6293948
+trend_continues,2032,Chestnut Hill (CHCA),2306151,521309,1784842
+trend_continues,2033,New residential units,6361360,5034646,1326714
+trend_continues,2033,Residential renovation,15819115,0,15819115
+trend_continues,2033,New commercial space,254648,34675,219973
+trend_continues,2033,Commercial renovation,4342057,0,4342057
+trend_continues,2033,Personal property,7471196,0,7471196
+trend_continues,2033,Chestnut Hill (CHCA),4724095,1081466,3642629
+trend_continues,2034,New residential units,7489400,5952503,1536897
+trend_continues,2034,Residential renovation,18624269,0,18624269
+trend_continues,2034,New commercial space,299803,41390,258413
+trend_continues,2034,Commercial renovation,5112020,0,5112020
+trend_continues,2034,Personal property,8720932,0,8720932
+trend_continues,2034,Chestnut Hill (CHCA),7258585,1682952,5575632
+trend_continues,2035,New residential units,8686473,6937049,1749424
+trend_continues,2035,Residential renovation,21601090,0,21601090
+trend_continues,2035,New commercial space,347722,48699,299023
+trend_continues,2035,Commercial renovation,5929103,0,5929103
+trend_continues,2035,Personal property,10046703,0,10046703
+trend_continues,2035,Chestnut Hill (CHCA),7432679,1746313,5686365
+trend_continues,2036,New residential units,9951028,7985793,1965235
+trend_continues,2036,Residential renovation,24745723,0,24745723
+trend_continues,2036,New commercial space,398342,56616,341726
+trend_continues,2036,Commercial renovation,6792247,0,6792247
+trend_continues,2036,Personal property,11446814,0,11446814
+trend_continues,2036,Chestnut Hill (CHCA),7610996,1812415,5798581
+trend_continues,2037,New residential units,11286150,9109988,2176162
+trend_continues,2037,Residential renovation,28065837,0,28065837
+trend_continues,2037,New commercial space,451788,65184,386604
+trend_continues,2037,Commercial renovation,7703558,0,7703558
+trend_continues,2037,Personal property,12924658,0,12924658
+trend_continues,2037,Chestnut Hill (CHCA),7793638,1881400,5912238
+trend_continues,2038,New residential units,12695051,10314775,2380276
+trend_continues,2038,Residential renovation,31569422,0,31569422
+trend_continues,2038,New commercial space,508186,74448,433739
+trend_continues,2038,Commercial renovation,8665228,0,8665228
+trend_continues,2038,Personal property,14483765,0,14483765
+trend_continues,2038,Chestnut Hill (CHCA),7980710,1953418,6027292
+trend_continues,2039,New residential units,14181078,11597786,2583292
+trend_continues,2039,Residential renovation,35264800,0,35264800
+trend_continues,2039,New commercial space,567672,84459,483213
+trend_continues,2039,Commercial renovation,9679541,0,9679541
+trend_continues,2039,Personal property,16127817,0,16127817
+trend_continues,2039,Chestnut Hill (CHCA),8172324,2028631,6143693
+trend_continues,2040,New residential units,15747718,12972176,2775541
+trend_continues,2040,Residential renovation,39160643,0,39160643
+trend_continues,2040,New commercial space,630385,95268,535116
+trend_continues,2040,Commercial renovation,10748879,0,10748879
+trend_continues,2040,Personal property,17860647,0,17860647
+trend_continues,2040,Chestnut Hill (CHCA),8368587,2107207,6261380
+peer_target_residential_led,2026,New residential units,3029704,2585060,444644
+peer_target_residential_led,2026,Residential renovation,1659868,0,1659868
+peer_target_residential_led,2026,New commercial space,26720,3691,23029
+peer_target_residential_led,2026,Commercial renovation,455603,0,455603
+peer_target_residential_led,2026,Personal property,732201,0,732201
 peer_target_residential_led,2026,Chestnut Hill (CHCA),0,0,0
-peer_target_residential_led,2027,New residential units,4226625,3497434,729190
-peer_target_residential_led,2027,Residential renovation,2709004,0,2709004
-peer_target_residential_led,2027,New commercial space,35554,4820,30734
-peer_target_residential_led,2027,Commercial renovation,567526,0,567526
-peer_target_residential_led,2027,Personal property,1012989,0,1012989
+peer_target_residential_led,2027,New residential units,4673878,3806464,867413
+peer_target_residential_led,2027,Residential renovation,2560653,0,2560653
+peer_target_residential_led,2027,New commercial space,41220,5475,35745
+peer_target_residential_led,2027,Commercial renovation,702852,0,702852
+peer_target_residential_led,2027,Personal property,1129555,0,1129555
 peer_target_residential_led,2027,Chestnut Hill (CHCA),0,0,0
-peer_target_residential_led,2028,New residential units,7585480,6311993,1273487
-peer_target_residential_led,2028,Residential renovation,4861824,0,4861824
-peer_target_residential_led,2028,New commercial space,63807,8824,54983
-peer_target_residential_led,2028,Commercial renovation,1018533,0,1018533
-peer_target_residential_led,2028,Personal property,1818001,0,1818001
+peer_target_residential_led,2028,New residential units,5332155,4364731,967424
+peer_target_residential_led,2028,Residential renovation,3971069,0,3971069
+peer_target_residential_led,2028,New commercial space,63924,8360,55564
+peer_target_residential_led,2028,Commercial renovation,1089985,0,1089985
+peer_target_residential_led,2028,Personal property,1975487,0,1975487
 peer_target_residential_led,2028,Chestnut Hill (CHCA),0,0,0
-peer_target_residential_led,2029,New residential units,11232012,9420555,1811457
-peer_target_residential_led,2029,Residential renovation,7199024,0,7199024
-peer_target_residential_led,2029,New commercial space,94482,13297,81185
-peer_target_residential_led,2029,Commercial renovation,1508168,0,1508168
-peer_target_residential_led,2029,Personal property,2691960,0,2691960
+peer_target_residential_led,2029,New residential units,6051377,4987353,1064025
+peer_target_residential_led,2029,Residential renovation,5527380,0,5527380
+peer_target_residential_led,2029,New commercial space,88977,11632,77345
+peer_target_residential_led,2029,Commercial renovation,1517164,0,1517164
+peer_target_residential_led,2029,Personal property,2884933,0,2884933
 peer_target_residential_led,2029,Chestnut Hill (CHCA),0,0,0
-peer_target_residential_led,2030,New residential units,15204701,12815419,2389282
-peer_target_residential_led,2030,Residential renovation,9745272,0,9745272
-peer_target_residential_led,2030,New commercial space,127899,18305,109594
-peer_target_residential_led,2030,Commercial renovation,2041597,0,2041597
-peer_target_residential_led,2030,Personal property,3644089,0,3644089
+peer_target_residential_led,2030,New residential units,9966396,7971578,1994817
+peer_target_residential_led,2030,Residential renovation,7727581,0,7727581
+peer_target_residential_led,2030,New commercial space,124394,16365,108029
+peer_target_residential_led,2030,Commercial renovation,2121079,0,2121079
+peer_target_residential_led,2030,Personal property,3866653,0,3866653
 peer_target_residential_led,2030,Chestnut Hill (CHCA),0,0,0
-peer_target_residential_led,2031,New residential units,19444025,16480947,2963078
-peer_target_residential_led,2031,Residential renovation,12462416,0,12462416
-peer_target_residential_led,2031,New commercial space,163559,23796,139763
-peer_target_residential_led,2031,Commercial renovation,2610829,0,2610829
-peer_target_residential_led,2031,Personal property,4660121,0,4660121
+peer_target_residential_led,2031,New residential units,14149862,11194389,2955473
+peer_target_residential_led,2031,Residential renovation,10076238,0,10076238
+peer_target_residential_led,2031,New commercial space,162201,21558,140643
+peer_target_residential_led,2031,Commercial renovation,2765742,0,2765742
+peer_target_residential_led,2031,Personal property,4914140,0,4914140
 peer_target_residential_led,2031,Chestnut Hill (CHCA),0,0,0
-peer_target_residential_led,2032,New residential units,23964231,20430029,3534201
-peer_target_residential_led,2032,Residential renovation,15359587,0,15359587
-peer_target_residential_led,2032,New commercial space,201582,29809,171773
-peer_target_residential_led,2032,Commercial renovation,3217776,0,3217776
-peer_target_residential_led,2032,Personal property,5743472,0,5743472
-peer_target_residential_led,2032,Chestnut Hill (CHCA),2308294,521309,1786985
-peer_target_residential_led,2033,New residential units,28800208,24700844,4099365
-peer_target_residential_led,2033,Residential renovation,18459149,0,18459149
-peer_target_residential_led,2033,New commercial space,242262,36412,205850
-peer_target_residential_led,2033,Commercial renovation,3867122,0,3867122
-peer_target_residential_led,2033,Personal property,6902504,0,6902504
-peer_target_residential_led,2033,Chestnut Hill (CHCA),4728803,1081466,3647337
-peer_target_residential_led,2034,New residential units,33969556,29316564,4652992
-peer_target_residential_led,2034,Residential renovation,21772380,0,21772380
-peer_target_residential_led,2034,New commercial space,285745,43653,242092
-peer_target_residential_led,2034,Commercial renovation,4561232,0,4561232
-peer_target_residential_led,2034,Personal property,8141434,0,8141434
-peer_target_residential_led,2034,Chestnut Hill (CHCA),7266310,1682952,5583357
-peer_target_residential_led,2035,New residential units,39490770,34302095,5188674
-peer_target_residential_led,2035,Residential renovation,25311137,0,25311137
-peer_target_residential_led,2035,New commercial space,332189,51585,280604
-peer_target_residential_led,2035,Commercial renovation,5302588,0,5302588
-peer_target_residential_led,2035,Personal property,9464695,0,9464695
-peer_target_residential_led,2035,Chestnut Hill (CHCA),7440598,1746313,5694284
-peer_target_residential_led,2036,New residential units,45361748,39670231,5691517
-peer_target_residential_led,2036,Residential renovation,29074070,0,29074070
-peer_target_residential_led,2036,New commercial space,381575,60234,321341
-peer_target_residential_led,2036,Commercial renovation,6090909,0,6090909
-peer_target_residential_led,2036,Personal property,10871784,0,10871784
-peer_target_residential_led,2036,Chestnut Hill (CHCA),7619112,1812415,5806697
-peer_target_residential_led,2037,New residential units,51600830,45440796,6160034
-peer_target_residential_led,2037,Residential renovation,33072936,0,33072936
-peer_target_residential_led,2037,New commercial space,434057,69653,364404
-peer_target_residential_led,2037,Commercial renovation,6928656,0,6928656
-peer_target_residential_led,2037,Personal property,12367095,0,12367095
-peer_target_residential_led,2037,Chestnut Hill (CHCA),7801957,1881400,5920557
-peer_target_residential_led,2038,New residential units,58227250,51649608,6577642
-peer_target_residential_led,2038,Residential renovation,37320060,0,37320060
-peer_target_residential_led,2038,New commercial space,489797,79905,409892
-peer_target_residential_led,2038,Commercial renovation,7818413,0,7818413
-peer_target_residential_led,2038,Personal property,13955240,0,13955240
-peer_target_residential_led,2038,Chestnut Hill (CHCA),7989237,1953418,6035819
-peer_target_residential_led,2039,New residential units,65261176,58320069,6941108
-peer_target_residential_led,2039,Residential renovation,41828371,0,41828371
-peer_target_residential_led,2039,New commercial space,548965,91054,457911
-peer_target_residential_led,2039,Commercial renovation,8762887,0,8762887
-peer_target_residential_led,2039,Personal property,15641051,0,15641051
-peer_target_residential_led,2039,Chestnut Hill (CHCA),8181064,2028631,6152433
-peer_target_residential_led,2040,New residential units,72723757,65493071,7230686
-peer_target_residential_led,2040,Residential renovation,46611422,0,46611422
-peer_target_residential_led,2040,New commercial space,611739,103171,508569
-peer_target_residential_led,2040,Commercial renovation,9764918,0,9764918
-peer_target_residential_led,2040,Personal property,17429597,0,17429597
-peer_target_residential_led,2040,Chestnut Hill (CHCA),8377546,2107207,6270339
-peer_target_commercial_led,2026,New residential units,602333,515050,87283
-peer_target_commercial_led,2026,Residential renovation,1870298,0,1870298
-peer_target_commercial_led,2026,New commercial space,2340277,323217,2017060
-peer_target_commercial_led,2026,Commercial renovation,391820,0,391820
-peer_target_commercial_led,2026,Personal property,699368,0,699368
+peer_target_residential_led,2032,New residential units,18616217,14672313,3943905
+peer_target_residential_led,2032,Residential renovation,12581297,0,12581297
+peer_target_residential_led,2032,New commercial space,202526,27247,175279
+peer_target_residential_led,2032,Commercial renovation,3453335,0,3453335
+peer_target_residential_led,2032,Personal property,6030904,0,6030904
+peer_target_residential_led,2032,Chestnut Hill (CHCA),2306151,521309,1784842
+peer_target_residential_led,2033,New residential units,23401297,18441722,4959575
+peer_target_residential_led,2033,Residential renovation,15262426,0,15262426
+peer_target_residential_led,2033,New commercial space,245685,33497,212188
+peer_target_residential_led,2033,Commercial renovation,4189255,0,4189255
+peer_target_residential_led,2033,Personal property,7225630,0,7225630
+peer_target_residential_led,2033,Chestnut Hill (CHCA),4724095,1081466,3642629
+peer_target_residential_led,2034,New residential units,28522982,22523859,5999123
+peer_target_residential_led,2034,Residential renovation,18129459,0,18129459
+peer_target_residential_led,2034,New commercial space,291837,40356,251481
+peer_target_residential_led,2034,Commercial renovation,4976202,0,4976202
+peer_target_residential_led,2034,Personal property,8502662,0,8502662
+peer_target_residential_led,2034,Chestnut Hill (CHCA),7258585,1682952,5575632
+peer_target_residential_led,2035,New residential units,34000073,26941563,7058509
+peer_target_residential_led,2035,Residential renovation,21192731,0,21192731
+peer_target_residential_led,2035,New commercial space,341148,47872,293276
+peer_target_residential_led,2035,Commercial renovation,5817014,0,5817014
+peer_target_residential_led,2035,Personal property,9866567,0,9866567
+peer_target_residential_led,2035,Chestnut Hill (CHCA),7432679,1746313,5686365
+peer_target_residential_led,2036,New residential units,39829995,31698423,8131572
+peer_target_residential_led,2036,Residential renovation,24450873,0,24450873
+peer_target_residential_led,2036,New commercial space,393596,56072,337524
+peer_target_residential_led,2036,Commercial renovation,6711315,0,6711315
+peer_target_residential_led,2036,Personal property,11316749,0,11316749
+peer_target_residential_led,2036,Chestnut Hill (CHCA),7610996,1812415,5798581
+peer_target_residential_led,2037,New residential units,46031356,36825600,9205757
+peer_target_residential_led,2037,Residential renovation,27914115,0,27914115
+peer_target_residential_led,2037,New commercial space,449345,65006,384339
+peer_target_residential_led,2037,Commercial renovation,7661912,0,7661912
+peer_target_residential_led,2037,Personal property,12857729,0,12857729
+peer_target_residential_led,2037,Chestnut Hill (CHCA),7793638,1881400,5912238
+peer_target_residential_led,2038,New residential units,52623670,42342076,10281594
+peer_target_residential_led,2038,Residential renovation,31593190,0,31593190
+peer_target_residential_led,2038,New commercial space,508568,74732,433836
+peer_target_residential_led,2038,Commercial renovation,8671750,0,8671750
+peer_target_residential_led,2038,Personal property,14494248,0,14494248
+peer_target_residential_led,2038,Chestnut Hill (CHCA),7980710,1953418,6027292
+peer_target_residential_led,2039,New residential units,59627402,48275488,11351914
+peer_target_residential_led,2039,Residential renovation,35499351,0,35499351
+peer_target_residential_led,2039,New commercial space,571448,85314,486134
+peer_target_residential_led,2039,Commercial renovation,9743920,0,9743920
+peer_target_residential_led,2039,Personal property,16231280,0,16231280
+peer_target_residential_led,2039,Chestnut Hill (CHCA),8172324,2028631,6143693
+peer_target_residential_led,2040,New residential units,67064013,54663766,12400247
+peer_target_residential_led,2040,Residential renovation,39644398,0,39644398
+peer_target_residential_led,2040,New commercial space,638172,96816,541356
+peer_target_residential_led,2040,Commercial renovation,10881659,0,10881659
+peer_target_residential_led,2040,Personal property,18074038,0,18074038
+peer_target_residential_led,2040,Chestnut Hill (CHCA),8368587,2107207,6261380
+peer_target_commercial_led,2026,New residential units,667485,569008,98477
+peer_target_commercial_led,2026,Residential renovation,1659868,0,1659868
+peer_target_commercial_led,2026,New commercial space,2388939,329937,2059002
+peer_target_commercial_led,2026,Commercial renovation,455603,0,455603
+peer_target_commercial_led,2026,Personal property,732201,0,732201
 peer_target_commercial_led,2026,Chestnut Hill (CHCA),0,0,0
-peer_target_commercial_led,2027,New residential units,872440,725975,146465
-peer_target_commercial_led,2027,Residential renovation,2709004,0,2709004
-peer_target_commercial_led,2027,New commercial space,3389739,459508,2930231
-peer_target_commercial_led,2027,Commercial renovation,567526,0,567526
-peer_target_commercial_led,2027,Personal property,1012989,0,1012989
+peer_target_commercial_led,2027,New residential units,1029719,838796,190923
+peer_target_commercial_led,2027,Residential renovation,2560653,0,2560653
+peer_target_commercial_led,2027,New commercial space,3685379,489520,3195859
+peer_target_commercial_led,2027,Commercial renovation,702852,0,702852
+peer_target_commercial_led,2027,Personal property,1129555,0,1129555
 peer_target_commercial_led,2027,Chestnut Hill (CHCA),0,0,0
-peer_target_commercial_led,2028,New residential units,1565759,1308397,257362
-peer_target_commercial_led,2028,Residential renovation,4861824,0,4861824
-peer_target_commercial_led,2028,New commercial space,6083529,841357,5242172
-peer_target_commercial_led,2028,Commercial renovation,1018533,0,1018533
-peer_target_commercial_led,2028,Personal property,1818001,0,1818001
+peer_target_commercial_led,2028,New residential units,1596892,1272621,324272
+peer_target_commercial_led,2028,Residential renovation,3971069,0,3971069
+peer_target_commercial_led,2028,New commercial space,3799188,506927,3292261
+peer_target_commercial_led,2028,Commercial renovation,1089985,0,1089985
+peer_target_commercial_led,2028,Personal property,1975487,0,1975487
 peer_target_commercial_led,2028,Chestnut Hill (CHCA),0,0,0
-peer_target_commercial_led,2029,New residential units,2318459,1950183,368276
-peer_target_commercial_led,2029,Residential renovation,7199024,0,7199024
-peer_target_commercial_led,2029,New commercial space,9008036,1267767,7740268
-peer_target_commercial_led,2029,Commercial renovation,1508168,0,1508168
-peer_target_commercial_led,2029,Personal property,2691960,0,2691960
+peer_target_commercial_led,2029,New residential units,2222733,1763690,459043
+peer_target_commercial_led,2029,Residential renovation,5527380,0,5527380
+peer_target_commercial_led,2029,New commercial space,3917622,525155,3392466
+peer_target_commercial_led,2029,Commercial renovation,1517164,0,1517164
+peer_target_commercial_led,2029,Personal property,2884933,0,2884933
 peer_target_commercial_led,2029,Chestnut Hill (CHCA),0,0,0
-peer_target_commercial_led,2030,New residential units,3138483,2651657,486826
-peer_target_commercial_led,2030,Residential renovation,9745272,0,9745272
-peer_target_commercial_led,2030,New commercial space,12194119,1745257,10448862
-peer_target_commercial_led,2030,Commercial renovation,2041597,0,2041597
-peer_target_commercial_led,2030,Personal property,3644089,0,3644089
+peer_target_commercial_led,2030,New residential units,3107503,2446832,660671
+peer_target_commercial_led,2030,Residential renovation,7727581,0,7727581
+peer_target_commercial_led,2030,New commercial space,6983287,932956,6050332
+peer_target_commercial_led,2030,Commercial renovation,2121079,0,2121079
+peer_target_commercial_led,2030,Personal property,3866653,0,3866653
 peer_target_commercial_led,2030,Chestnut Hill (CHCA),0,0,0
-peer_target_commercial_led,2031,New residential units,4013544,3405487,608057
-peer_target_commercial_led,2031,Residential renovation,12462416,0,12462416
-peer_target_commercial_led,2031,New commercial space,15594041,2268799,13325243
-peer_target_commercial_led,2031,Commercial renovation,2610829,0,2610829
-peer_target_commercial_led,2031,Personal property,4660121,0,4660121
+peer_target_commercial_led,2031,New residential units,4051971,3181139,870832
+peer_target_commercial_led,2031,Residential renovation,10076238,0,10076238
+peer_target_commercial_led,2031,New commercial space,10260092,1381360,8878732
+peer_target_commercial_led,2031,Commercial renovation,2765742,0,2765742
+peer_target_commercial_led,2031,Personal property,4914140,0,4914140
 peer_target_commercial_led,2031,Chestnut Hill (CHCA),0,0,0
-peer_target_commercial_led,2032,New residential units,4946583,4221130,725454
-peer_target_commercial_led,2032,Residential renovation,15359587,0,15359587
-peer_target_commercial_led,2032,New commercial space,19219231,2842067,16377163
-peer_target_commercial_led,2032,Commercial renovation,3217776,0,3217776
-peer_target_commercial_led,2032,Personal property,5743472,0,5743472
-peer_target_commercial_led,2032,Chestnut Hill (CHCA),2308294,521309,1786985
-peer_target_commercial_led,2033,New residential units,5944803,5103018,841785
-peer_target_commercial_led,2033,Residential renovation,18459149,0,18459149
-peer_target_commercial_led,2033,New commercial space,23097667,3471570,19626097
-peer_target_commercial_led,2033,Commercial renovation,3867122,0,3867122
-peer_target_commercial_led,2033,Personal property,6902504,0,6902504
-peer_target_commercial_led,2033,Chestnut Hill (CHCA),4728803,1081466,3647337
-peer_target_commercial_led,2034,New residential units,7011835,6055913,955922
-peer_target_commercial_led,2034,Residential renovation,21772380,0,21772380
-peer_target_commercial_led,2034,New commercial space,27243466,4161948,23081518
-peer_target_commercial_led,2034,Commercial renovation,4561232,0,4561232
-peer_target_commercial_led,2034,Personal property,8141434,0,8141434
-peer_target_commercial_led,2034,Chestnut Hill (CHCA),7266310,1682952,5583357
-peer_target_commercial_led,2035,New residential units,8151498,7084932,1066566
-peer_target_commercial_led,2035,Residential renovation,25311137,0,25311137
-peer_target_commercial_led,2035,New commercial space,31671461,4918199,26753262
-peer_target_commercial_led,2035,Commercial renovation,5302588,0,5302588
-peer_target_commercial_led,2035,Personal property,9464695,0,9464695
-peer_target_commercial_led,2035,Chestnut Hill (CHCA),7440598,1746313,5694284
-peer_target_commercial_led,2036,New residential units,9363357,8195577,1167780
-peer_target_commercial_led,2036,Residential renovation,29074070,0,29074070
-peer_target_commercial_led,2036,New commercial space,36379965,5742724,30637241
-peer_target_commercial_led,2036,Commercial renovation,6090909,0,6090909
-peer_target_commercial_led,2036,Personal property,10871784,0,10871784
-peer_target_commercial_led,2036,Chestnut Hill (CHCA),7619112,1812415,5806697
-peer_target_commercial_led,2037,New residential units,10651199,9386490,1264710
-peer_target_commercial_led,2037,Residential renovation,33072936,0,33072936
-peer_target_commercial_led,2037,New commercial space,41383687,6640863,34742824
-peer_target_commercial_led,2037,Commercial renovation,6928656,0,6928656
-peer_target_commercial_led,2037,Personal property,12367095,0,12367095
-peer_target_commercial_led,2037,Chestnut Hill (CHCA),7801957,1881400,5920557
-peer_target_commercial_led,2038,New residential units,12018993,10670718,1348275
-peer_target_commercial_led,2038,Residential renovation,37320060,0,37320060
-peer_target_commercial_led,2038,New commercial space,46698052,7618352,39079701
-peer_target_commercial_led,2038,Commercial renovation,7818413,0,7818413
-peer_target_commercial_led,2038,Personal property,13955240,0,13955240
-peer_target_commercial_led,2038,Chestnut Hill (CHCA),7989237,1953418,6035819
-peer_target_commercial_led,2039,New residential units,13470903,12047190,1423713
-peer_target_commercial_led,2039,Residential renovation,41828371,0,41828371
-peer_target_commercial_led,2039,New commercial space,52339237,8681356,43657881
-peer_target_commercial_led,2039,Commercial renovation,8762887,0,8762887
-peer_target_commercial_led,2039,Personal property,15641051,0,15641051
-peer_target_commercial_led,2039,Chestnut Hill (CHCA),8181064,2028631,6152433
-peer_target_commercial_led,2040,New residential units,15011294,13530473,1480821
-peer_target_commercial_led,2040,Residential renovation,46611422,0,46611422
-peer_target_commercial_led,2040,New commercial space,58324200,9836498,48487702
-peer_target_commercial_led,2040,Commercial renovation,9764918,0,9764918
-peer_target_commercial_led,2040,Personal property,17429597,0,17429597
-peer_target_commercial_led,2040,Chestnut Hill (CHCA),8377546,2107207,6270339
-peer_target_balanced_mix,2026,New residential units,1760198,1501003,259195
-peer_target_balanced_mix,2026,Residential renovation,1870298,0,1870298
-peer_target_balanced_mix,2026,New commercial space,1182411,163303,1019108
-peer_target_balanced_mix,2026,Commercial renovation,391820,0,391820
-peer_target_balanced_mix,2026,Personal property,699368,0,699368
+peer_target_commercial_led,2032,New residential units,5059334,3975993,1083340
+peer_target_commercial_led,2032,Residential renovation,12581297,0,12581297
+peer_target_commercial_led,2032,New commercial space,13759410,1873641,11885769
+peer_target_commercial_led,2032,Commercial renovation,3453335,0,3453335
+peer_target_commercial_led,2032,Personal property,6030904,0,6030904
+peer_target_commercial_led,2032,Chestnut Hill (CHCA),2306151,521309,1784842
+peer_target_commercial_led,2033,New residential units,6137500,4835746,1301753
+peer_target_commercial_led,2033,Residential renovation,15262426,0,15262426
+peer_target_commercial_led,2033,New commercial space,17509482,2415641,15093841
+peer_target_commercial_led,2033,Commercial renovation,4189255,0,4189255
+peer_target_commercial_led,2033,Personal property,7225630,0,7225630
+peer_target_commercial_led,2033,Chestnut Hill (CHCA),4724095,1081466,3642629
+peer_target_commercial_led,2034,New residential units,7290423,5765074,1525350
+peer_target_commercial_led,2034,Residential renovation,18129459,0,18129459
+peer_target_commercial_led,2034,New commercial space,21524396,3011501,18512895
+peer_target_commercial_led,2034,Commercial renovation,4976202,0,4976202
+peer_target_commercial_led,2034,Personal property,8502662,0,8502662
+peer_target_commercial_led,2034,Chestnut Hill (CHCA),7258585,1682952,5575632
+peer_target_commercial_led,2035,New residential units,8522261,6769001,1753260
+peer_target_commercial_led,2035,Residential renovation,21192731,0,21192731
+peer_target_commercial_led,2035,New commercial space,25818960,3665689,22153271
+peer_target_commercial_led,2035,Commercial renovation,5817014,0,5817014
+peer_target_commercial_led,2035,Personal property,9866567,0,9866567
+peer_target_commercial_led,2035,Chestnut Hill (CHCA),7432679,1746313,5686365
+peer_target_commercial_led,2036,New residential units,9832462,7852929,1979532
+peer_target_commercial_led,2036,Residential renovation,24450873,0,24450873
+peer_target_commercial_led,2036,New commercial space,30391130,4380305,26010825
+peer_target_commercial_led,2036,Commercial renovation,6711315,0,6711315
+peer_target_commercial_led,2036,Personal property,11316749,0,11316749
+peer_target_commercial_led,2036,Chestnut Hill (CHCA),7610996,1812415,5798581
+peer_target_commercial_led,2037,New residential units,11225139,9015396,2209743
+peer_target_commercial_led,2037,Residential renovation,27914115,0,27914115
+peer_target_commercial_led,2037,New commercial space,35255562,5160115,30095448
+peer_target_commercial_led,2037,Commercial renovation,7661912,0,7661912
+peer_target_commercial_led,2037,Personal property,12857729,0,12857729
+peer_target_commercial_led,2037,Chestnut Hill (CHCA),7793638,1881400,5912238
+peer_target_commercial_led,2038,New residential units,12704610,10269336,2435274
+peer_target_commercial_led,2038,Residential renovation,31593190,0,31593190
+peer_target_commercial_led,2038,New commercial space,40427628,6010240,34417389
+peer_target_commercial_led,2038,Commercial renovation,8671750,0,8671750
+peer_target_commercial_led,2038,Personal property,14494248,0,14494248
+peer_target_commercial_led,2038,Chestnut Hill (CHCA),7980710,1953418,6027292
+peer_target_commercial_led,2039,New residential units,14275399,11613554,2661844
+peer_target_commercial_led,2039,Residential renovation,35499351,0,35499351
+peer_target_commercial_led,2039,New commercial space,45923449,6936185,38987264
+peer_target_commercial_led,2039,Commercial renovation,9743920,0,9743920
+peer_target_commercial_led,2039,Personal property,16231280,0,16231280
+peer_target_commercial_led,2039,Chestnut Hill (CHCA),8172324,2028631,6143693
+peer_target_commercial_led,2040,New residential units,15942252,13062489,2879763
+peer_target_commercial_led,2040,Residential renovation,39644398,0,39644398
+peer_target_commercial_led,2040,New commercial space,51759931,7943868,43816063
+peer_target_commercial_led,2040,Commercial renovation,10881659,0,10881659
+peer_target_commercial_led,2040,Personal property,18074038,0,18074038
+peer_target_commercial_led,2040,Chestnut Hill (CHCA),8368587,2107207,6261380
+peer_target_balanced_mix,2026,New residential units,1848594,1574581,274013
+peer_target_balanced_mix,2026,Residential renovation,1659868,0,1659868
+peer_target_balanced_mix,2026,New commercial space,1207829,166813,1041016
+peer_target_balanced_mix,2026,Commercial renovation,455603,0,455603
+peer_target_balanced_mix,2026,Personal property,732201,0,732201
 peer_target_balanced_mix,2026,Chestnut Hill (CHCA),0,0,0
-peer_target_balanced_mix,2027,New residential units,2549532,2109252,440280
-peer_target_balanced_mix,2027,Residential renovation,2709004,0,2709004
-peer_target_balanced_mix,2027,New commercial space,1712645,232163,1480482
-peer_target_balanced_mix,2027,Commercial renovation,567526,0,567526
-peer_target_balanced_mix,2027,Personal property,1012989,0,1012989
+peer_target_balanced_mix,2027,New residential units,2851798,2320177,531620
+peer_target_balanced_mix,2027,Residential renovation,2560653,0,2560653
+peer_target_balanced_mix,2027,New commercial space,1863300,247497,1615803
+peer_target_balanced_mix,2027,Commercial renovation,702852,0,702852
+peer_target_balanced_mix,2027,Personal property,1129555,0,1129555
 peer_target_balanced_mix,2027,Chestnut Hill (CHCA),0,0,0
-peer_target_balanced_mix,2028,New residential units,4575619,3807640,767979
-peer_target_balanced_mix,2028,Residential renovation,4861824,0,4861824
-peer_target_balanced_mix,2028,New commercial space,3073667,425090,2648578
-peer_target_balanced_mix,2028,Commercial renovation,1018533,0,1018533
-peer_target_balanced_mix,2028,Personal property,1818001,0,1818001
+peer_target_balanced_mix,2028,New residential units,3464523,2816120,648403
+peer_target_balanced_mix,2028,Residential renovation,3971069,0,3971069
+peer_target_balanced_mix,2028,New commercial space,1931556,257643,1673913
+peer_target_balanced_mix,2028,Commercial renovation,1089985,0,1089985
+peer_target_balanced_mix,2028,Personal property,1975487,0,1975487
 peer_target_balanced_mix,2028,Chestnut Hill (CHCA),0,0,0
-peer_target_balanced_mix,2029,New residential units,6775235,5685369,1089866
-peer_target_balanced_mix,2029,Residential renovation,7199024,0,7199024
-peer_target_balanced_mix,2029,New commercial space,4551257,640531,3910726
-peer_target_balanced_mix,2029,Commercial renovation,1508168,0,1508168
-peer_target_balanced_mix,2029,Personal property,2691960,0,2691960
+peer_target_balanced_mix,2029,New residential units,4137055,3372857,764198
+peer_target_balanced_mix,2029,Residential renovation,5527380,0,5527380
+peer_target_balanced_mix,2029,New commercial space,2003299,268393,1734906
+peer_target_balanced_mix,2029,Commercial renovation,1517164,0,1517164
+peer_target_balanced_mix,2029,Personal property,2884933,0,2884933
 peer_target_balanced_mix,2029,Chestnut Hill (CHCA),0,0,0
-peer_target_balanced_mix,2030,New residential units,9171592,7733538,1438053
-peer_target_balanced_mix,2030,Residential renovation,9745272,0,9745272
-peer_target_balanced_mix,2030,New commercial space,6161008,881780,5279228
-peer_target_balanced_mix,2030,Commercial renovation,2041597,0,2041597
-peer_target_balanced_mix,2030,Personal property,3644089,0,3644089
+peer_target_balanced_mix,2030,New residential units,6536949,5203669,1333280
+peer_target_balanced_mix,2030,Residential renovation,7727581,0,7727581
+peer_target_balanced_mix,2030,New commercial space,3553841,474660,3079181
+peer_target_balanced_mix,2030,Commercial renovation,2121079,0,2121079
+peer_target_balanced_mix,2030,Personal property,3866653,0,3866653
 peer_target_balanced_mix,2030,Chestnut Hill (CHCA),0,0,0
-peer_target_balanced_mix,2031,New residential units,11728783,9940341,1788442
-peer_target_balanced_mix,2031,Residential renovation,12462416,0,12462416
-peer_target_balanced_mix,2031,New commercial space,7878799,1146296,6732502
-peer_target_balanced_mix,2031,Commercial renovation,2610829,0,2610829
-peer_target_balanced_mix,2031,Personal property,4660121,0,4660121
+peer_target_balanced_mix,2031,New residential units,9100916,7184888,1916028
+peer_target_balanced_mix,2031,Residential renovation,10076238,0,10076238
+peer_target_balanced_mix,2031,New commercial space,5211147,701459,4509688
+peer_target_balanced_mix,2031,Commercial renovation,2765742,0,2765742
+peer_target_balanced_mix,2031,Personal property,4914140,0,4914140
 peer_target_balanced_mix,2031,Chestnut Hill (CHCA),0,0,0
-peer_target_balanced_mix,2032,New residential units,14455406,12322590,2132816
-peer_target_balanced_mix,2032,Residential renovation,15359587,0,15359587
-peer_target_balanced_mix,2032,New commercial space,9710405,1435937,8274468
-peer_target_balanced_mix,2032,Commercial renovation,3217776,0,3217776
-peer_target_balanced_mix,2032,Personal property,5743472,0,5743472
-peer_target_balanced_mix,2032,Chestnut Hill (CHCA),2308294,521309,1786985
-peer_target_balanced_mix,2033,New residential units,17372504,14898823,2473681
-peer_target_balanced_mix,2033,Residential renovation,18459149,0,18459149
-peer_target_balanced_mix,2033,New commercial space,11669963,1753989,9915973
-peer_target_balanced_mix,2033,Commercial renovation,3867122,0,3867122
-peer_target_balanced_mix,2033,Personal property,6902504,0,6902504
-peer_target_balanced_mix,2033,Chestnut Hill (CHCA),4728803,1081466,3647337
-peer_target_balanced_mix,2034,New residential units,20490694,17683007,2807687
-peer_target_balanced_mix,2034,Residential renovation,21772380,0,21772380
-peer_target_balanced_mix,2034,New commercial space,13764604,2102798,11661805
-peer_target_balanced_mix,2034,Commercial renovation,4561232,0,4561232
-peer_target_balanced_mix,2034,Personal property,8141434,0,8141434
-peer_target_balanced_mix,2034,Chestnut Hill (CHCA),7266310,1682952,5583357
-peer_target_balanced_mix,2035,New residential units,23821132,20690153,3130979
-peer_target_balanced_mix,2035,Residential renovation,25311137,0,25311137
-peer_target_balanced_mix,2035,New commercial space,16001823,2484890,13516933
-peer_target_balanced_mix,2035,Commercial renovation,5302588,0,5302588
-peer_target_balanced_mix,2035,Personal property,9464695,0,9464695
-peer_target_balanced_mix,2035,Chestnut Hill (CHCA),7440598,1746313,5694284
-peer_target_balanced_mix,2036,New residential units,27362551,23929408,3433144
-peer_target_balanced_mix,2036,Residential renovation,29074070,0,29074070
-peer_target_balanced_mix,2036,New commercial space,18380768,2901477,15479291
-peer_target_balanced_mix,2036,Commercial renovation,6090909,0,6090909
-peer_target_balanced_mix,2036,Personal property,10871784,0,10871784
-peer_target_balanced_mix,2036,Chestnut Hill (CHCA),7619112,1812415,5806697
-peer_target_balanced_mix,2037,New residential units,31126013,27410005,3716008
-peer_target_balanced_mix,2037,Residential renovation,33072936,0,33072936
-peer_target_balanced_mix,2037,New commercial space,20908870,3355256,17553613
-peer_target_balanced_mix,2037,Commercial renovation,6928656,0,6928656
-peer_target_balanced_mix,2037,Personal property,12367095,0,12367095
-peer_target_balanced_mix,2037,Chestnut Hill (CHCA),7801957,1881400,5920557
-peer_target_balanced_mix,2038,New residential units,35123120,31156376,3966744
-peer_target_balanced_mix,2038,Residential renovation,37320060,0,37320060
-peer_target_balanced_mix,2038,New commercial space,23593922,3849128,19744795
-peer_target_balanced_mix,2038,Commercial renovation,7818413,0,7818413
-peer_target_balanced_mix,2038,Personal property,13955240,0,13955240
-peer_target_balanced_mix,2038,Chestnut Hill (CHCA),7989237,1953418,6035819
-peer_target_balanced_mix,2039,New residential units,39366038,35179687,4186351
-peer_target_balanced_mix,2039,Residential renovation,41828371,0,41828371
-peer_target_balanced_mix,2039,New commercial space,26444099,4386204,22057894
-peer_target_balanced_mix,2039,Commercial renovation,8762887,0,8762887
-peer_target_balanced_mix,2039,Personal property,15641051,0,15641051
-peer_target_balanced_mix,2039,Chestnut Hill (CHCA),8181064,2028631,6152433
-peer_target_balanced_mix,2040,New residential units,43867523,39507667,4359857
-peer_target_balanced_mix,2040,Residential renovation,46611422,0,46611422
-peer_target_balanced_mix,2040,New commercial space,29467967,4969832,24498135
-peer_target_balanced_mix,2040,Commercial renovation,9764918,0,9764918
-peer_target_balanced_mix,2040,Personal property,17429597,0,17429597
-peer_target_balanced_mix,2040,Chestnut Hill (CHCA),8377546,2107207,6270339
-trend_homes_half,2026,New residential units,301166,255072,46094
-trend_homes_half,2026,Residential renovation,1870298,0,1870298
-trend_homes_half,2026,New commercial space,24546,3390,21156
-trend_homes_half,2026,Commercial renovation,391820,0,391820
-trend_homes_half,2026,Personal property,699368,0,699368
+peer_target_balanced_mix,2032,New residential units,11837775,9321164,2516611
+peer_target_balanced_mix,2032,Residential renovation,12581297,0,12581297
+peer_target_balanced_mix,2032,New commercial space,6980968,950443,6030525
+peer_target_balanced_mix,2032,Commercial renovation,3453335,0,3453335
+peer_target_balanced_mix,2032,Personal property,6030904,0,6030904
+peer_target_balanced_mix,2032,Chestnut Hill (CHCA),2306151,521309,1784842
+peer_target_balanced_mix,2033,New residential units,14769397,11635626,3133771
+peer_target_balanced_mix,2033,Residential renovation,15262426,0,15262426
+peer_target_balanced_mix,2033,New commercial space,8877584,1224569,7653016
+peer_target_balanced_mix,2033,Commercial renovation,4189255,0,4189255
+peer_target_balanced_mix,2033,Personal property,7225630,0,7225630
+peer_target_balanced_mix,2033,Chestnut Hill (CHCA),4724095,1081466,3642629
+peer_target_balanced_mix,2034,New residential units,17906702,14141235,3765467
+peer_target_balanced_mix,2034,Residential renovation,18129459,0,18129459
+peer_target_balanced_mix,2034,New commercial space,10908117,1525929,9382188
+peer_target_balanced_mix,2034,Commercial renovation,4976202,0,4976202
+peer_target_balanced_mix,2034,Personal property,8502662,0,8502662
+peer_target_balanced_mix,2034,Chestnut Hill (CHCA),7258585,1682952,5575632
+peer_target_balanced_mix,2035,New residential units,21261167,16851921,4409246
+peer_target_balanced_mix,2035,Residential renovation,21192731,0,21192731
+peer_target_balanced_mix,2035,New commercial space,13080054,1856781,11223273
+peer_target_balanced_mix,2035,Commercial renovation,5817014,0,5817014
+peer_target_balanced_mix,2035,Personal property,9866567,0,9866567
+peer_target_balanced_mix,2035,Chestnut Hill (CHCA),7432679,1746313,5686365
+peer_target_balanced_mix,2036,New residential units,24831229,19768684,5062545
+peer_target_balanced_mix,2036,Residential renovation,24450873,0,24450873
+peer_target_balanced_mix,2036,New commercial space,15392362,2218189,13174174
+peer_target_balanced_mix,2036,Commercial renovation,6711315,0,6711315
+peer_target_balanced_mix,2036,Personal property,11316749,0,11316749
+peer_target_balanced_mix,2036,Chestnut Hill (CHCA),7610996,1812415,5798581
+peer_target_balanced_mix,2037,New residential units,28628249,22913221,5715027
+peer_target_balanced_mix,2037,Residential renovation,27914115,0,27914115
+peer_target_balanced_mix,2037,New commercial space,17852453,2612560,15239893
+peer_target_balanced_mix,2037,Commercial renovation,7661912,0,7661912
+peer_target_balanced_mix,2037,Personal property,12857729,0,12857729
+peer_target_balanced_mix,2037,Chestnut Hill (CHCA),7793638,1881400,5912238
+peer_target_balanced_mix,2038,New residential units,32664141,26294346,6369795
+peer_target_balanced_mix,2038,Residential renovation,31593190,0,31593190
+peer_target_balanced_mix,2038,New commercial space,20468098,3042486,17425612
+peer_target_balanced_mix,2038,Commercial renovation,8671750,0,8671750
+peer_target_balanced_mix,2038,Personal property,14494248,0,14494248
+peer_target_balanced_mix,2038,Chestnut Hill (CHCA),7980710,1953418,6027292
+peer_target_balanced_mix,2039,New residential units,36951401,29936637,7014765
+peer_target_balanced_mix,2039,Residential renovation,35499351,0,35499351
+peer_target_balanced_mix,2039,New commercial space,23247448,3510749,19736699
+peer_target_balanced_mix,2039,Commercial renovation,9743920,0,9743920
+peer_target_balanced_mix,2039,Personal property,16231280,0,16231280
+peer_target_balanced_mix,2039,Chestnut Hill (CHCA),8172324,2028631,6143693
+peer_target_balanced_mix,2040,New residential units,41503133,33850812,7652321
+peer_target_balanced_mix,2040,Residential renovation,39644398,0,39644398
+peer_target_balanced_mix,2040,New commercial space,26199051,4020342,22178710
+peer_target_balanced_mix,2040,Commercial renovation,10881659,0,10881659
+peer_target_balanced_mix,2040,Personal property,18074038,0,18074038
+peer_target_balanced_mix,2040,Chestnut Hill (CHCA),8368587,2107207,6261380
+trend_homes_half,2026,New residential units,333742,284504,49238
+trend_homes_half,2026,Residential renovation,1659868,0,1659868
+trend_homes_half,2026,New commercial space,26720,3691,23029
+trend_homes_half,2026,Commercial renovation,455603,0,455603
+trend_homes_half,2026,Personal property,732201,0,732201
 trend_homes_half,2026,Chestnut Hill (CHCA),0,0,0
-trend_homes_half,2027,New residential units,537740,441471,96269
-trend_homes_half,2027,Residential renovation,3339465,0,3339465
-trend_homes_half,2027,New commercial space,43828,5957,37871
-trend_homes_half,2027,Commercial renovation,699606,0,699606
-trend_homes_half,2027,Personal property,1248740,0,1248740
+trend_homes_half,2027,New residential units,660050,534671,125379
+trend_homes_half,2027,Residential renovation,3282758,0,3282758
+trend_homes_half,2027,New commercial space,52844,6976,45868
+trend_homes_half,2027,Commercial renovation,901056,0,901056
+trend_homes_half,2027,Personal property,1448090,0,1448090
 trend_homes_half,2027,Chestnut Hill (CHCA),0,0,0
-trend_homes_half,2028,New residential units,886938,735973,150964
-trend_homes_half,2028,Residential renovation,5508046,0,5508046
-trend_homes_half,2028,New commercial space,72288,9996,62292
-trend_homes_half,2028,Commercial renovation,1153915,0,1153915
-trend_homes_half,2028,Personal property,2059646,0,2059646
+trend_homes_half,2028,New residential units,1217981,955743,262238
+trend_homes_half,2028,Residential renovation,4711227,0,4711227
+trend_homes_half,2028,New commercial space,75839,9906,65933
+trend_homes_half,2028,Commercial renovation,1293144,0,1293144
+trend_homes_half,2028,Personal property,2301985,0,2301985
 trend_homes_half,2028,Chestnut Hill (CHCA),0,0,0
-trend_homes_half,2029,New residential units,1262865,1060345,202520
-trend_homes_half,2029,Residential renovation,7842623,0,7842623
-trend_homes_half,2029,New commercial space,102928,14468,88460
-trend_homes_half,2029,Commercial renovation,1643000,0,1643000
-trend_homes_half,2029,Personal property,2932624,0,2932624
+trend_homes_half,2029,New residential units,1834349,1433331,401018
+trend_homes_half,2029,Residential renovation,6286041,0,6286041
+trend_homes_half,2029,New commercial space,101189,13224,87965
+trend_homes_half,2029,Commercial renovation,1725402,0,1725402
+trend_homes_half,2029,Personal property,3219594,0,3219594
 trend_homes_half,2029,Chestnut Hill (CHCA),0,0,0
-trend_homes_half,2030,New residential units,1669121,1411634,257487
-trend_homes_half,2030,Residential renovation,10365545,0,10365545
-trend_homes_half,2030,New commercial space,136039,19435,116604
-trend_homes_half,2030,Commercial renovation,2171542,0,2171542
-trend_homes_half,2030,Personal property,3876030,0,3876030
+trend_homes_half,2030,New residential units,2294809,1793605,501204
+trend_homes_half,2030,Residential renovation,8505209,0,8505209
+trend_homes_half,2030,New commercial space,136912,18005,118907
+trend_homes_half,2030,Commercial renovation,2334523,0,2334523
+trend_homes_half,2030,Personal property,4209681,0,4209681
 trend_homes_half,2030,Chestnut Hill (CHCA),0,0,0
-trend_homes_half,2031,New residential units,2099139,1783279,315860
-trend_homes_half,2031,Residential renovation,13036035,0,13036035
-trend_homes_half,2031,New commercial space,171087,24836,146251
-trend_homes_half,2031,Commercial renovation,2731000,0,2731000
-trend_homes_half,2031,Personal property,4874618,0,4874618
+trend_homes_half,2031,New residential units,2781722,2180202,601520
+trend_homes_half,2031,Residential renovation,10854175,0,10854175
+trend_homes_half,2031,New commercial space,174724,23205,151518
+trend_homes_half,2031,Commercial renovation,2979271,0,2979271
+trend_homes_half,2031,Personal property,5257303,0,5257303
 trend_homes_half,2031,Chestnut Hill (CHCA),0,0,0
-trend_homes_half,2032,New residential units,2554007,2182312,371695
-trend_homes_half,2032,Residential renovation,15860852,0,15860852
-trend_homes_half,2032,New commercial space,208160,30702,177458
-trend_homes_half,2032,Commercial renovation,3322789,0,3322789
-trend_homes_half,2032,Personal property,5930914,0,5930914
-trend_homes_half,2032,Chestnut Hill (CHCA),2308294,521309,1786985
-trend_homes_half,2033,New residential units,3036918,2610557,426361
-trend_homes_half,2033,Residential renovation,18859816,0,18859816
-trend_homes_half,2033,New commercial space,247519,37094,210425
-trend_homes_half,2033,Commercial renovation,3951061,0,3951061
-trend_homes_half,2033,Personal property,7052329,0,7052329
-trend_homes_half,2033,Chestnut Hill (CHCA),4728803,1081466,3647337
-trend_homes_half,2034,New residential units,3549230,3069966,479264
-trend_homes_half,2034,Residential renovation,22041367,0,22041367
-trend_homes_half,2034,New commercial space,289274,44050,245223
-trend_homes_half,2034,Commercial renovation,4617584,0,4617584
-trend_homes_half,2034,Personal property,8242019,0,8242019
-trend_homes_half,2034,Chestnut Hill (CHCA),7266310,1682952,5583357
-trend_homes_half,2035,New residential units,4092363,3562632,529731
-trend_homes_half,2035,Residential renovation,25414321,0,25414321
-trend_homes_half,2035,New commercial space,333541,51613,281928
-trend_homes_half,2035,Commercial renovation,5324206,0,5324206
-trend_homes_half,2035,Personal property,9503281,0,9503281
-trend_homes_half,2035,Chestnut Hill (CHCA),7440598,1746313,5694284
-trend_homes_half,2036,New residential units,4665575,4090796,574779
-trend_homes_half,2036,Residential renovation,28974073,0,28974073
-trend_homes_half,2036,New commercial space,380259,59796,320463
-trend_homes_half,2036,Commercial renovation,6069961,0,6069961
-trend_homes_half,2036,Personal property,10834393,0,10834393
-trend_homes_half,2036,Chestnut Hill (CHCA),7619112,1812415,5806697
-trend_homes_half,2037,New residential units,5270218,4656863,613355
-trend_homes_half,2037,Residential renovation,32729014,0,32729014
-trend_homes_half,2037,New commercial space,429540,68642,360898
-trend_homes_half,2037,Commercial renovation,6856607,0,6856607
-trend_homes_half,2037,Personal property,12238493,0,12238493
-trend_homes_half,2037,Chestnut Hill (CHCA),7801957,1881400,5920557
-trend_homes_half,2038,New residential units,5907697,5255840,651857
-trend_homes_half,2038,Residential renovation,36687879,0,36687879
-trend_homes_half,2038,New commercial space,481496,78196,403300
-trend_homes_half,2038,Commercial renovation,7685974,0,7685974
-trend_homes_half,2038,Personal property,13718847,0,13718847
-trend_homes_half,2038,Chestnut Hill (CHCA),7989237,1953418,6035819
-trend_homes_half,2039,New residential units,6579478,5897446,682032
-trend_homes_half,2039,Residential renovation,40859764,0,40859764
-trend_homes_half,2039,New commercial space,536249,88509,447740
-trend_homes_half,2039,Commercial renovation,8559969,0,8559969
-trend_homes_half,2039,Personal property,15278858,0,15278858
-trend_homes_half,2039,Chestnut Hill (CHCA),8181064,2028631,6152433
-trend_homes_half,2040,New residential units,7287086,6584611,702475
-trend_homes_half,2040,Residential renovation,45254136,0,45254136
-trend_homes_half,2040,New commercial space,593921,99632,494288
-trend_homes_half,2040,Commercial renovation,9480573,0,9480573
-trend_homes_half,2040,Personal property,16922062,0,16922062
-trend_homes_half,2040,Chestnut Hill (CHCA),8377546,2107207,6270339
+trend_homes_half,2032,New residential units,3296290,2594859,701431
+trend_homes_half,2032,Residential renovation,13338860,0,13338860
+trend_homes_half,2032,New commercial space,214721,28855,185866
+trend_homes_half,2032,Commercial renovation,3661272,0,3661272
+trend_homes_half,2032,Personal property,6365079,0,6365079
+trend_homes_half,2032,Chestnut Hill (CHCA),2306151,521309,1784842
+trend_homes_half,2033,New residential units,3842040,3039434,802605
+trend_homes_half,2033,Residential renovation,15976764,0,15976764
+trend_homes_half,2033,New commercial space,257184,35011,222173
+trend_homes_half,2033,Commercial renovation,4385329,0,4385329
+trend_homes_half,2033,Personal property,7540738,0,7540738
+trend_homes_half,2033,Chestnut Hill (CHCA),4724095,1081466,3642629
+trend_homes_half,2034,New residential units,4420469,3515919,904549
+trend_homes_half,2034,Residential renovation,18775293,0,18775293
+trend_homes_half,2034,New commercial space,302232,41712,260521
+trend_homes_half,2034,Commercial renovation,5153473,0,5153473
+trend_homes_half,2034,Personal property,8787552,0,8787552
+trend_homes_half,2034,Chestnut Hill (CHCA),7258585,1682952,5575632
+trend_homes_half,2035,New residential units,5033141,4026446,1006695
+trend_homes_half,2035,Residential renovation,21742174,0,21742174
+trend_homes_half,2035,New commercial space,349991,48998,300993
+trend_homes_half,2035,Commercial renovation,5967828,0,5967828
+trend_homes_half,2035,Personal property,10108938,0,10108938
+trend_homes_half,2035,Chestnut Hill (CHCA),7432679,1746313,5686365
+trend_homes_half,2036,New residential units,5679230,4573300,1105930
+trend_homes_half,2036,Residential renovation,24873240,0,24873240
+trend_homes_half,2036,New commercial space,400393,56881,343512
+trend_homes_half,2036,Commercial renovation,6827249,0,6827249
+trend_homes_half,2036,Personal property,11503064,0,11503064
+trend_homes_half,2036,Chestnut Hill (CHCA),7610996,1812415,5798581
+trend_homes_half,2037,New residential units,6360222,5158931,1201290
+trend_homes_half,2037,Residential renovation,28175841,0,28175841
+trend_homes_half,2037,New commercial space,453556,65404,388152
+trend_homes_half,2037,Commercial renovation,7733752,0,7733752
+trend_homes_half,2037,Personal property,12973182,0,12973182
+trend_homes_half,2037,Chestnut Hill (CHCA),7793638,1881400,5912238
+trend_homes_half,2038,New residential units,7077664,5778395,1299270
+trend_homes_half,2038,Residential renovation,31657625,0,31657625
+trend_homes_half,2038,New commercial space,509604,74612,434992
+trend_homes_half,2038,Commercial renovation,8689438,0,8689438
+trend_homes_half,2038,Personal property,14522672,0,14522672
+trend_homes_half,2038,Chestnut Hill (CHCA),7980710,1953418,6027292
+trend_homes_half,2039,New residential units,7833170,6441462,1391707
+trend_homes_half,2039,Residential renovation,35326555,0,35326555
+trend_homes_half,2039,New commercial space,568664,84550,484114
+trend_homes_half,2039,Commercial renovation,9696491,0,9696491
+trend_homes_half,2039,Personal property,16155057,0,16155057
+trend_homes_half,2039,Chestnut Hill (CHCA),8172324,2028631,6143693
+trend_homes_half,2040,New residential units,8628415,7151118,1477297
+trend_homes_half,2040,Residential renovation,39190917,0,39190917
+trend_homes_half,2040,New commercial space,630869,95272,535597
+trend_homes_half,2040,Commercial renovation,10757188,0,10757188
+trend_homes_half,2040,Personal property,17873999,0,17873999
+trend_homes_half,2040,Chestnut Hill (CHCA),8368587,2107207,6261380
 trend_homes_none,2026,New residential units,0,0,0
-trend_homes_none,2026,Residential renovation,1870298,0,1870298
-trend_homes_none,2026,New commercial space,24546,3390,21156
-trend_homes_none,2026,Commercial renovation,391820,0,391820
-trend_homes_none,2026,Personal property,699368,0,699368
+trend_homes_none,2026,Residential renovation,1659868,0,1659868
+trend_homes_none,2026,New commercial space,26720,3691,23029
+trend_homes_none,2026,Commercial renovation,455603,0,455603
+trend_homes_none,2026,Personal property,732201,0,732201
 trend_homes_none,2026,Chestnut Hill (CHCA),0,0,0
 trend_homes_none,2027,New residential units,0,0,0
-trend_homes_none,2027,Residential renovation,3482927,0,3482927
-trend_homes_none,2027,New commercial space,45711,6216,39494
-trend_homes_none,2027,Commercial renovation,729660,0,729660
-trend_homes_none,2027,Personal property,1302385,0,1302385
+trend_homes_none,2027,Residential renovation,3466372,0,3466372
+trend_homes_none,2027,New commercial space,55800,7357,48443
+trend_homes_none,2027,Commercial renovation,951455,0,951455
+trend_homes_none,2027,Personal property,1529086,0,1529086
 trend_homes_none,2027,Chestnut Hill (CHCA),0,0,0
-trend_homes_none,2028,New residential units,0,0,0
-trend_homes_none,2028,Residential renovation,5655095,0,5655095
-trend_homes_none,2028,New commercial space,74218,10263,63956
-trend_homes_none,2028,Commercial renovation,1184720,0,1184720
-trend_homes_none,2028,Personal property,2114632,0,2114632
+trend_homes_none,2028,New residential units,541430,398652,142778
+trend_homes_none,2028,Residential renovation,4899431,0,4899431
+trend_homes_none,2028,New commercial space,78869,10299,68570
+trend_homes_none,2028,Commercial renovation,1344803,0,1344803
+trend_homes_none,2028,Personal property,2385006,0,2385006
 trend_homes_none,2028,Chestnut Hill (CHCA),0,0,0
-trend_homes_none,2029,New residential units,0,0,0
-trend_homes_none,2029,Residential renovation,7991187,0,7991187
-trend_homes_none,2029,New commercial space,104878,14739,90139
-trend_homes_none,2029,Commercial renovation,1674123,0,1674123
-trend_homes_none,2029,Personal property,2988177,0,2988177
+trend_homes_none,2029,New residential units,1140885,852539,288346
+trend_homes_none,2029,Residential renovation,6478951,0,6478951
+trend_homes_none,2029,New commercial space,104295,13628,90666
+trend_homes_none,2029,Commercial renovation,1778353,0,1778353
+trend_homes_none,2029,Personal property,3304690,0,3304690
 trend_homes_none,2029,Chestnut Hill (CHCA),0,0,0
-trend_homes_none,2030,New residential units,0,0,0
-trend_homes_none,2030,Residential renovation,10513308,0,10513308
-trend_homes_none,2030,New commercial space,137979,19705,118274
-trend_homes_none,2030,Commercial renovation,2202498,0,2202498
-trend_homes_none,2030,Personal property,3931283,0,3931283
+trend_homes_none,2030,New residential units,1169407,885731,283676
+trend_homes_none,2030,Residential renovation,8702942,0,8702942
+trend_homes_none,2030,New commercial space,140095,18422,121673
+trend_homes_none,2030,Commercial renovation,2388797,0,2388797
+trend_homes_none,2030,Personal property,4296905,0,4296905
 trend_homes_none,2030,Chestnut Hill (CHCA),0,0,0
-trend_homes_none,2031,New residential units,0,0,0
-trend_homes_none,2031,Residential renovation,13180406,0,13180406
-trend_homes_none,2031,New commercial space,172982,25100,147882
-trend_homes_none,2031,Commercial renovation,2761246,0,2761246
-trend_homes_none,2031,Personal property,4928602,0,4928602
+trend_homes_none,2031,New residential units,1198642,920402,278240
+trend_homes_none,2031,Residential renovation,11054481,0,11054481
+trend_homes_none,2031,New commercial space,177948,23630,154318
+trend_homes_none,2031,Commercial renovation,3034252,0,3034252
+trend_homes_none,2031,Personal property,5345662,0,5345662
 trend_homes_none,2031,Chestnut Hill (CHCA),0,0,0
-trend_homes_none,2032,New residential units,0,0,0
-trend_homes_none,2032,Residential renovation,15998998,0,15998998
-trend_homes_none,2032,New commercial space,209974,30954,179020
-trend_homes_none,2032,Commercial renovation,3351730,0,3351730
-trend_homes_none,2032,Personal property,5982569,0,5982569
-trend_homes_none,2032,Chestnut Hill (CHCA),2308294,521309,1786985
-trend_homes_none,2033,New residential units,0,0,0
-trend_homes_none,2033,Residential renovation,18988642,0,18988642
-trend_homes_none,2033,New commercial space,249210,37326,211884
-trend_homes_none,2033,Commercial renovation,3978049,0,3978049
-trend_homes_none,2033,Personal property,7100499,0,7100499
-trend_homes_none,2033,Chestnut Hill (CHCA),4728803,1081466,3647337
-trend_homes_none,2034,New residential units,0,0,0
-trend_homes_none,2034,Residential renovation,22157495,0,22157495
-trend_homes_none,2034,New commercial space,290798,44255,246544
-trend_homes_none,2034,Commercial renovation,4641911,0,4641911
-trend_homes_none,2034,Personal property,8285441,0,8285441
-trend_homes_none,2034,Chestnut Hill (CHCA),7266310,1682952,5583357
-trend_homes_none,2035,New residential units,0,0,0
-trend_homes_none,2035,Residential renovation,25514061,0,25514061
-trend_homes_none,2035,New commercial space,334850,51781,283070
-trend_homes_none,2035,Commercial renovation,5345099,0,5345099
-trend_homes_none,2035,Personal property,9540576,0,9540576
-trend_homes_none,2035,Chestnut Hill (CHCA),7440598,1746313,5694284
-trend_homes_none,2036,New residential units,0,0,0
-trend_homes_none,2036,Residential renovation,29053410,0,29053410
-trend_homes_none,2036,New commercial space,381302,59916,321386
-trend_homes_none,2036,Commercial renovation,6086579,0,6086579
-trend_homes_none,2036,Personal property,10864059,0,10864059
-trend_homes_none,2036,Chestnut Hill (CHCA),7619112,1812415,5806697
-trend_homes_none,2037,New residential units,0,0,0
-trend_homes_none,2037,Residential renovation,32783600,0,32783600
-trend_homes_none,2037,New commercial space,430257,68703,361555
-trend_homes_none,2037,Commercial renovation,6868040,0,6868040
-trend_homes_none,2037,Personal property,12258904,0,12258904
-trend_homes_none,2037,Chestnut Hill (CHCA),7801957,1881400,5920557
-trend_homes_none,2038,New residential units,0,0,0
-trend_homes_none,2038,Residential renovation,36713011,0,36713011
-trend_homes_none,2038,New commercial space,481828,78185,403643
-trend_homes_none,2038,Commercial renovation,7691237,0,7691237
-trend_homes_none,2038,Personal property,13728244,0,13728244
-trend_homes_none,2038,Chestnut Hill (CHCA),7989237,1953418,6035819
-trend_homes_none,2039,New residential units,0,0,0
-trend_homes_none,2039,Residential renovation,40850362,0,40850362
-trend_homes_none,2039,New commercial space,536127,88411,447716
-trend_homes_none,2039,Commercial renovation,8557997,0,8557997
-trend_homes_none,2039,Personal property,15275340,0,15275340
-trend_homes_none,2039,Chestnut Hill (CHCA),8181064,2028631,6152433
-trend_homes_none,2040,New residential units,0,0,0
-trend_homes_none,2040,Residential renovation,45204722,0,45204722
-trend_homes_none,2040,New commercial space,593275,99433,493842
-trend_homes_none,2040,Commercial renovation,9470219,0,9470219
-trend_homes_none,2040,Personal property,16903584,0,16903584
-trend_homes_none,2040,Chestnut Hill (CHCA),8377546,2107207,6270339
+trend_homes_none,2032,New residential units,1228608,956630,271978
+trend_homes_none,2032,Residential renovation,13539269,0,13539269
+trend_homes_none,2032,New commercial space,217947,29282,188666
+trend_homes_none,2032,Commercial renovation,3716281,0,3716281
+trend_homes_none,2032,Personal property,6453485,0,6453485
+trend_homes_none,2032,Chestnut Hill (CHCA),2306151,521309,1784842
+trend_homes_none,2033,New residential units,1259323,994498,264825
+trend_homes_none,2033,Residential renovation,16174566,0,16174566
+trend_homes_none,2033,New commercial space,260369,35434,224935
+trend_homes_none,2033,Commercial renovation,4439622,0,4439622
+trend_homes_none,2033,Personal property,7627993,0,7627993
+trend_homes_none,2033,Chestnut Hill (CHCA),4724095,1081466,3642629
+trend_homes_none,2034,New residential units,1290806,1034094,256712
+trend_homes_none,2034,Residential renovation,18967508,0,18967508
+trend_homes_none,2034,New commercial space,305328,42123,263205
+trend_homes_none,2034,Commercial renovation,5206233,0,5206233
+trend_homes_none,2034,Personal property,8872342,0,8872342
+trend_homes_none,2034,Chestnut Hill (CHCA),7258585,1682952,5575632
+trend_homes_none,2035,New residential units,1323077,1075512,247565
+trend_homes_none,2035,Residential renovation,21925541,0,21925541
+trend_homes_none,2035,New commercial space,352944,49388,303556
+trend_homes_none,2035,Commercial renovation,6018159,0,6018159
+trend_homes_none,2035,Personal property,10189823,0,10189823
+trend_homes_none,2035,Chestnut Hill (CHCA),7432679,1746313,5686365
+trend_homes_none,2036,New residential units,1356153,1118850,237303
+trend_homes_none,2036,Residential renovation,25044192,0,25044192
+trend_homes_none,2036,New commercial space,403147,57242,345905
+trend_homes_none,2036,Commercial renovation,6874172,0,6874172
+trend_homes_none,2036,Personal property,11578473,0,11578473
+trend_homes_none,2036,Chestnut Hill (CHCA),7610996,1812415,5798581
+trend_homes_none,2037,New residential units,1390057,1164216,225842
+trend_homes_none,2037,Residential renovation,28330502,0,28330502
+trend_homes_none,2037,New commercial space,456048,65724,390324
+trend_homes_none,2037,Commercial renovation,7776203,0,7776203
+trend_homes_none,2037,Personal property,13041404,0,13041404
+trend_homes_none,2037,Chestnut Hill (CHCA),7793638,1881400,5912238
+trend_homes_none,2038,New residential units,1424809,1211721,213088
+trend_homes_none,2038,Residential renovation,31791792,0,31791792
+trend_homes_none,2038,New commercial space,511766,74877,436889
+trend_homes_none,2038,Commercial renovation,8726263,0,8726263
+trend_homes_none,2038,Personal property,14581854,0,14581854
+trend_homes_none,2038,Chestnut Hill (CHCA),7980710,1953418,6027292
+trend_homes_none,2039,New residential units,1460429,1261486,198943
+trend_homes_none,2039,Residential renovation,35435673,0,35435673
+trend_homes_none,2039,New commercial space,570423,84747,485676
+trend_homes_none,2039,Commercial renovation,9726442,0,9726442
+trend_homes_none,2039,Personal property,16203189,0,16203189
+trend_homes_none,2039,Chestnut Hill (CHCA),8172324,2028631,6143693
+trend_homes_none,2040,New residential units,1496940,1313638,183302
+trend_homes_none,2040,Residential renovation,39270065,0,39270065
+trend_homes_none,2040,New commercial space,632146,95384,536762
+trend_homes_none,2040,Commercial renovation,10778912,0,10778912
+trend_homes_none,2040,Personal property,17908911,0,17908911
+trend_homes_none,2040,Chestnut Hill (CHCA),8368587,2107207,6261380

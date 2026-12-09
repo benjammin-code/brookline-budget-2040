@@ -6,25 +6,25 @@ layer: topic
 question: What should Brookline decide in the next few years, and what should it watch while it does?
 answer: A handful of recurring decisions, most of them about what the Town pays for the services it already provides, will use up or protect the room the base case shows. A few readings each year say whether the forecast is holding and which of those decisions is coming due.
 summary:
-- The base case has {{fact:room_fy2028}} of room in FY2028, {{fact:room_2030s_low}} to {{fact:room_2030s_high}} a year through the 2030s and {{fact:room_fy2040}} in FY2040, if school staffing keeps adjusting to enrollment as it has. That room is capacity for decisions, not a surplus.
+- The base case is about break-even in FY2028, has {{fact:room_fy2029}} of room in FY2029, {{fact:room_2030s_low}} to {{fact:room_2030s_high}} a year through the 2030s and {{fact:room_fy2040}} in FY2040, if school staffing keeps adjusting to enrollment as it has. That room is capacity for decisions, not a surplus.
 - The largest decisions are pay contracts, health plan costs, school staffing as enrollment changes, and the money freed when the pension liability is paid off. Each is worth tens of millions a year by 2040.
 - The base case already assumes Brookline keeps adding {{fact:homes_pace}} homes a year, its pace since 2016. Keeping that pace takes steady zoning, permitting and approval work; growing faster is worth more, and runs into physical limits that the budget does not measure.
 - Births, open classroom seats, new growth, fire and medical calls, and pay and health costs, read once a year, show which decision is coming due.
-- One reading is already below the base case: building permits issued in 2024 and 2025, including permits for new homes, point to FY2028 new growth well under what the base case assumes.
+- One reading is already in: building permits issued in 2024 and 2025, including permits for new homes, point to weak new growth, and the base case follows them for FY2028.
 related: budget-to-2040, base-case, new-homes, topic-enrollment, explorer
-updated: 2026-10-14
+updated: 2026-12-09
 ---
 
 ## Where things stand
 
 If costs and revenue keep behaving the way they have since 2011, and counting the override voters
-approved in May 2026, revenue covers spending every year to 2040, with room of
-{{fact:room_fy2028}} in FY2028, {{fact:room_2030s_low}} to {{fact:room_2030s_high}} a year through the 2030s and
+approved in May 2026, revenue is about even with spending in FY2028 and covers it every year after,
+to 2040, with room of {{fact:room_fy2029}} in FY2029, {{fact:room_2030s_low}} to {{fact:room_2030s_high}} a year through the 2030s and
 {{fact:room_fy2040}} in FY2040. [The base case](@base-case) explains how.
 
-The next few years are the thinnest, and the first risk to them is already visible. Building
-permits point to FY2028 new growth well below the trend (below). If it comes in there, FY2028
-would have {{fact:fy2028_after_permits}} instead of {{fact:room_fy2028}} of room.
+The next few years are the thinnest. Building permits point to new growth well below the trend in
+FY2028 and FY2029 (below), and the base case follows them; at the trend, FY2028 would have
+{{fact:room_fy2028_trend}} of room and FY2029 {{fact:room_fy2029_trend}}.
 
 That room depends on assumptions that are themselves decisions. Pay grows at the Town's
 {{fact:pay_town}} bargaining target, with schools ({{fact:pay_school}}) and Public Safety
@@ -79,11 +79,11 @@ much faster than housing, with medical emergencies much of the rise. A fire comp
 firefighters comes due once the town reaches about {{fact:fire_company_homes}} homes; at the
 recent pace of building that is after FY2040, so the base case adds none. If the calls keep
 rising, the same money could pay for emergency medical response sooner. Police calls have fallen since FY2016,
-so the base case holds police at the FY2027 budget of 128 officers, with police cost growing a
+so the base case holds police at the FY2027 budget's 130 officers, rising to 134 by FY2029 as positions held open are refilled, with police cost growing a
 little with each new home. Adding officers as homes are added, to keep pace with nearby cities
 and towns, would mean {{fact:police_added_fy2040}} more officers by FY2040 and cost
 {{fact:fy40_police_step_abs}} a year by then. Returning to earlier staffing, police to 136
-officers as in FY2018 to FY2020 and fire to 168 firefighters as in FY2004, would add 16 positions
+officers as in FY2018 to FY2020 and fire to 168 firefighters as in FY2004, would add 14 positions
 from today's budget and cost {{fact:fy40_ps_restore_abs}} a year by FY2040. The base case already
 counts the increases agreed: new fire steps from FY2028, and four police positions refilled with
 override money in FY2028 and FY2029.
@@ -146,30 +146,33 @@ where, and how much, to rezone.
 A few numbers, read once a year, show whether the forecast is holding and which decision is
 coming due.
 
-**The first reading is already in, and it is below the base case.** Building permits show new
+**The first reading is already in, and it is below the trend.** Building permits show new
 growth about two years ahead ([New homes and the budget](@topic-growth-links)). Permits
 on taxable property came to {{fact:pl_taxable_2024}} in 2024 and {{fact:pl_taxable_2025}} in 2025,
 the two lowest years since at least 2018, against {{fact:pl_taxable_fit_range}} a year from 2018
 to 2023. (All of 2025's permits add up to more, but the difference is mostly the new Pierce
 School and other tax-exempt work, which adds no new growth.) Real estate new growth has come to {{fact:pl_ratio_range}} times taxable permits
 about two years later, in the fiscal year numbered three higher (2024's permits feed FY2027), leaving
-aside business equipment, which permits do not cover. These point to real estate new growth
-worth {{fact:pl_2027_expected}} in FY2027 ({{fact:pl_2027_range}}) and {{fact:pl_2028_expected}} in
-FY2028, against {{fact:pl_2027_base}} and {{fact:pl_2028_base}} in the base case. FY2027 is about what
-the base case already holds, the Town's budgeted figure; FY2028 falls short even at the high end of
-past experience. Permits for new homes were few as well:
+aside business equipment, which permits do not cover. The 2024 permits pointed to real estate new
+growth of {{fact:pl_2027_expected}} in FY2027 ({{fact:pl_2027_range}}), and the state certified
+{{fact:pl_2027_certified}}, so the reading passed its first test; the base case now uses the
+certified figure. The 2025 permits point to {{fact:pl_2028_expected}} in FY2028, against
+{{fact:pl_2028_base}} at the trend, short even at the high end of past experience, and the base
+case now follows the permits. Permits for new homes were few as well:
 {{fact:homes_permits_2024}} net new homes in 2024 and {{fact:homes_permits_2025}} in 2025, against
-the {{fact:homes_pace}} a year the base case assumes. If new growth comes in at that level for two
-years and then returns to its trend, the room would be {{fact:pl_effect_fy2028}} smaller in FY2028,
-leaving {{fact:fy2028_after_permits}} instead of {{fact:room_fy2028}} of room, and {{fact:pl_effect_fy2040}} smaller by
-FY2040 ({{fact:pl_effect_fy2040_range}}). The first check
-comes this fall, when the Town sets the FY2027 tax rate and the state certifies its new growth.
-Permits issued so far in {{fact:pl_partial_year}}, {{fact:pl_partial_to_date}} to
+the {{fact:homes_pace}} a year the base case assumes. The 2026 permits so far point to
+{{fact:pl_2029_expected}} in FY2029, against {{fact:pl_2029_base}} at the trend, and the base case
+follows them too. Following the permits leaves FY2028 about break-even instead of
+{{fact:room_fy2028_trend}} of room, FY2029 with {{fact:room_fy2029}} instead of
+{{fact:room_fy2029_trend}}, and FY2040 with {{fact:pl_effect_fy2040}} less ({{fact:pl_effect_fy2040_range}}),
+even with growth back at its trend afterward. At the lowest ratio of past years, FY2028 would have
+{{fact:fy2028_low_permits}}. The next check comes in fall 2027, when the state
+certifies FY2028's new growth. Permits issued so far in {{fact:pl_partial_year}}, {{fact:pl_partial_to_date}} to
 {{fact:pl_last_permit}}, are on pace for {{fact:pl_partial_annualized}}, closer to the earlier years.
 
 | Reading | When | What it tells you | The decision it informs |
 |---|---|---|---|
-| Births ({{fact:ind_births}} in {{fact:ind_births_year}}) and kindergartners per birth | Births each spring; kindergarten each October | Whether enrollment follows the base case's decline or the School Department's rebound | School staffing; how much housing the schools can absorb |
+| Births ({{fact:ind_births}} in {{fact:ind_births_year}}) and kindergartners per birth | Births each spring; kindergarten each October | Whether enrollment follows the base case's decline or Cropper-McKibben's rebound | School staffing; how much housing the schools can absorb |
 | October enrollment against open seats | Each fall | How much room the schools have for children from new homes | Zoning pace; school staffing |
 | New growth, and homes permitted and in the pipeline | Each fall, when the tax rate is set | Whether revenue is keeping the pace the base case assumes, and how close the town is to {{fact:fire_company_homes}} homes | Zoning and permitting; when to plan a fire company |
 | Fire and medical calls | Each Financial Plan | Whether emergency medical demand keeps rising faster than housing | Fire and emergency medical staffing |

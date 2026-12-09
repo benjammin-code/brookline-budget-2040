@@ -4,13 +4,58 @@ path: forecast/changes
 title: What has changed
 layer: how
 question: What has changed in the forecast, and when?
-updated: 2026-10-31
+updated: 2026-12-09
 ---
 
 The forecast is updated as new data arrives and as its methods are checked. Each change that
 moves a published figure will be listed here, newest first, with what moved and why.
 
 The first version was published in October 2026. Changes are listed from 27 October 2026 on.
+
+## 9 December 2026: FY2027 new growth certified, FY2028 and FY2029 from permits, a ten-year trend, FY2027 tax rates, and police staffing
+
+**What changed.** The state has certified Brookline's FY2027 new growth: {{fact:ng_fy2027_certified}}
+of tax on $250.2 million of value. The forecast had held FY2027 at the $2.5 million the Town
+budgeted; it now uses the certified figure. Building permits had pointed to {{fact:pl_2027_expected}}
+of real estate new growth for FY2027, and {{fact:pl_2027_certified}} came in, so the permits reading
+passed its first test ([What to watch](@watch)). The base case now also takes FY2028's real
+estate new growth from the 2025 permits instead of the trend, and FY2029's from the 2026 permits
+issued so far, annualized; business equipment stays at its trend. The full year of 2026 permits will
+replace the part-year in January. Since those permits already fix FY2028 and FY2029, the faster- and
+slower-growth options now start in FY2030, and the building permit fees of those years, which come
+from permits issued in them, stay at the trend.
+
+The trend rate for new growth is now the average of the last ten certified years, FY2018 to FY2027,
+instead of the last five. Moving the five-year window forward a year would have dropped a strong
+year, FY2022, and added a weak one, FY2027, and cut the trend from 1.23% to 1.15% of the levy;
+every window from seven to fifteen years gives 1.22% to 1.23%, so a ten-year average is steadier.
+The trend is now {{fact:trend_growth_rate}}. It will move forward a year as each year is certified.
+
+The FY2027 budget as adopted, with the override, funds 130 sworn police officers, not the 128 in
+the Financial Plan written before the override; the forecast's police count now rises from 130 to
+134 by FY2029 as the four positions held open are refilled, as the Town has described. The money
+was already counted, so only the count, and the options measured from it, change: restoring
+earlier staffing now adds 14 positions instead of 16.
+
+The forecast now uses the actual tax rates. New growth is taxed at the rate of the year before it
+first pays, so FY2028's new growth pays the FY2027 rates of $10.71 residential and $17.94 commercial,
+and later years drift from those. Before, every year drifted from the FY2021 to FY2025 average,
+which put FY2028 at about $9.68, a tenth below what new property now pays. Tax revenue does not
+change, since new growth is set as a share of the levy, and the number of new homes stays at the
+permits pace. What changes is the construction value behind each dollar of new growth: at the
+higher rate it is smaller, so the building permit fees the forecast expects, which are a share of
+that value, are about $0.5 million a year lower, closer to the $5.6 million to $6.0 million
+collected in FY2024 and FY2025. The breakeven test for a new home now uses $10.71, and the
+residential exemption the FY2027 figure, $360,075.
+
+**What moved.** The base case's room in FY2040 is {{fact:room_fy2040}}, down from $12.4 million.
+FY2028 is now about break-even ({{fact:fy2028_balance}}), down from $0.8 million of room, and FY2029
+has {{fact:room_fy2029}}, down from $4.5 million; every year after has room. Following the permits
+for FY2028 and FY2029 takes {{fact:pl_effect_fy2040}} off FY2040's room, the lower permit fees about
+$0.9 million, and the certified FY2027 and the ten-year trend the rest. Room through
+the 2030s is now {{fact:room_2030s_low}} to {{fact:room_2030s_high}} a year, from $8 million to
+$17 million. Restoring police and fire to earlier staffing costs {{fact:fy40_ps_restore_abs}} a year
+by FY2040, down from $2.5 million.
 
 ## 31 October 2026: Chestnut Hill, from the approved plan to the special permit filing
 

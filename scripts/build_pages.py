@@ -141,7 +141,7 @@ GUIDES = {
     "growth": ("The growth pages", [
         ("topic-growth-links", "The town-wide view: what growth adds, what it has cost, and how much room each service has"),
         ("new-homes", "What a new home costs when its children fill open seats, school by school"),
-        ("topic-growth", "When a single new home pays for itself, by type and tenure"),
+        ("topic-growth", "When a single new home covers its costs, by type and tenure"),
         ("topic-growth-value", "Where new growth comes from, renovation above all, and what faster growth is worth"),
         ("topic-homes", "How many homes Brookline adds, counted five ways"),
     ]),

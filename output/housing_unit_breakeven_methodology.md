@@ -16,8 +16,8 @@ Annual net for one home in fiscal year y (all nominal dollars):
     breakeven children per home (y) = (tax(y) - town(y)) / cost per added student (y)
 
 Key assumptions (each is varied in the sensitivity table):
-  TAX_RATE              FY2026 residential rate, $10.24 per $1,000 (the FY2027 rate is set
-                        in December 2026). Before the residential exemption, which lowers
+  TAX_RATE              FY2027 residential rate, $10.71 per $1,000 (Town of Brookline, set
+                        December 2026; was FY2026's $10.24 until 2026-12-09). Before the residential exemption, which lowers
                         the bill for owner-occupied homes; see §3e.
   TAX_GROWTH            2.5%/yr: an existing home's share of a levy that grows 2.5% plus
                         new growth, with new growth paying its own way. The trend-case

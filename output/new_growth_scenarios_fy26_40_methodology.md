@@ -20,7 +20,7 @@ An earlier version of this script drove res-new/com-new directly from fixed unit
 ## Tax rate drift, bounded by the CIP shift factor (2026-08-30, fixed 2026-09-01)
 
 
-The residential/commercial tax rate above is a FY2026 starting point, not held flat through FY2040 - `res_tax_rate(year)`/`com_tax_rate(year)` drift it forward. Since the levy is capped but assessed value isn't, and Town-wide value appreciates faster than the levy can grow (4.63%/yr blended vs. 3.735%/yr), **both rates decline together** over the forecast - by FY2040, roughly 11.3% lower than FY2026, for residential and commercial alike. This doesn't change any `$` revenue figures in this script directly (new-growth dollars are computed as a %-of-prior-levy trend, not from units x value x rate) - it changes the *implied physical unit/sqft* translation, which matters because that translation is what Phase 4's marginal-cost model (`marginal_expense_forecast.py`) consumes.
+The residential/commercial tax rate above is a FY2026 starting point, not held flat through FY2040 - `res_tax_rate(year)`/`com_tax_rate(year)` drift it forward. Since the levy is capped but assessed value isn't, and Town-wide value appreciates faster than the levy can grow (4.63%/yr blended vs. 3.719%/yr), **both rates decline together** over the forecast - by FY2040, roughly 1.9% lower than FY2026, for residential and commercial alike. This doesn't change any `$` revenue figures in this script directly (new-growth dollars are computed as a %-of-prior-levy trend, not from units x value x rate) - it changes the *implied physical unit/sqft* translation, which matters because that translation is what Phase 4's marginal-cost model (`marginal_expense_forecast.py`) consumes.
 
 **Fixed 2026-09-01 - the original version let commercial and residential rates drift independently, each off its own class's value-appreciation rate, and that was wrong, not just unsupportable.** Run to FY2040 it implied the commercial rate rising ~41% while residential fell ~15% - a commercial/residential rate ratio of 2.72x, starting from today's 1.65x. The residential/commercial split isn't a market residual - it's a Select Board policy choice each year (the CIP shift factor, a.k.a. the Minimum Residential Factor), bounded by **M.G.L. c.40 §56** (not c.59 §5C, the earlier miscitation - that section is the unrelated residential exemption) at a **175% shift ceiling** (CIP's rate can't exceed 1.75x the single/uniform rate). **Confirmed directly**: Brookline's actual FY2026 shift, from `data/FY2026-Classification-Hearing%20Presentation-FINAL.pptx` (slide 9, the Select Board's adopted 20%-residential-exemption scenario), is **1.746 - 99.8% of the legal ceiling.** There is essentially no room left for the shift to climb further, so a model that lets the commercial rate keep climbing independently has no basis in what the actual policy lever can do.
 
@@ -39,7 +39,7 @@ Added 2026-08-30 (Ben: does commercial assessed value include non-land/non-build
 | 2024 | $182,141 | $685,825 | 79.0% |
 | 2025 | $90,168 | $568,802 | 86.3% |
 
-Personal property's own rate as %-of-prior-levy is far more stable than real commercial's (0.20-0.26%/yr each of the 4 years, avg **0.2407%/yr**) - it's driven by business/equipment activity, not construction, so **it stays fixed at trend in every scenario, independent of com_new_sqft** (Ben's direction) - same treatment as res-reno, not something `peer_target_*` scenarios solve for. `com-reno` (**0.1349%/yr**) is now the residual *after* removing personal property too - real estate renovation/undetected expansion specifically, not a blend of that with personal property the way the old "com-other" bucket was. Building permits (see above) now exclude personal property entirely, correctly - equipment purchases don't need one.
+Personal property's own rate as %-of-prior-levy is far more stable than real commercial's (0.20-0.26%/yr each of the 4 years, avg **0.2520%/yr**) - it's driven by business/equipment activity, not construction, so **it stays fixed at trend in every scenario, independent of com_new_sqft** (Ben's direction) - same treatment as res-reno, not something `peer_target_*` scenarios solve for. `com-reno` (**0.1568%/yr**) is now the residual *after* removing personal property too - real estate renovation/undetected expansion specifically, not a blend of that with personal property the way the old "com-other" bucket was. Building permits (see above) now exclude personal property entirely, correctly - equipment purchases don't need one.
 
 ## Scenarios
 
@@ -49,11 +49,11 @@ Trend continues: same category shares as the FY18-24 DOR reconciliation (numeric
 
 ### `peer_target_residential_led`
 
-Hit the 2.03%/yr peer (80th-percentile) target entirely via more housing: res-new 1.0043%/yr (vs. 0.2073% trend), commercial/renovation/personal property held at trend
+Hit the 2.03%/yr peer (80th-percentile) target entirely via more housing: res-new 1.0427%/yr (vs. 0.2297% trend), commercial/renovation/personal property held at trend
 
 ### `peer_target_commercial_led`
 
-Hit the 2.03%/yr peer target entirely via commercial: com-new 0.8054%/yr (vs. 0.0084% trend), residential/personal property held at trend
+Hit the 2.03%/yr peer target entirely via commercial: com-new 0.8222%/yr (vs. 0.0092% trend), residential/personal property held at trend
 
 ### `peer_target_balanced_mix`
 
@@ -64,8 +64,8 @@ Because every category is now %-of-the-same-prior-total-levy base, **the three `
 
 | Scenario | Implied res. units, FY26 -> FY40 | Implied com. sqft, FY26 -> FY40 |
 |---|---|---|
-| `peer_target_residential_led` | 507 -> 581 | n/a |
-| `peer_target_commercial_led` | n/a | 278,231 -> 525,061 |
+| `peer_target_residential_led` | 527 -> 536 | n/a |
+| `peer_target_commercial_led` | n/a | 284,016 -> 469,258 |
 
 Residential's implied unit count *falls* over time (appreciation, 4.96%/yr, outpaces the levy's own growth rate, so fewer units are needed each year to sustain the same % contribution) while commercial's implied sqft *rises* (appreciation, 1.28%/yr, is slower than the levy's growth rate, so more sqft is needed each year to keep pace). Same dollars, opposite physical trajectories - a real nuance for the "which kind of growth" political question.
 
@@ -91,13 +91,13 @@ Both are pulled out of the generic `local_receipts` trend before extending the r
 ## FY2040 property tax by scenario
 
 
-- `trend_continues`: $587,425,857
+- `trend_continues`: $584,642,426
 
-- `peer_target_residential_led`: $644,345,112
+- `peer_target_residential_led`: $633,496,131
 
-- `peer_target_commercial_led`: $644,345,112
+- `peer_target_commercial_led`: $633,496,131
 
-- `peer_target_balanced_mix`: $644,345,112
+- `peer_target_balanced_mix`: $633,496,131
 
 
 ## What this deliberately excludes

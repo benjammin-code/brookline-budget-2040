@@ -67,15 +67,15 @@ image: img/share-card.png
       <div class="tk-text">
         <p class="eyebrow-n">Where the budget is headed</p>
         <h3>The override keeps the budget ahead to 2040</h3>
-        <p class="tk-lead">The override helped. Counting it, revenue covers spending every year to 2040 in
-        the base case, with room of {{fact:room_2030s_low}} to {{fact:room_2030s_high}} a year through the
+        <p class="tk-lead">The override helped. Counting it, revenue is about even with spending in FY2028
+        and covers it every year after, to 2040, in the base case, with room of {{fact:room_2030s_low}} to {{fact:room_2030s_high}} a year through the
         2030s and {{fact:room_fy2040}} in FY2040.</p>
         <p>The base case continues how costs and revenue have behaved since FY2011: school staff
         fall about half as fast as enrollment, health premiums rise 12% a year through FY2029 and
         then 8%, and Brookline adds {{fact:homes_pace}} homes a year. Once the pension money has
         paid off the retiree health liability, in {{fact:opeb_paid_off}}, the base case sets it
-        aside for a decision rather than counting it as room. FY2028 is the thinnest year, with
-        {{fact:room_fy2028}} of room. The room is capacity for the decisions below, not a surplus
+        aside for a decision rather than counting it as room. FY2028 is about break-even, and FY2029
+        has {{fact:room_fy2029}} of room, because building permits point to weak new growth in both years. The room is capacity for the decisions below, not a surplus
         that piles up.</p>
         <p><a href="/forecast/outlook">Read: Where the budget is headed</a></p>
       </div>
@@ -134,11 +134,12 @@ image: img/share-card.png
         <h3>A few readings show what's coming</h3>
         <p class="tk-lead">Births, permits, open seats, and pay and health costs show whether the
         forecast is holding, some of them years ahead, so plans can adjust early. The first two are already
-        in: building permits show less construction than expected in the next few years, and births
+        in: building permits show weak new growth for the next two years, and births
         remain well below what Cropper-McKibben's forecast assumes.</p>
-        <p>Permits issued in 2024 and 2025 point to FY2028 new growth well under what the base
-        case assumes. Each year's levy builds on the last, so that one shortfall carries forward:
-        even if growth returns to its usual pace afterward, FY2040 would have
+        <p>Permits pointed to {{fact:pl_2027_expected}} of real estate new growth in FY2027, and the
+        state certified {{fact:pl_2027_certified}}. The 2025 and 2026 permits point to new growth well
+        under the trend in FY2028 and FY2029, and the base case now follows them. Each year's levy builds on the last, so those weak years carry forward:
+        even with growth back at its usual pace afterward, FY2040 has
         {{fact:pl_effect_fy2040}} less room. Births of {{fact:ind_births}} in {{fact:ind_births_year}}, against
         {{fact:ind_births_cm}} a year in Cropper-McKibben's forecast, point to enrollment that
         keeps falling. Fire and medical calls are among the other readings.</p>
@@ -149,16 +150,17 @@ image: img/share-card.png
           <a href="/forecast/topics/growth-links#revenue-follows-construction-about-two-years-later"><picture>
             <source srcset="/img/takeaway-permits-dark.png" media="(prefers-color-scheme: dark)">
             <img src="/img/takeaway-permits-light.png" width="1224" height="968" loading="lazy"
-                 alt="Two-part bar chart. Top: construction permitted on taxable property each calendar year, 2019 to 2025, between about $230 million and $380 million, lowest in 2024 and 2025. Bottom: the real estate new growth the state certified about two years later, FY2022 to FY2026, about $200 million to $280 million a year; for FY2027 and FY2028, the {{fact:pl_2027_expected}} and {{fact:pl_2028_expected}} the 2024 and 2025 permits point to, against {{fact:pl_2027_base}} and {{fact:pl_2028_base}} in the base case.">
+                 alt="Two-part bar chart. Top: construction permitted on taxable property each calendar year, 2019 to 2025, between about $230 million and $380 million, lowest in 2024 and 2025. Bottom: the real estate new growth the state certified about two years later, FY2022 to FY2027, about $200 million to $280 million a year, with {{fact:pl_2027_certified}} in FY2027; for FY2028, the {{fact:pl_2028_expected}} the 2025 permits point to, against {{fact:pl_2028_base}} at the trend; the base case now follows the permits.">
           </picture></a>
-          <figcaption>Each year's permits became new growth about two years later. The 2024 and 2025
-          permits point to far less than the base case assumes for FY2028.</figcaption>
+          <figcaption>Each year's permits became new growth about two years later. FY2027 came in close
+          to what the 2024 permits pointed to; the 2025 permits point to well below the trend for
+          FY2028, and the base case now follows them.</figcaption>
         </figure>
         <figure>
           <a href="/forecast/watch#births-the-earliest-reading-for-the-schools"><picture>
             <source srcset="/img/takeaway-births-dark.png" media="(prefers-color-scheme: dark)">
             <img src="/img/takeaway-births-light.png" width="1224" height="794" loading="lazy"
-                 alt="Line chart of births to Brookline residents from 2005 to 2024, and what each enrollment forecast assumes. Actual births fell from about 690 a year in 2008 to 2013 to 443 in 2024. The base case holds about 449 a year, NESDEC assumed about 500, and Cropper-McKibben about 590 to 630.">
+                 alt="Line chart of births to Brookline residents from 2005 to {{fact:ind_births_year}}, and what each enrollment forecast assumes. Actual births fell from about 690 a year in 2008 to 2013 to {{fact:ind_births}} in {{fact:ind_births_year}}. The base case holds about {{fact:births_ahead}} a year, NESDEC assumed about 500, and Cropper-McKibben about 590 to 630.">
           </picture></a>
           <figcaption>Births set kindergarten about five years later. They remain well below what
           Cropper-McKibben's forecast assumes.</figcaption>
@@ -228,7 +230,7 @@ image: img/share-card.png
   <ul class="links">
     <li><a href="/forecast/topics/growth-links">New homes and the budget: is there room?</a><span>Project estimates against the town-wide view, how much room the schools, fire and police have, and what to watch.</span></li>
     <li><a href="/forecast/new-growth">New homes and Brookline's budget</a><span>What a new home adds when its children fill open seats, school by school.</span></li>
-    <li><a href="/forecast/topics/growth">Growth: when a new home pays for itself</a><span>What each kind of growth adds in tax and in cost, tenure, and the breakeven test for a specific building.</span></li>
+    <li><a href="/forecast/topics/growth">Growth: when a new home covers its costs</a><span>What each kind of growth adds in tax and in cost, tenure, and the breakeven test for a specific building.</span></li>
     <li><a href="/forecast/topics/growth-value">Growth: renovation and what faster growth is worth</a><span>Where Brookline's new growth comes from, and what faster growth of each kind would add by 2040.</span></li>
     <li><a href="/forecast/topics/homes">Counting Brookline's homes</a><span>Five ways of counting the homes Brookline adds, what kinds they are, and what the forecast assumes.</span></li>
     <li><a href="/forecast/topics/students-from-new-homes">Students from new homes</a><span>How many public school students a new home brings, by bedrooms, checked against Brookline's own counts.</span></li>

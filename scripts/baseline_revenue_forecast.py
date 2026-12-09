@@ -234,6 +234,8 @@ NG_FILE = Path(__file__).resolve().parents[1] / "data" / "2026 MA state new grow
 def certified_new_growth(fy, col=6):
     """(new growth applied, prior-year levy limit) for Brookline in `fy`, from the DLS report; col=4 gives
     residential new growth applied instead of the total."""
+    if fy == 2027:   # certified after the DLS file was saved (DLS New Growth Analysis, 2026-12-08)
+        return (3_056_460.0 if col == 6 else 1_830_137.0), 303_973_332.0
     import pandas as pd
     ng = pd.read_excel(NG_FILE, sheet_name="data", header=None)
     r = ng[(ng[1].astype(str).str.strip() == "Brookline") & (pd.to_numeric(ng[2], errors="coerce") == fy)].iloc[0]
@@ -278,14 +280,17 @@ def main():
     # down, over FY2005-2025).
     new_growth_pct_all = [float(hist[y]["new_growth"]) / float(hist[y]["prior_levy_limit"])
                           for y in range(2005, 2026)]
+    # ten years, FY2018-27 (Ben, 2026-12-08; was five, FY2022-26), rolling forward with each certified year
     ng26, lim26 = certified_new_growth(2026)
+    ng27, lim27 = certified_new_growth(2027)
     new_growth_pct_recent = [float(hist[y]["new_growth"]) / float(hist[y]["prior_levy_limit"])
-                             for y in range(2022, 2026)] + [ng26 / lim26]
+                             for y in range(2018, 2026)] + [ng26 / lim26, ng27 / lim27]
     # residential and the rest each averaged and rounded to 0.001 point, as the scenario script and the workbook do
-    lim = {y: float(hist[y]["prior_levy_limit"]) for y in range(2022, 2026)}
-    res_recent = [float(hist[y]["res_new_growth_applied"]) / lim[y] for y in range(2022, 2026)] + [certified_new_growth(2026, col=4)[0] / lim26]
-    res_avg = sum(res_recent) / 5
-    new_growth_pct_trend = round(res_avg, 5) + round(sum(new_growth_pct_recent) / 5 - res_avg, 5)
+    lim = {y: float(hist[y]["prior_levy_limit"]) for y in range(2018, 2026)}
+    res_recent = ([float(hist[y]["res_new_growth_applied"]) / lim[y] for y in range(2018, 2026)]
+                  + [certified_new_growth(2026, col=4)[0] / lim26, certified_new_growth(2027, col=4)[0] / lim27])
+    res_avg = sum(res_recent) / len(res_recent)
+    new_growth_pct_trend = round(res_avg, 5) + round(sum(new_growth_pct_recent) / len(new_growth_pct_recent) - res_avg, 5)
     new_growth_pct_21yr = sum(new_growth_pct_all) / len(new_growth_pct_all)
     if NEW_GROWTH_PCT_TREND_OVERRIDE is not None:
         new_growth_pct_trend = NEW_GROWTH_PCT_TREND_OVERRIDE

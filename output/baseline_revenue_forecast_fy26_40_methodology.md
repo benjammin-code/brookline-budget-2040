@@ -54,7 +54,7 @@ tripled ($120M -> $313M).
   explicitly "take the Town's stated assumption at face value," and the
   Town's own planning document states a dollar figure, not a percentage,
   so we don't convert it.
-- **trend_corrected**: **1.235%/yr of the prior year's levy** —
+- **trend_corrected**: **1.219%/yr of the prior year's levy** —
   trailing 5-year actual average (FY2021-2025, `new_growth` /
   `prior_levy_limit` from `output/brookline_historical_financials_fy05_25.csv`).
   The 21-year actual average is 1.367%/yr — close enough not to
@@ -69,7 +69,7 @@ already there — but still isn't separately decomposed from ordinary 2.5%
 statutory growth, only from debt exclusions specifically). `trend_corrected`
 adds a **delta** on top of that levy-limit base:
 
-    diff(t) = diff(t-1) * 1.025 + (1.235% * town_levy_limit(t-1) - $2,500,000), diff(2025) = 0
+    diff(t) = diff(t-1) * 1.025 + (1.219% * town_levy_limit(t-1) - $2,500,000), diff(2025) = 0
     trend_corrected_levy_limit(t) = town_levy_limit(t) + diff(t)        [t = 2026-2031]
     trend_corrected_property_tax(t) = trend_corrected_levy_limit(t) + debt_exclusion(t)
 
@@ -85,7 +85,7 @@ on its own prior-year **levy-limit** total (no Town figure or delta
 involved once past FY2031, since there's no more known-committed-facts
 ambiguity to protect against):
 
-    trend_corrected_levy_limit(t) = trend_corrected_levy_limit(t-1) * (1.025 + 1.235%)
+    trend_corrected_levy_limit(t) = trend_corrected_levy_limit(t-1) * (1.025 + 1.219%)
     trend_corrected_property_tax(t) = trend_corrected_levy_limit(t) + debt_exclusion(t)   [debt_exclusion held flat, see below]
 
 `town_assumptions` keeps running `levy_limit(t-1)*1.025 + $2,500,000` for
@@ -165,9 +165,9 @@ they gently *decline* as bonds retire (absent new exclusions, which this
 "keep what we have" baseline already doesn't assume). Quantified: holding
 FY2031's \$36,720,930 debt exclusion flat through FY2040 (the
 corrected treatment) vs. letting it compound at `trend_corrected`'s
-1.235%+2.5% rate for 9 more years (the old, incorrect
-behavior) would have produced \$51,078,893 by
-FY2040 — **\$14,357,963 of phantom property tax
+1.219%+2.5% rate for 9 more years (the old, incorrect
+behavior) would have produced \$51,008,031 by
+FY2040 — **\$14,287,101 of phantom property tax
 revenue** that this fix removes.
 
 **Now**: `debt_exclusion_revenue` is held flat at the FY2031 level for
@@ -195,15 +195,15 @@ difference, nothing else):
 | Fiscal Year | trend_corrected − town_assumptions (annual) | Cumulative since FY2026 |
 |---|---|---|
 | FY2026 | $0 | $0 |
-| FY2030 | $6,711,177 | $15,372,603 |
-| FY2035 | $20,882,660 | $88,797,844 |
-| FY2040 | $42,408,356 | $254,524,440 |
+| FY2030 | $6,485,869 | $14,835,042 |
+| FY2035 | $20,261,564 | $86,000,461 |
+| FY2040 | $41,239,101 | $247,045,460 |
 
 In year one, the gap between the Town's $2,500,000/yr assumption and the
-trailing-actual 1.235%/yr rate is barely noticeable
-($0). By FY2040 it's **$42,408,356
+trailing-actual 1.219%/yr rate is barely noticeable
+($0). By FY2040 it's **$41,239,101
 of additional annual property tax revenue** from that one assumption
-alone, and **$254,524,440 cumulatively** over the
+alone, and **$247,045,460 cumulatively** over the
 15-year window — because new growth doesn't just add revenue in the year
 it happens, it permanently raises the levy base that the next year's 2.5%
 statutory increase (and the year after's new growth) compounds on top of.
@@ -229,11 +229,11 @@ identical to what's already reported and memorialized.
 The decomposition uses the same 5-category trend shares established for
 Phase 2 (`scripts/new_growth_scenario_forecast.py` — see that script's
 module docstring for full sourcing): residential new construction
-(0.2073%/yr) and renovation (0.6437%/yr),
-commercial new construction (0.0084%/yr, structurally
+(0.2297%/yr) and renovation (0.5713%/yr),
+commercial new construction (0.0092%/yr, structurally
 near-undetectable — see `land-value-map/METHODOLOGY.md` Section 3b),
-commercial renovation (0.1349%/yr), and commercial
-personal property (0.2407%/yr — business equipment/
+commercial renovation (0.1568%/yr), and commercial
+personal property (0.2520%/yr — business equipment/
 furniture/fixtures, split out from what used to be one blended "other"
 bucket once the Town's own Tax Classification Hearing data confirmed it's
 a distinct, now-dominant share of commercial new growth — see the
@@ -270,7 +270,7 @@ parcel-level real estate data this project otherwise uses) has grown from
 real commercial real estate growth collapsed (full table and sourcing:
 `scripts/new_growth_scenario_forecast.py`'s Personal Property section).
 It's driven by business/equipment activity, not construction, so it gets
-its own trend rate (**0.2407%/yr**, far more stable
+its own trend rate (**0.2520%/yr**, far more stable
 year-to-year than real commercial's) and stays fixed at that rate in
 `trend_corrected` - it's not construction-driven, so it isn't part of the
 physical-translation columns above.
@@ -441,7 +441,7 @@ by design, not by omission.
 
 The Town's own FY2026-2031 figures imply total expenditure growing at a
 4.85% CAGR — well above either revenue scenario here
-(3.22% / 3.76%). That
+(3.22% / 3.73%). That
 directionally matches, rather than contradicts, the growing structural
 deficit the Town's own LRFP already shows (mostly school-driven). It's not
 independent validation of the *forecast* method, but it does confirm the

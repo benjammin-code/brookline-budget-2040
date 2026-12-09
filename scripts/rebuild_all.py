@@ -38,6 +38,8 @@ TEXT_SOURCES = [*sorted((ROOT / "docs" / "site" / "pages").glob("*.md")), ROOT /
 
 STEPS = [
     ("new homes: pace, mix and value from permits", ["python3", "new_homes_parameters.py"]),
+    # before the scenarios: FY2028 real estate new growth follows the permits (2026-12-08)
+    ("what permits say about the next year", ["python3", "permit_leading_indicator.py"]),
     ("new growth scenarios", ["python3", "new_growth_scenario_forecast.py"]),
     # inputs the driver forecast reads: cash capital shares and the override's value (were last made 2026-09-30)
     ("revenue forecast inputs", ["python3", "baseline_revenue_forecast.py"]),
@@ -47,7 +49,6 @@ STEPS = [
     ("stress case: overrides only", ["python3", "override_reliance_scenario.py"]),
     ("driver forecast", ["python3", "expense_driver_forecast.py"]),
     ("value of faster growth", ["python3", "driver_forecast_breakeven.py"]),
-    ("what permits say about the next two years", ["python3", "permit_leading_indicator.py"]),
     ("when a home covers its costs", ["python3", "housing_unit_breakeven.py"]),
     ("tax bill paths", ["python3", "tax_bill_paths.py"]),
     ("Explorer data", ["python3", "export_dashboard_data.py"]),

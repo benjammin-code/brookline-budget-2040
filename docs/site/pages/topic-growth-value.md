@@ -15,7 +15,7 @@ related: topic-growth, budget-to-2040, topic-forecast, topic-revenue
 updated: 2026-10-14
 ---
 
-This continues [Growth: when a new home pays for itself](@topic-growth): where Brookline's new
+This continues [Growth: when a new home covers its costs](@topic-growth): where Brookline's new
 growth actually comes from, and what faster growth of each kind would be worth by 2040.
 
 ## Renovation: the largest source of new growth
@@ -44,7 +44,7 @@ in property that already exists** or from **creation of new property**:
 | **Residential** | Additions, renovations, rebuilds | New houses and apartment buildings |
 | **Commercial** | Fit-outs and upgrades | New space; exempt turning taxable |
 
-Splitting Brookline's trailing five-year new-growth rate, FY2022 to FY2026, of **1.23%
+Splitting Brookline's trailing ten-year new-growth rate, FY2018 to FY2027, of **1.22%
 a year** across those cells, using the Town's own DOR-certified new-growth
 filings, gives this for the forecast. The residential split follows the
 building permits: {{fact:homes_pace}} net new homes a year, the pace
@@ -53,10 +53,10 @@ the parcel-level classifier described in [Revenue, FY2005 to FY2025](@topic-reve
 
 | Component | Rate | Share |
 |---|---|---|
-| Residential renovation, including houses rebuilt as houses | 0.64%/yr | 52% |
+| Residential renovation, including houses rebuilt as houses | 0.59%/yr | 49% |
 | Residential new homes | 0.21%/yr | 17% |
-| Commercial renovation and re-assessment | 0.14%/yr | 11% |
-| Business personal property (equipment, not buildings) | 0.24%/yr | 19% |
+| Commercial renovation and re-assessment | 0.16%/yr | 13% |
+| Business personal property (equipment, not buildings) | 0.25%/yr | 21% |
 | Commercial new or expanded space | 0.01%/yr | **0.8%** |
 
 Set aside personal property, business equipment and fixtures, which is
@@ -69,7 +69,7 @@ arrives in the same certification as building investment and is easily
 counted alongside it. Leave it in and the split reads as roughly 80/20.
 The rate of genuine new property creation is the same number under either
 treatment, **about 0.22% a year**; what changes is the denominator it is
-measured against, 1.23% with equipment included and 0.99% without. The
+measured against, 1.22% with equipment included and 0.97% without. The
 78/22 figure uses the second, because the question here is what Brookline's
 *building stock* is doing.
 
@@ -335,7 +335,7 @@ and the answer is probably no.
 
 ## What new growth is worth
 
-Brookline's trailing FY2022–26 new growth has run at **{{fact:trend_growth_rate}} a year** of the
+Brookline's trailing FY2018–27 new growth has run at **{{fact:trend_growth_rate}} a year** of the
 prior year's levy limit. Each added tenth of a percentage point, sustained, is worth by FY2040,
 averaged over growth up to the peer rate:
 

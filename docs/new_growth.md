@@ -41,14 +41,14 @@
 <nav class="page-guide" aria-label="The growth pages"><p class="page-guide-head">The growth pages</p><ul>
 <li><a href="/forecast/topics/growth-links">New homes and the budget: is there room?</a>: The town-wide view: what growth adds, what it has cost, and how much room each service has</li>
 <li><strong>New homes and Brookline's budget</strong> (this page): What a new home costs when its children fill open seats, school by school</li>
-<li><a href="/forecast/topics/growth">Growth: when a new home pays for itself</a>: When a single new home pays for itself, by type and tenure</li>
+<li><a href="/forecast/topics/growth">Growth: when a new home covers its costs</a>: When a single new home covers its costs, by type and tenure</li>
 <li><a href="/forecast/topics/growth-value">Growth: renovation and what faster growth is worth</a>: Where new growth comes from, renovation above all, and what faster growth is worth</li>
 <li><a href="/forecast/topics/homes">Counting Brookline's homes</a>: How many homes Brookline adds, counted five ways</li>
 </ul></nav>
 
 ## The usual math
 
-[Growth: when a new home pays for itself](/forecast/topics/growth) sets out the usual test of when a home covers its costs. This page asks what changes
+[Growth: when a new home covers its costs](/forecast/topics/growth) sets out the usual test of when a home covers its costs. This page asks what changes
 when enrollment is falling and the schools already have empty seats.
 
 The usual way to estimate what a new home costs the Town compares the property tax it pays
@@ -56,16 +56,16 @@ with the cost of the Town services its residents use and of educating its childr
 new apartment in a large building, the kind of home Brookline has mostly been adding, assessed
 at about $434,000, it comes out roughly even:
 
-- **Revenue to the Town:** about $4,400 a year in property tax.
+- **Revenue to the Town:** about $4,700 a year in property tax, at the FY2027 rate.
 - **Expenses to the Town:** about $5,000 a year in total:
     - Town services, about $866 a year (police, fire, public works and the rest, with staff
       benefits);
     - schools, about $4,100 a year: on average 0.244 school-age children per home, each
       costing about {{fact:student_cost}} a year.
-- **Net:** about $500 a year short when the home opens.
+- **Net:** about $400 a year short when the home opens.
 
 The forecast's average new home, a mix of apartments and condominiums that adds about
-{{fact:homes_value}} of assessed value, pays more tax and comes out about $1,000 a year ahead.
+{{fact:homes_value}} of assessed value, pays more tax and comes out about $1,300 a year ahead.
 
 This site's main forecast, the base case, also uses this method for new homes, with one
 difference: it applies it only to homes built faster than Brookline's recent pace of
@@ -193,7 +193,7 @@ published measures can and cannot show, and what to ask.
 ## Net financial impact of a new home when its children fill empty seats
 
 **At the forecast's average of 0.244 school-age children per home, every type of new home
-pays for itself when its children fill empty seats.** Under the usual estimate, all but
+covers its costs when its children fill empty seats.** Under the usual estimate, all but
 the lowest-value rental apartments do too.
 
 If a new home's children join classes that are already running, the added cost is not a
@@ -240,7 +240,7 @@ what the extra homes add to the FY2040 budget after their costs:
 
 {{chart:housing-fill}}
 
-About {{fact:fill_a_homes}} extra homes leave the FY2040 budget about $1.2 million a year worse off
+About {{fact:fill_a_homes}} extra homes leave the FY2040 budget about $0.6 million a year worse off
 under the usual estimate and {{fact:fill_a_seats}} better off if their children fill empty seats. At about
 {{fact:fill_b_homes}}, roughly what the empty seats can hold, the gap between the two is widest:
 {{fact:fill_b_staffed}} against {{fact:fill_b_seats}}. Beyond that, later students do need new

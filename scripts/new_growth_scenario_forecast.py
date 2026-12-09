@@ -182,7 +182,27 @@ ANCHOR_YEAR = 2031
 EXTEND_YEARS = list(range(2032, 2041))
 NEW_GROWTH_TOWN = 2_500_000  # Town's own flat LRFP assumption (see baseline_revenue_forecast.py)
 NEW_GROWTH_FY2026_CERTIFIED = 3_561_227  # DLS new growth report, FY2026 applied
-NG_BUDGETED_YEAR = 2027   # new growth held at NEW_GROWTH_TOWN, the adopted budget's figure
+# FY2027 certified (2026-12-08): DLS New Growth Analysis, Brookline FY2027, $3,056,460 applied on $250,188,386 of value
+# ($1,830,137 residential on $178,724,325); the Board of Assessors' FY2027 classification hearing (Nov 10, 2026),
+# slide 6, gives the same totals. Its slide 7 levy table shows "Allowable Net New Growth $2,966,513", $89,947 less,
+# unexplained; the state's certified figure is used, as for FY2026.
+NEW_GROWTH_FY2027_CERTIFIED = 3_056_460
+NG_BUDGETED_YEAR = 2027   # new growth held at the certified figure (was the adopted budget's $2.5M until 2026-12-08)
+# FY2028 real estate new growth follows what the 2025 building permits point to (Ben, 2026-12-08, once the
+# permits reading had matched FY2027 within 4%): the middle of past ratios, from
+# output/permit_leading_indicator.json. Business equipment keeps its trend. False gives the trend, which
+# permit_leading_indicator.py uses as its comparison.
+# FY2029 follows the 2026 permits, annualized from the part-year (Ben, 2026-12-09).
+PERMITS_YEARS = (2028, 2029)
+USE_PERMITS = True
+FEE_BASIS = {}   # year -> unscaled real estate parts for permit fees, set by run_property_tax
+
+
+def permits_real_estate(year):
+    """Real estate new growth tax the permits point to for FY2028 or FY2029 (middle of past ratios)."""
+    import json as _j
+    p = _Path(__file__).resolve().parents[1] / "output" / "permit_leading_indicator.json"
+    return float(_j.loads(p.read_text())["years"][str(year)]["expected_applied"]["mid"])
 
 # May 2026 operating override (FY2027-2029) - passed 2026-05-05, AFTER
 # `data/FY27-FY31-Long-Range-Financial-Plan.pdf` was presented (2026-01-13).
@@ -488,10 +508,14 @@ def meals_tax_from_new_commercial(cumulative_new_commercial_sqft):
 # --- Residential/commercial trailing-5yr new-growth rates (DOR-certified,
 # `output/brookline_historical_financials_fy05_25.csv`), and the share of
 # each that's identified new construction vs. renovation/other ---
-# FY2022-26 (2026-10-13, Ben: the window moves forward now that FY2026 is certified; was FY2021-25,
-# 0.839% and 0.438%). DLS new growth report: residential applied / prior levy limit, and the rest.
-RES_TRAILING_5YR_PCT = 0.00851  # 0.851%/yr of prior levy (rounded to 0.001 point, as the workbook does)
-COM_TRAILING_5YR_PCT = 0.00384  # 0.384%/yr of prior levy - this is DOR's
+# Ten years, FY2018-27 (Ben, 2026-12-08). When FY2027 was certified, rolling the five-year window to
+# FY2023-27 swapped a strong year (FY2022, 1.43% of the levy) for a weak one (FY2027, 1.01%) and cut the
+# trend to 1.15%; every window of 7 to 15 years gives 1.22-1.23%, so the window is now ten years and
+# rolls forward a year with each certified year. FY2022-26 was 0.851% and 0.384% (five years, 2026-10-13),
+# FY2021-25 0.839% and 0.438%. DLS new growth report: residential applied / prior levy limit, and the rest.
+# The names keep "5YR" so the other scripts and the workbook need no rename.
+RES_TRAILING_5YR_PCT = 0.00801  # 0.801%/yr of prior levy (rounded to 0.001 point, as the workbook does)
+COM_TRAILING_5YR_PCT = 0.00418  # 0.418%/yr of prior levy - this is DOR's
 # "CIP" total (Commercial + Industrial + Personal Property combined, not
 # commercial real estate alone - Industrial is negligible in Brookline).
 # Share of residential new growth that is net new homes (method A, 2026-10-12): set so FY2026 carries
@@ -503,7 +527,15 @@ def _levy_limit_2025():
     with open(_Path(__file__).resolve().parents[1] / "output" / "brookline_historical_financials_fy05_25.csv") as f:
         r = {int(x["fiscal_year"]): x for x in csv.DictReader(f)}[2025]
     return float(r["total_levy"]) - float(r["debt_exclusions"])
-RES_NEW_SHARE_OF_RES = round(HOMES_TREND_PER_YEAR * RES_VALUE_PER_UNIT * RES_TAX_RATE
+# The rate in this calibration is what a new home now pays: the FY2027 rate ($10.71, first applied to
+# FY2028's new growth), carried back two years along the model's rate drift to the FY2026 basis of the
+# value per home and the levy. That keeps the base case's homes pace at the permits pace from FY2029
+# on now that the rates are actual (2026-12-09; it used the FY2021-25 average, 0.9836%, before).
+_DRIFT_FOR_SHARE = ((1 + 0.025 + RES_TRAILING_5YR_PCT + COM_TRAILING_5YR_PCT)
+                    / (1 + (30_758_464_684 * RES_VALUE_APPRECIATION_RATE + 3_073_844_529 * COM_VALUE_APPRECIATION_RATE)
+                       / 33_832_309_213))
+RES_TAX_RATE_HOMES = 0.01071 / _DRIFT_FOR_SHARE ** 2
+RES_NEW_SHARE_OF_RES = round(HOMES_TREND_PER_YEAR * RES_VALUE_PER_UNIT * RES_TAX_RATE_HOMES
                              / (RES_TRAILING_5YR_PCT * _levy_limit_2025()), 4)
 # Earlier value: 0.2867, updated 2026-08-30 from 0.209, then FY2021-25
 # trailing-5yr (`land-value-map/scripts/split_new_growth_by_type.py`,
@@ -552,7 +584,10 @@ COM_NEW_SHARE_OF_COM = 0.0220  # updated 2026-08-30 (same day, second pass)
 # solve for).
 # FY2026 (classification hearing, $837,444 on a prior levy limit of $293.1M; permit_leading_indicator.py) adds
 # 0.2857% to the window: FY2022-26 average 0.2407% (2026-10-13; was 0.2295%, FY2022-25).
-TREND_COM_PP_PCT = 0.002407
+# FY2027 (classification hearing Nov 10, 2026, slide 6: $936,795 on a prior levy limit of $303,973,332) adds
+# 0.3082%. Every published year, FY2022-27, averages 0.2520% (2026-12-08; the split isn't published before
+# FY2022, so this can't take the ten-year window the residential and commercial rates use).
+TREND_COM_PP_PCT = 0.002520
 
 TREND_RES_NEW_PCT = RES_TRAILING_5YR_PCT * RES_NEW_SHARE_OF_RES
 TREND_RES_RENO_PCT = RES_TRAILING_5YR_PCT * (1 - RES_NEW_SHARE_OF_RES)
@@ -647,12 +682,30 @@ BLENDED_VALUE_APPRECIATION_RATE = (
 )  # ~4.63%/yr - both classes' rates drift off this ONE blended figure, not their own
 
 
+# Actual rates (2026-12-09). New growth is taxed at the rate of the year before it is first taxed, so
+# FY2027's new growth paid the FY2026 rates ($10.24 residential, $17.16 commercial; the certified FY2027
+# figures give exactly these) and FY2028's pays the FY2027 rates ($10.71, $17.94, Town of Brookline
+# "Property Tax Rates" page). From FY2029 the rates drift from FY2027's as before. FY2026 keeps the
+# FY2021-25 average above. Until 2026-12-09 every year drifted from that average, which put FY2028 at
+# 0.968%, about 10% below the rate new homes now pay.
+KNOWN_TAX_RATES = {2027: (0.01024, 0.01716), 2028: (0.01071, 0.01794)}
+TAX_RATE_DRIFT = (1 + LEVY_GROWTH_RATE) / (1 + BLENDED_VALUE_APPRECIATION_RATE)
+
+
 def res_tax_rate(year):
-    return RES_TAX_RATE * ((1 + LEVY_GROWTH_RATE) / (1 + BLENDED_VALUE_APPRECIATION_RATE)) ** (year - 2026)
+    if year in KNOWN_TAX_RATES:
+        return KNOWN_TAX_RATES[year][0]
+    if year > 2028:
+        return KNOWN_TAX_RATES[2028][0] * TAX_RATE_DRIFT ** (year - 2028)
+    return RES_TAX_RATE * TAX_RATE_DRIFT ** (year - 2026)
 
 
 def com_tax_rate(year):
-    return COM_TAX_RATE * ((1 + LEVY_GROWTH_RATE) / (1 + BLENDED_VALUE_APPRECIATION_RATE)) ** (year - 2026)
+    if year in KNOWN_TAX_RATES:
+        return KNOWN_TAX_RATES[year][1]
+    if year > 2028:
+        return KNOWN_TAX_RATES[2028][1] * TAX_RATE_DRIFT ** (year - 2028)
+    return COM_TAX_RATE * TAX_RATE_DRIFT ** (year - 2026)
 
 # --- Chestnut Hill Commercial Area (CHCA) - see module docstring ---
 # Zoning approved by Town Meeting 217-20, May 28-29, 2026 (confirmed, not
@@ -928,12 +981,27 @@ def run_property_tax(town_property_taxes, town_debt_exclusion, hist_2025_total, 
                                              com_new_pct, com_reno_pct, com_pp_pct, include_chca,
                                              res_value_per_unit)
         if y == NG_BUDGETED_YEAR:
-            # FY2027 at the Town's budgeted $2.5M (Ben, 2026-10-14): the adopted budget carries it, and
-            # the 2024-25 permits behind it were the lowest since at least 2018. Every category is
-            # scaled to that total, so units, square feet and permit fees stay consistent with it.
-            k = NEW_GROWTH_TOWN / ng
+            # FY2027 at the certified figure (2026-12-08; it was held at the Town's budgeted $2.5M from
+            # 2026-10-14 until certification). Every category is scaled to that total, so units, square
+            # feet and permit fees stay consistent with it. The Town's levy carries $2.5M, so the
+            # difference below adds the rest.
+            k = NEW_GROWTH_FY2027_CERTIFIED / ng
             components = tuple(c * k for c in components)
-            ng = NEW_GROWTH_TOWN
+            ng = NEW_GROWTH_FY2027_CERTIFIED
+        if y in PERMITS_YEARS and USE_PERMITS:
+            # real estate parts scaled to what the permits point to; business equipment and CHCA unchanged.
+            # The 2025 and 2026 permits already fix FY2028 and FY2029, so no growth scenario can change them: every scenario takes the
+            # trend's mix that year, and faster or slower growth starts in FY2029, as FY2027 does (2026-12-08)
+            ng, components = new_growth_dollars(y, prior_base[y - 1] + diff[y - 1], TREND_RES_NEW_PCT,
+                                                 TREND_RES_RENO_PCT, TREND_COM_NEW_PCT, TREND_COM_RENO_PCT,
+                                                 com_pp_pct, include_chca, res_value_per_unit)
+            res_new, res_reno, com_new, com_reno, com_pp, chca_level, units, sqft = components
+            k = permits_real_estate(y) / (res_new + res_reno + com_new + com_reno)
+            components = (res_new * k, res_reno * k, com_new * k, com_reno * k, com_pp, chca_level, units * k, sqft * k)
+            ng = ng - (res_new + res_reno + com_new + com_reno) * (1 - k)
+            # FY2028's building permit fees come from permits issued in FY2028, not the 2025 permits behind its
+            # new growth, so they stay at the trend (2026-12-08)
+            FEE_BASIS[y] = (res_new, res_reno, com_new, com_reno)
         ng_by_year[y] = (ng, components)
         # FY2026 is certified, and the Town plan's FY2026 levy already carries the actual $3,561,227
         # (LRFP revenue table, "New Growth 3,561,227"), so no difference that year (fixed 2026-10-14;
@@ -1050,6 +1118,7 @@ def main():
 
     rows = []
     for name, s in SCENARIOS.items():
+        FEE_BASIS.clear()
         prop_tax, ng_by_year, operating, debt_exclusion = run_property_tax(
             town["property_taxes"], town["debt_exclusion"], hist_2025_total, hist_2025_debt_exclusion, s["params"])
         cumulative_new_com_sqft = 0.0
@@ -1059,7 +1128,7 @@ def main():
                   implied_units, implied_sqft)) = ng_by_year[y]
             cumulative_new_com_sqft += implied_sqft  # a stock - persists once built, unlike permits
 
-            permits = building_permit_revenue(res_new, res_reno, com_new, com_reno, year=y)
+            permits = building_permit_revenue(*FEE_BASIS.get(y, (res_new, res_reno, com_new, com_reno)), year=y)
             meals_organic = meals_tax_organic(y)
             meals_new = meals_tax_from_new_commercial(cumulative_new_com_sqft)
             lr_residual = local_receipts_2025_residual * (1 + local_receipts_cagr_ex_meals) ** (y - 2025)

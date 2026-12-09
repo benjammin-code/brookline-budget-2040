@@ -1,40 +1,40 @@
 dial,fy2040_spending,spending_change,fy2040_balance,balance_change,cumulative_balance_change_fy26_40,balance_change_fy2035
-"Capital held at the Town's capital table, about 6% (base: the 6.6% policy from FY2028)",652328850,-2955270,15393760,2955270,28529985,2451583
-"Pay growth +1 point for every group (base: Town 3.0%, schools 3.7%, Public Safety 3.5%)",697644979,42360859,-29922369,-42360859,-255181413,-21488888
-"Pay growth -0.5 point for every group (Town 2.5%, schools 3.2%, Public Safety 3.0%)",635849725,-19434396,31872885,19434396,120189804,10221021
-"School staff follow enrollment down, ratio held (base: half as fast as enrollment)",645825281,-9458839,21897329,9458839,63099748,5452637
-School staff follow enrollment and ratio moves a third back to FY2019,642081794,-13202326,25640816,13202326,98801804,8678324
-"School staff held at the FY2027 level as enrollment falls (base: half as fast, the FY2019-25 pattern)",683087579,27803459,-15364969,-27803459,-185501665,-16029607
-Students from new homes fill existing seats until enrollment is back to FY2027 (base: staffed at the FY2027 ratio),654450446,-833674,13272164,833674,5658006,654975
-"New growth at the peer rate, housing-led, students fill existing seats",707282991,51998871,30503280,18064790,119147661,9529348
-Enrollment flat at FY2027 (base: NESDEC decline),688136629,32852509,-20414019,-32852509,-222012144,-19254920
-"Enrollment per Cropper-McKibben, the schools' forecast (base: NESDEC)",703146328,47862208,-35423718,-47862208,-336922982,-31427321
-"Families moving in: each class 0.35 point a year larger, the rate since COVID (base: NESDEC's rate)",659693315,4409195,8029295,-4409195,-30786325,-2761326
-Families moving in: each class 1 point a year larger (base: NESDEC's rate),668320073,13035953,-597463,-13035953,-90137074,-8067788
-Families moving in: each class 0.5 point a year smaller (base: NESDEC's rate),649258077,-6026043,18464533,6026043,42610326,3831531
-Families moving in at the measured pace: each class 0.75 point a year larger (base: NESDEC's rate),664933002,9648882,2789608,-9648882,-66968725,-5999012
-"Families moving in, the same number every year: each class 1.75 points a year larger (base: NESDEC's rate)",679023671,23739551,-11301061,-23739551,-162292393,-14488558
-"Cropper-McKibben enrollment, staff follow it",703146328,47862208,-35423718,-47862208,-336808615,-31427321
-"School pay at PSB's forecast, about 5%/yr (base 3.7%)",687508528,32224408,-19785918,-32224408,-195139461,-16440025
-School and Public Safety pay held to the 3.0% Town target (base 3.7% and 3.5%),635243483,-20040638,32479127,20040638,125206107,10665551
-Health premiums 6.5%/yr from FY2030 (base 8%),635873781,-19410339,31848829,19410339,93399858,7411905
-Health premiums 10%/yr from FY2030 (base 8%),685727539,30443419,-18004929,-30443419,-139967848,-10716811
-"Health premiums 4.5%/yr from FY2030, the actuary's long-run trend (base 8%)",613905807,-41378313,53816803,41378313,204248503,16515304
-"School non-personnel costs at inflation +2 points (base: inflation, 2.5%)",663915451,8631331,3807159,-8631331,-54687667,-4672821
-Inflation 3.5%/yr (base 2.5%),663874757,8590637,3847853,-8590637,-54513378,-4658543
-"Town cost per new home $1,109, RKG, with police and fire growing with every home (base $660 and a fire company step)",657297982,2013862,10424628,-2013862,-12992570,-1211338
-Town cost per new home $230 (base $660),654067610,-1216510,13655000,1216510,7848401,731731
-"New growth at the peer rate, housing-led (base: recent trend)",719717098,64432977,18069173,5630684,37625805,2520580
-"New growth at the peer rate, commercial-led (base: trend)",676483067,21198946,58544770,46106281,280466805,23572436
-"New growth at the peer rate, even mix (base: trend)",700649541,45365421,35757513,23319023,144714289,10902006
-Half the expected new homes built; renovation and commercial growth at trend,653609300,-1674820,5523084,-6915406,-45934741,-3815412
-No new homes built; renovation and commercial growth at trend,651956195,-3327925,-1298598,-13737088,-91433494,-7598644
-Pension full funding slips 2 years (base: FY2030),655284120,0,12438490,0,0,0
-CHCA at City Realty average revenue (base: approved program),655373394,89273,13127349,688860,4923055,579297
-CHCA at RKG's revenue estimate,654869622,-414498,9370458,-3068032,-21996455,-2587388
-CHCA already inside trend growth (not additive),652142667,-3141453,6209101,-6229389,-44879164,-5273007
-Pension savings not moved to OPEB in FY2031,620721867,-34562253,47000743,34562253,356872530,35812253
-Money freed by the retiree health payoff counted as room (base: held for a decision),612289887,-42994233,55432723,42994233,205104178,0
-"Police and fire restored to earlier staffing, police 136 and fire 168 (base: FY2027 budget, 128 and 160)",657769782,2485661,9952828,-2485661,-26779601,-2092860
-"No added fire company (base: a company at about 31,200 homes)",655726659,442538,11995951,-442538,-2855068,-266187
-"Police grow with homes at the peer ratio, 4.42 officers per 1,000 homes (base: held at 128)",655532872,248751,12189738,-248751,67151,49752
+"Capital held at the Town's capital table, about 6% (base: the 6.6% policy from FY2028)",651858785,-2751856,11420283,2751856,26724563,2299008
+"Pay growth +1 point for every group (base: Town 3.0%, schools 3.7%, Public Safety 3.5%)",696960790,42350149,-33681722,-42350149,-255112538,-21483180
+"Pay growth -0.5 point for every group (Town 2.5%, schools 3.2%, Public Safety 3.0%)",635181079,-19429562,28097989,19429562,120157811,10218348
+"School staff follow enrollment down, ratio held (base: half as fast as enrollment)",645151801,-9458839,18127267,9458839,63099748,5452637
+School staff follow enrollment and ratio moves a third back to FY2019,641408315,-13202326,21870753,13202326,98801804,8678324
+"School staff held at the FY2027 level as enrollment falls (base: half as fast, the FY2019-25 pattern)",682414100,27803459,-19135032,-27803459,-185501665,-16029607
+Students from new homes fill existing seats until enrollment is back to FY2027 (base: staffed at the FY2027 ratio),653776966,-833674,9502102,833674,5658006,654975
+"New growth at the peer rate, housing-led, students fill existing seats",694974991,40364351,28780751,20112323,116009100,9687852
+Enrollment flat at FY2027 (base: NESDEC decline),687463149,32852509,-24184081,-32852509,-222012144,-19254920
+"Enrollment per Cropper-McKibben, the schools' forecast (base: NESDEC)",702472848,47862208,-39193780,-47862208,-336922982,-31427321
+"Families moving in: each class 0.35 point a year larger, the rate since COVID (base: NESDEC's rate)",659019836,4409195,4259232,-4409195,-30786325,-2761326
+Families moving in: each class 1 point a year larger (base: NESDEC's rate),667646593,13035953,-4367525,-13035953,-90137074,-8067788
+Families moving in: each class 0.5 point a year smaller (base: NESDEC's rate),648584598,-6026043,14694470,6026043,42610326,3831531
+Families moving in at the measured pace: each class 0.75 point a year larger (base: NESDEC's rate),664259523,9648882,-980455,-9648882,-66968725,-5999012
+"Families moving in, the same number every year: each class 1.75 points a year larger (base: NESDEC's rate)",678350191,23739551,-15071123,-23739551,-162292393,-14488558
+"Cropper-McKibben enrollment, staff follow it",702472848,47862208,-39193780,-47862208,-336808615,-31427321
+"School pay at PSB's forecast, about 5%/yr (base 3.7%)",686835048,32224408,-23555980,-32224408,-195139461,-16440025
+School and Public Safety pay held to the 3.0% Town target (base 3.7% and 3.5%),634570003,-20040638,28709065,20040638,125206107,10665551
+Health premiums 6.5%/yr from FY2030 (base 8%),635200301,-19410339,28078767,19410339,93399858,7411905
+Health premiums 10%/yr from FY2030 (base 8%),685054060,30443419,-21774992,-30443419,-139967848,-10716811
+"Health premiums 4.5%/yr from FY2030, the actuary's long-run trend (base 8%)",613232328,-41378313,50046740,41378313,204248503,16515304
+"School non-personnel costs at inflation +2 points (base: inflation, 2.5%)",663241972,8631331,37096,-8631331,-54687667,-4672821
+Inflation 3.5%/yr (base 2.5%),663201278,8590637,77790,-8590637,-54513378,-4658543
+"Town cost per new home $1,109, RKG, with police and fire growing with every home (base $660 and a fire company step)",656556893,1946253,6722175,-1946253,-12297218,-1154930
+Town cost per new home $230 (base $660),653434971,-1175670,9844097,1175670,7428361,697657
+"New growth at the peer rate, housing-led (base: recent trend)",707477603,52866962,16278139,7609712,38962040,2623724
+"New growth at the peer rate, commercial-led (base: trend)",672752736,18142095,48260793,39592366,210658826,17865031
+"New growth at the peer rate, even mix (base: trend)",692653975,38043334,29730661,21062234,112657791,8100798
+Half the expected new homes built; renovation and commercial growth at trend,653102245,-1508396,2057992,-6610435,-38898639,-3350390
+No new homes built; renovation and commercial growth at trend,651612866,-2997774,-4469596,-13138024,-77473775,-6679567
+Pension full funding slips 2 years (base: FY2030),654610641,0,8668427,0,0,0
+CHCA at City Realty average revenue (base: approved program),654700399,89759,9353322,684894,4902895,577269
+CHCA at RKG's revenue estimate,654197449,-413191,5614013,-3054415,-21916086,-2576915
+CHCA already inside trend growth (not additive),651477683,-3132958,2471695,-6196732,-44688754,-5249905
+Pension savings not moved to OPEB in FY2031,620048388,-34562253,43230680,34562253,356872530,35812253
+Money freed by the retiree health payoff counted as room (base: held for a decision),611616408,-42994233,51662660,42994233,205104178,0
+"Police and fire restored to earlier staffing, police 136 and fire 168 (base: FY2027 budget, 130 and 160)",656682025,2071385,6597043,-2071385,-22362027,-1744050
+"No added fire company (base: a company at about 31,200 homes)",655038322,427682,8240746,-427682,-2702267,-253791
+"Police grow with homes at the peer ratio, 4.42 officers per 1,000 homes (base: held at 130, then 134)",654457626,-153015,8821442,153015,1868321,213719

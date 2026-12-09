@@ -29,7 +29,7 @@ room running out.
 will pay and subtracts a share of what the Town spends: an average home's share of police, fire
 and other departments, and the cost of the students an average home of its kind sends to school.
 That is the method the Town's consultants use, and it is the one on
-[Growth: when a new home pays for itself](@topic-growth). It assumes the budget moves home by
+[Growth: when a new home covers its costs](@topic-growth). It assumes the budget moves home by
 home, with each project's costs arriving alongside its revenue.
 
 **The town-wide view.** The other way starts from the services. It asks whether the schools,
@@ -99,20 +99,20 @@ Single years still swing: the ratio has run from {{fact:gl_ng_per_permit_min}} t
 {{fact:gl_ng_per_permit_max}} per permitted dollar, so permits give new growth within about 20%,
 not exactly.
 
-**The permits already issued point to two weak years.** Taxable permits came to
+**The permits already issued pointed to two weak years, and the first came in as they said.** Taxable permits came to
 {{fact:pl_taxable_2024}} in 2024 and {{fact:pl_taxable_2025}} in 2025, the two lowest years since
 at least 2018, against {{fact:pl_taxable_fit_range}} a year from 2018 to 2023. Certified new growth
-also includes business equipment, about an eighth to a sixth of it, which is not built under
+also includes business equipment, about an eighth to a fifth of it, which is not built under
 building permits; set that aside and real estate new growth has come to {{fact:pl_ratio_range}} times taxable
-permits about two years later, in the fiscal year numbered three higher (2024's permits feed FY2027). At the middle rate the 2024 and 2025 permits point to
-real estate new growth of {{fact:pl_2027_expected}} in FY2027 and {{fact:pl_2028_expected}} in
-FY2028. The state has not yet certified either year; FY2026's real estate new growth was
-{{fact:pl_fy2026_real_estate}}. For FY2027 the base case assumes {{fact:pl_2027_base}}, the
-Town's budgeted new growth, close to what the permits point to. For FY2028 it assumes
-{{fact:pl_2028_base}}, more than even the highest past ratio would give. If new growth came in
-at the permits' level for those two years and then returned to its trend, FY2028 would have
-{{fact:pl_effect_fy2028}} less room, {{fact:fy2028_after_permits}} instead of {{fact:room_fy2028}}
-of room, and every later year would carry the shortfall: {{fact:pl_effect_fy2040}} less in FY2040.
+permits about two years later, in the fiscal year numbered three higher (2024's permits feed FY2027). At the middle rate the 2024 permits pointed to
+real estate new growth of {{fact:pl_2027_expected}} in FY2027. The state certified
+{{fact:pl_2027_certified}} in fall 2026, within {{fact:pl_2027_miss_pct}}, and the base case now uses
+the certified figure. The 2025 permits point to {{fact:pl_2028_expected}} in FY2028, and the 2026
+permits so far to {{fact:pl_2029_expected}} in FY2029, and the base case now follows them. The trend
+would have given {{fact:pl_2028_base}} and {{fact:pl_2029_base}}. Following the permits leaves FY2028
+about break-even instead of {{fact:room_fy2028_trend}} of room, FY2029 with {{fact:room_fy2029}}
+instead of {{fact:room_fy2029_trend}}, and every later year carries the shortfall:
+{{fact:pl_effect_fy2040}} less in FY2040.
 [Navigating the next few years](@next-few-years#what-to-watch-and-what-each-reading-tells-you)
 sets out what that would do to the budget.
 
@@ -152,7 +152,7 @@ each project followed onto the assessment rolls. Each net new home in an apartme
 permitted from 2015 to 2022 added about {{fact:homes_value_apts}} of assessed value, and each in
 a condominium or small multifamily building about {{fact:homes_value_condos}}. The homes the
 forecast adds, the two in their recent proportions, average about {{fact:homes_value}}, about
-$6,000 a year in tax at the FY2026 rate. A house that adds a home carries the value of the whole
+$6,000 a year in tax at the FY2027 rate. A house that adds a home carries the value of the whole
 new building, several million dollars, which is why houses look so different in a per-home
 estimate ([Counting Brookline's homes](@topic-homes)).
 
@@ -376,7 +376,7 @@ while homes were added. Part of the fall is a change in how calls were counted, 
 rest is less activity started by officers themselves, such as traffic stops, while the department
 ran 14 to 19 officers below its authorized strength; 911 calls rose. So the counts say nothing
 about new homes adding police work, and they should not be read as falling need either. The
-budget funds 128 sworn officers; the department's mid-2026 report puts it 18 below its authorized
+budget funds 130 sworn officers, rising to 134 by FY2029; the department's mid-2026 report puts it 18 below its authorized
 strength. The likelier police cost is filling those positions, a decision about service levels,
 not about growth. The forecast keeps a small police cost for each new home,
 {{fact:ps_share_police_per_home}} a year, rather than a step.
@@ -539,7 +539,7 @@ how close any service is to a step is not something the published figures can se
   {{fact:gl_movers_r1}}). Sales come from the Town's assessment rolls, FY2009 to FY2026, $100,000
   or more; one roll (FY2022) could not be read.
 - **Business equipment in new growth.** The state's certified new growth includes business
-  equipment (personal property), about an eighth to a sixth of it in FY2022 to FY2026 by the Board
+  equipment (personal property), about an eighth to a fifth of it in FY2022 to FY2027 by the Board
   of Assessors' figures, which is not built under building permits. The chart and the cents per
   permitted dollar include it; the check on FY2027 and FY2028 sets it aside and compares real
   estate with real estate.

@@ -59,8 +59,8 @@ one assumption moves and everything else stays at the base case; a minus sign me
 - **Change it:** "Public Safety pay above the Town target".
 
 ### Police and fire staffing
-- **Base case:** the FY2027 budget, 128 sworn police officers and 160 firefighters, with the
-  four police positions to be refilled in FY2028 and FY2029 (see Public Safety pay), plus a fire
+- **Base case:** the FY2027 budget, 130 sworn police officers and 160 firefighters, with the
+  four more police positions to be refilled in FY2028 and FY2029, reaching 134 (see Public Safety pay), plus a fire
   company of 20 firefighters, at {{fact:fire_company_cost_fy25}} a year in FY2025 dollars, once
   the town reaches about {{fact:fire_company_homes}} homes. At the recent pace of building that
   comes after FY2040, so the base case adds none; faster growth reaches it sooner. Police cost grows a little with each new home, through the Town
@@ -228,7 +228,7 @@ one assumption moves and everything else stays at the base case; a minus sign me
 
 ### New growth rate
 - **Base case:** New growth adds {{fact:trend_growth_rate}} of the levy a year, Brookline's rate
-  over FY2022 to FY2026.
+  over the ten years FY2018 to FY2027.
 - **Why:** It is the recent record. Over FY2005 to FY2025 it averaged 1.37%; the
   fastest-growing fifth of Massachusetts towns reach {{fact:peer_growth_rate}}.
 - **If it is wrong:** growth at {{fact:peer_growth_rate}}, half homes and half commercial,
@@ -236,18 +236,22 @@ one assumption moves and everything else stays at the base case; a minus sign me
   homes, {{fact:fy40_peer_housing}}.
 - **Change it:** "Property tax new growth" and "Where added growth comes from".
 
-### New growth in FY2027 and FY2028
-- **Base case:** FY2027 at the Town's budgeted $2.5 million, the figure in the adopted budget;
-  FY2028 at the trend rate, as in every later year.
+### New growth in FY2027 to FY2029
+- **Base case:** FY2027 at the {{fact:ng_fy2027_certified}} the state certified. FY2028's real
+  estate new growth at what the 2025 building permits point to, {{fact:pl_2028_expected}} of value,
+  and FY2029's at what the 2026 permits so far point to, {{fact:pl_2029_expected}}, both at the
+  middle of past ratios; business equipment at its trend. The trend rate from FY2030.
 - **Why:** Building permits show new growth about two years ahead, and the 2024 and 2025 permits
-  were the lowest since at least 2018. They point to real estate new growth of
-  {{fact:pl_2027_expected}} in FY2027, close to the base case's {{fact:pl_2027_base}}, and
-  {{fact:pl_2028_expected}} in FY2028, against {{fact:pl_2028_base}}. The base case keeps the
-  trend for FY2028 until the state certifies FY2027's figure this fall.
-- **If it is wrong:** FY2028 would have {{fact:fy2028_after_permits}} instead of
-  {{fact:room_fy2028}} of room, and {{fact:pl_effect_fy2040}} a year less by FY2040, since
-  each year's levy builds on the last.
-- **Change it:** "New growth in FY2027 and FY2028" in the Excel workbook; the Explorer does not
+  were the lowest since at least 2018. The 2024 permits pointed to real estate new growth of
+  {{fact:pl_2027_expected}} in FY2027, and the state certified {{fact:pl_2027_certified}}, within
+  {{fact:pl_2027_miss_pct}}. Having passed that test, the permits are a better guide to FY2028 and
+  FY2029 than the trend, which would give {{fact:pl_2028_base}} and {{fact:pl_2029_base}}. The 2026
+  figure is annualized from permits issued through {{fact:pl_last_permit}} and will be replaced with
+  the full year in January.
+- **If it is wrong:** At the trend, FY2028 would have {{fact:room_fy2028_trend}} of room instead
+  of being about break-even, FY2029 {{fact:room_fy2029_trend}} instead of {{fact:room_fy2029}}, and
+  FY2040 {{fact:pl_effect_fy2040}} more, since each year's levy builds on the last. At the lowest past ratio, FY2028 would have {{fact:fy2028_low_permits}}.
+- **Change it:** "New growth in FY2028 and FY2029" in the Excel workbook; the Explorer does not
   have this setting.
 
 ### New homes built

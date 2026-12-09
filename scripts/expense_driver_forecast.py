@@ -271,7 +271,7 @@ BASE = dict(
     growth="trend_continues", pension_slip=0, opeb_redirect=True, opeb_hold=True, sch_np_extra=0.0,
     chca="approved", fire_step=True, ps_restore=False, police_step=False, capital_full=True,
 )
-# Public safety (Ben, 2026-10-10): staffing held at the FY2027 budget (police 128 sworn,
+# Public safety (Ben, 2026-10-10): staffing held at the FY2027 budget (police 130 sworn,
 # fire 160); vacancies below budget come back as free cash, which the revenue side counts.
 # Fire adds a company in steps (cost_assumptions.py) and the per-home charge drops fire's part
 # of its public safety share; police keep theirs. Restoring police and fire to earlier levels
@@ -1038,9 +1038,9 @@ def main():
         ("CHCA already inside trend growth (not additive)", dict(chca="in_trend")),
         ("Pension savings not moved to OPEB in FY2031", dict(opeb_redirect=False)),
         ("Money freed by the retiree health payoff counted as room (base: held for a decision)", dict(opeb_hold=False)),
-        ("Police and fire restored to earlier staffing, police 136 and fire 168 (base: FY2027 budget, 128 and 160)", dict(ps_restore=True)),
+        ("Police and fire restored to earlier staffing, police 136 and fire 168 (base: FY2027 budget, 130 and 160)", dict(ps_restore=True)),
         ("No added fire company (base: a company at about 31,200 homes)", dict(fire_step=False)),
-        ("Police grow with homes at the peer ratio, 4.42 officers per 1,000 homes (base: held at 128)", dict(police_step=True)),
+        ("Police grow with homes at the peer ratio, 4.42 officers per 1,000 homes (base: held at 130, then 134)", dict(police_step=True)),
     ]
     b40 = base.loc[2040]
     tor = []

@@ -4,11 +4,11 @@ path: forecast/outlook
 title: Where the budget is headed
 layer: short
 question: If costs and revenue keep behaving as they have, where is Brookline's budget headed?
-answer: The override helped. Counting it, and with school staffing continuing to adjust as it has, revenue covers spending every year to 2040 in the base case, with room of {{fact:room_2030s_low}} to {{fact:room_2030s_high}} a year through the 2030s and {{fact:room_fy2040}} in FY2040.
+answer: The override helped. Counting it, and with school staffing continuing to adjust as it has, revenue is about even with spending in FY2028 and covers it every year after, to 2040, in the base case, with room of {{fact:room_2030s_low}} to {{fact:room_2030s_high}} a year through the 2030s and {{fact:room_fy2040}} in FY2040.
 summary:
 - The base case starts from the FY2027 budget Town Meeting adopted and continues Brookline's own record from FY2011 to FY2025.
 - It assumes school staff keep falling about half as fast as enrollment, as they did from FY2019 to FY2025.
-- FY2028 is the thinnest year, with {{fact:room_fy2028}} of room.
+- FY2028 is about break-even ({{fact:fy2028_balance}}), and FY2029 has {{fact:room_fy2029}} of room, because building permits point to weak new growth in both years.
 - The room peaks in FY2036 to FY2038 and then narrows, mainly because health insurance keeps compounding at 8% a year and, as enrollment levels off, school staff fall more slowly.
 - The room is capacity for decisions, not a surplus that piles up. Budgets must balance every year by law.
 - The Town's own plan shows a $42.7 million gap in FY2031, mostly because it was written before the override passed and uses a faster forecast of school pay.
@@ -19,8 +19,8 @@ updated: 2026-10-15
 ## The outlook
 
 Starting from the budget Town Meeting adopted in May 2026, and assuming costs and revenue keep
-behaving as they have since FY2011, revenue covers spending every year and runs ahead of it from FY2028. The gap, the
-[[room]], is about {{fact:room_fy2028}} in FY2028, {{fact:room_2030s_low}} to
+behaving as they have since FY2011, revenue is about even with spending in FY2028 and runs ahead of
+it every year after. The gap, the [[room]], is about {{fact:room_fy2029}} in FY2029, {{fact:room_2030s_low}} to
 {{fact:room_2030s_high}} a year through most of the 2030s, and {{fact:room_fy2040}} in FY2040.
 Without the override's revenue, the same years would run short.
 
@@ -49,13 +49,13 @@ than betting on a change. The main ones:
   Children entering kindergarten through fall 2029 are already born, and resident births fell
   from about 590 a year in 2015 to 2019 to {{fact:births_ahead}} a year in 2022 to 2024. The
   forecast is the district consultant's, [[NESDEC]], scaled to the births actually counted.
-- **Police and fire.** Staffing stays at the FY2027 budget, 128 sworn officers and 160
-  firefighters. From FY2011 to FY2025 police and fire positions fell by five while building
+- **Police and fire.** Staffing stays at the FY2027 budget, 160 firefighters and 130 sworn
+  officers, rising to 134 by FY2029 as positions held open are refilled. From FY2011 to FY2025 police and fire positions fell by five while building
   permits added {{fact:homes_permitted_fy11_25}} homes, so staffing has not tracked the number of
   homes. Fire staffing changes a whole company at a time, and the next one comes due at about
   {{fact:fire_company_homes}} homes, after FY2040 at the recent pace of building.
-- **New growth.** The Town's budgeted $2.5 million in FY2027, then {{fact:trend_growth_rate}} of
-  the levy a year, Brookline's rate over FY2022 to FY2026. That includes {{fact:homes_pace}} new
+- **New growth.** The {{fact:ng_fy2027_certified}} the state certified for FY2027, then {{fact:trend_growth_rate}} of
+  the levy a year, Brookline's rate over the ten years FY2018 to FY2027. That includes {{fact:homes_pace}} new
   homes a year, the pace of the past decade; the Chestnut Hill redevelopment is added on top.
 - **Pensions and retiree health.** The pension reaches full funding in FY2030, on the Town's
   schedule. From FY2031 the money that frees up, $43.0 million a year with the current retiree

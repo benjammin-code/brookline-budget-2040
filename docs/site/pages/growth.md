@@ -11,7 +11,7 @@ summary:
 - By the measures that are published, the schools have about 1,100 open seats in kindergarten to grade 8 (about 440 if classes stay three students under the guidelines), and police and fire workload is below common marks of a busy department. Those measures have not been checked with the people who run those services.
 - So the useful questions about growth are town-wide: how much room each service has, and what would show it running out.
 related: new-homes, topic-growth-links, topic-growth, topic-growth-value, topic-homes
-updated: 2026-10-27
+updated: 2026-12-08
 ---
 
 ## What growth adds
@@ -33,7 +33,7 @@ Town services as well as tax, so less of their tax is left over.
 [What new growth is worth](@topic-growth-value#what-new-growth-is-worth) shows the arithmetic,
 type by type.
 
-New homes still pay their way. At the recent pace, the homes the forecast adds bring in
+New homes still cover their costs. At the recent pace, the homes the forecast adds bring in
 {{fact:homes_net_fy2040}} a year more in FY2040 than their students and Town services cost, so
 building fewer would not save money. How much a home adds depends on its kind: a condominium adds
 more than it costs, and an apartment in a large building about breaks even

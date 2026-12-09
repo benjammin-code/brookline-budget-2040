@@ -95,7 +95,7 @@ The 1980 state law that caps how fast a town's total property tax can grow: 2.5%
 [[new growth]], unless voters approve an [[override]] or a [[debt exclusion]].
 
 ### Residential exemption
-A reduction in the taxable value of an owner-occupied home, $354,974 in FY2026. It does not
+A reduction in the taxable value of an owner-occupied home, $360,075 in FY2027. It does not
 change how much the Town collects; it shifts tax from owner-occupied homes to rentals and
 second homes.
 

@@ -19,12 +19,12 @@ Cross-pairing (e.g. the Town's own revenue assumption against this project's own
 
 | Scenario | FY2026 | FY2030 | FY2035 | FY2040 |
 |---|---|---|---|---|
-| town_assumptions | $1 (+0.0% of revenue) | $-10,618,508 (-2.1% of revenue) | $-60,222,259 (-10.5% of revenue) | $-145,127,250 (-22.2% of revenue) |
-| trend_corrected | $-10,311,097 (-2.5% of revenue) | $7,794,831 (+1.5% of revenue) | $1,336,513 (+0.2% of revenue) | $-3,853,509 (-0.5% of revenue) |
+| town_assumptions | $1 (+0.0% of revenue) | $-10,618,508 (-2.1% of revenue) | $-60,226,810 (-10.5% of revenue) | $-145,132,400 (-22.2% of revenue) |
+| trend_corrected | $-10,311,097 (-2.5% of revenue) | $6,588,144 (+1.3% of revenue) | $-405,955 (-0.1% of revenue) | $-6,404,925 (-0.9% of revenue) |
 
-**town_assumptions**: turns to an annual deficit in FY2028 and stays there through FY2040; cumulative surplus/deficit across the full FY2026-2040 window is $-752,499,014.
+**town_assumptions**: turns to an annual deficit in FY2028 and stays there through FY2040; cumulative surplus/deficit across the full FY2026-2040 window is $-752,536,931.
 
-**trend_corrected**: turns to an annual deficit in FY2026 and stays there through FY2040; cumulative surplus/deficit across the full FY2026-2040 window is $-22,729,480.
+**trend_corrected**: turns to an annual deficit in FY2026 and stays there through FY2040; cumulative surplus/deficit across the full FY2026-2040 window is $-44,955,834.
 
 ## What this deliberately still excludes
 

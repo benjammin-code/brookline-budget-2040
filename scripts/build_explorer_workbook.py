@@ -117,10 +117,14 @@ HROWS = list(csv.DictReader(open(HIST_CSV)))
 # levy columns the new growth rates are measured from (2026-10-13).
 HROWS.append({"fiscal_year": "2026", "prior_levy_limit": "293111747", "total_new_growth_applied": "3561227",
               "res_new_growth_applied": "2425577"})
+# FY2027, certified 2026-12 (DLS New Growth Analysis; the same totals on the Board of Assessors' FY2027
+# classification hearing, slide 6)
+HROWS.append({"fiscal_year": "2027", "prior_levy_limit": "303973332", "total_new_growth_applied": "3056460",
+              "res_new_growth_applied": "1830137"})
 hs = wb.active
 hs.title = "History"
 title(hs, "History, FY2005 to FY2025",
-      "The record the assumptions are measured from (FY2026: new growth only, as certified). Levy, new growth and overrides: Massachusetts Division of Local "
+      "The record the assumptions are measured from (FY2026 and FY2027: new growth only, as certified). Levy, new growth and overrides: Massachusetts Division of Local "
       "Services (DLS) levy limit and new growth reports. Revenue and spending: DLS Schedule A. State aid and local "
       "receipts: DLS recap sheets and Local Receipts Actual vs Estimate. Surplus: DLS certified free cash. Grey columns "
       "are worked out here.", 22)
@@ -242,7 +246,8 @@ hs.cell(tr, 1, "Business equipment (personal property) new growth, share of prio
 hs.cell(tr + 1, 1, "Board of Assessors, FY2022 to FY2025 Tax Classification Hearing presentations (the only years this split "
                    "is published).").font = NOTE
 PP_ROW = {}
-for j, (fy_, v) in enumerate([(2022, 0.002374), (2023, 0.002164), (2024, 0.002629), (2025, 0.002011), (2026, 0.002857)]):
+for j, (fy_, v) in enumerate([(2022, 0.002374), (2023, 0.002164), (2024, 0.002629), (2025, 0.002011), (2026, 0.002857),
+                               (2027, 0.003082)]):
     rr_ = tr + 2 + j
     hs.cell(rr_, 1, fy_).number_format = YEARFMT
     c = hs.cell(rr_, 2, v); c.number_format = "0.0000%"; c.font = Font(name="Calibri", color="0000FF")
@@ -355,7 +360,7 @@ OPTIONS = {
                  ("police", "FY2027 budget and the fire company, with police growing with homes"),
                  ("restore", "Restored to earlier levels, police 136 and fire 168, plus the company"),
                  ("none", "FY2027 budget, no added fire company")],
-    "ng2728": [("trend", "The recent trend (the base case)"), ("permits", "What the 2024 and 2025 permits point to"),
+    "ng2728": [("permits", "What the 2025 and 2026 permits point to (the base case)"), ("trend", "The recent trend"),
                ("permits_low", "Permits, low end of past rates"), ("permits_high", "Permits, high end of past rates")],
     "slip": [(0, "On schedule, FY2030"), (1, "One year late"), (2, "Two years late"), (3, "Three years late")],
 }
@@ -395,7 +400,7 @@ for j, lab in enumerate(["Name", "Assumption", "Value used", "How it is worked o
     c = asm.cell(4, 1 + j, lab)
     c.font, c.fill = BOLD, HEAD_FILL
 BLUE = Font(name="Calibri", color="0000FF")
-pp_rng = f"History!$B${PP_ROW[2022]}:$B${PP_ROW[2026]}"
+pp_rng = f"History!$B${PP_ROW[2022]}:$B${PP_ROW[2027]}"
 pers = lambda cat: f"History!$E${PERS_ROWS[cat]}"
 share_rng = lambda col: f"History!${col}${TYPE_ROW[2021]}:${col}${TYPE_ROW[2025]}"
 A_SECTIONS = [
@@ -404,16 +409,16 @@ A_SECTIONS = [
          "Proposition 2½: the levy limit rises 2.5% a year, plus new growth and any override.",
          "Massachusetts General Laws c.59 §21C"),
         ("K_ResTrail", "Residential new growth, share of the prior year's levy limit", 
-         f"=ROUND(AVERAGE({HR('res_pct', 2022, 2026)}),5)", "0.000%",
-         "Average of FY2022 to FY2026 on History, rounded to 0.001 point. Change the years to test another window.",
+         f"=ROUND(AVERAGE({HR('res_pct', 2018, 2027)}),5)", "0.000%",
+         "Average of the ten years FY2018 to FY2027 on History, rounded to 0.001 point. Change the years to test another window.",
          "DLS new growth (History)"),
         ("K_ComTrail", "Commercial, industrial and business equipment new growth, share of the prior levy limit",
-         f"=ROUND(AVERAGE({HR('com_pct', 2022, 2026)}),5)", "0.000%",
-         "Average of FY2022 to FY2026 on History, rounded the same way.", "DLS new growth (History)"),
+         f"=ROUND(AVERAGE({HR('com_pct', 2018, 2027)}),5)", "0.000%",
+         "Average of FY2018 to FY2027 on History, rounded the same way.", "DLS new growth (History)"),
         ("K_TrendRate", "Recent new growth rate, all property", "=K_ResTrail+K_ComTrail", "0.000%",
          "The two together. The New growth setting moves the rate up or down from here in tenths of a point.", ""),
         ("K_ResNewShare", "Share of residential new growth from net new homes (the rest is renovation)",
-         "=ROUND(K_HomesPace*K_ResValUnit*K_ResTax/(K_ResTrail*Levy2025),4)", PCT1,
+         "=ROUND(K_HomesPace*K_ResValUnit*K_ResTax28*((1+K_BlendApp)/(1+K_LevyGrowth))^2/(K_ResTrail*Levy2025),4)", PCT1,
          "Set so FY2026 carries the recent pace of net new homes at the value each adds. Total residential new "
          "growth stays at its trend rate, which has held at 0.8% to 1.0% of the levy whether few or many homes were "
          "built; renovation, including houses rebuilt as houses, is the rest.",
@@ -421,8 +426,8 @@ A_SECTIONS = [
         ("K_ComNewShare", "Share of commercial new growth from new or converted buildings",
          f"=ROUND(AVERAGE({share_rng('G')}),4)", "0.00%",
          "Average of FY2021 to FY2025, same table. Most commercial new growth is renovation and fit-out.", "Same"),
-        ("K_PP", "Business equipment (personal property) new growth, share of the prior levy limit", 0.002407, "0.0000%",
-         f"Average of FY2022 to FY2026 on History (=AVERAGE({pp_rng}) gives 0.24070%), rounded to 0.2407%. Part of the "
+        ("K_PP", "Business equipment (personal property) new growth, share of the prior levy limit", 0.002520, "0.0000%",
+         f"Average of every published year, FY2022 to FY2027, on History (=AVERAGE({pp_rng}) gives 0.25195%), rounded to 0.2520%. Part of the "
          "commercial rate above, not added to it.", "Board of Assessors classification hearings"),
         ("K_ResNewPct", "New growth rate from new homes", "=K_ResTrail*K_ResNewShare", "0.0000%",
          "Residential rate times the new-homes share.", ""),
@@ -436,18 +441,22 @@ A_SECTIONS = [
          "The Town's long-range plan assumes a flat $2.5M. For FY2026 to FY2031 the forecast starts from the Town's own "
          "property tax figures and adds only the difference its new growth makes; see Revenue build.",
          "Town long-range plan, Jan 2026"),
-        ("K_Perm27", "FY2027 real estate new growth tax the 2024 permits point to, middle of past rates",
-         round(PL["years"]["2027"]["expected_applied"]["mid"]), USD,
-         "Taxable permits times the middle of past ratios of new growth to permits, at the FY2026 tax rate.",
-         "Town permit records; DLS new growth (permit_leading_indicator.py)"),
-        ("K_Perm27Lo", "The same, low end of past rates", round(PL["years"]["2027"]["expected_applied"]["low"]), USD, "", "Same"),
-        ("K_Perm27Hi", "The same, high end of past rates", round(PL["years"]["2027"]["expected_applied"]["high"]), USD, "", "Same"),
+        ("K_NG27", "FY2027 new growth, as certified", 3_056_460, USD,
+         "New growth applied to the FY2027 levy. The forecast holds FY2027 at this figure, every kind of growth scaled "
+         "to it.", "DLS New Growth Analysis, FY2027; Board of Assessors, FY2027 classification hearing, slide 6"),
         ("K_Perm28", "FY2028 real estate new growth tax the 2025 permits point to, middle of past rates",
          round(PL["years"]["2028"]["expected_applied"]["mid"]), USD,
-         "As above. FY2028 is taxed at the FY2027 rate, a little higher after the override, so this runs about 3% low.",
-         "Same"),
+         "Taxable permits times the middle of past ratios of new growth to permits, taxed at the FY2027 rates.",
+         "Town permit records; DLS new growth (permit_leading_indicator.py)"),
         ("K_Perm28Lo", "The same, low end of past rates", round(PL["years"]["2028"]["expected_applied"]["low"]), USD, "", "Same"),
         ("K_Perm28Hi", "The same, high end of past rates", round(PL["years"]["2028"]["expected_applied"]["high"]), USD, "", "Same"),
+        ("K_Perm29", "FY2029 real estate new growth tax the 2026 permits point to, middle of past rates",
+         round(PL["years"]["2029"]["expected_applied"]["mid"]), USD,
+         "2026 taxable permits so far, annualized by the share of a year usually issued by that date, times the middle "
+         "of past ratios, taxed at the FY2028 rates. Replace with the full year in January.",
+         "Town permit records; DLS new growth (permit_leading_indicator.py)"),
+        ("K_Perm29Lo", "The same, low end of past rates", round(PL["years"]["2029"]["expected_applied"]["low"]), USD, "", "Same"),
+        ("K_Perm29Hi", "The same, high end of past rates", round(PL["years"]["2029"]["expected_applied"]["high"]), USD, "", "Same"),
         ("K_NG2026", "New growth in FY2026, as certified", "=" + H("ng", 2026), USD,
          "FY2026 is past, so every run uses the certified figure; the rates above apply from FY2027.", "DLS new growth (History)"),
         ("Levy2025", "FY2025 levy, debt exclusions set aside", f"={H('levy', 2025)}-{H('dex', 2025)}", USD,
@@ -468,10 +477,20 @@ A_SECTIONS = [
          "Taxable commercial value divided by commercial floor area, weighted (median $529).", "Assessment rolls"),
         ("K_ComApp", "Yearly rise in commercial value per square foot", 0.0128, "0.00%",
          "Town-wide commercial value growth net of new growth, FY2018 to FY2024; volatile in 2020 to 2023.", "Assessment rolls"),
-        ("K_ResTax", "Residential tax rate, FY2026 (per dollar of value)", 0.009836, "0.0000%",
-         "$9.836 per $1,000.", "Board of Assessors, FY2026 classification"),
-        ("K_ComTax", "Commercial tax rate, FY2026 (per dollar of value)", 0.016238, "0.0000%",
-         "$16.238 per $1,000.", "Board of Assessors, FY2026 classification"),
+        ("K_ResTax", "Residential tax per dollar of new value, FY2026 new growth", 0.009836, "0.0000%",
+         "$9.836 per $1,000: tax applied per dollar of new growth value, FY2021 to FY2025 average.",
+         "DLS new growth report"),
+        ("K_ComTax", "Commercial tax per dollar of new value, FY2026 new growth", 0.016238, "0.0000%",
+         "$16.238 per $1,000, the same way.", "DLS new growth report"),
+        ("K_ResTax27", "Residential tax rate, FY2026 (applied to FY2027 new growth)", 0.01024, "0.0000%",
+         "$10.24 per $1,000. New growth pays the prior year's rate.", "Town of Brookline, Property Tax Rates"),
+        ("K_ComTax27", "Commercial tax rate, FY2026 (applied to FY2027 new growth)", 0.01716, "0.0000%",
+         "$17.16 per $1,000.", "Town of Brookline, Property Tax Rates"),
+        ("K_ResTax28", "Residential tax rate, FY2027 (applied to FY2028 new growth)", 0.01071, "0.0000%",
+         "$10.71 per $1,000. Later years drift from it as levy and values grow. The homes share above uses it, "
+         "so the base case keeps the permits pace of new homes.", "Town of Brookline, Property Tax Rates"),
+        ("K_ComTax28", "Commercial tax rate, FY2027 (applied to FY2028 new growth)", 0.01794, "0.0000%",
+         "$17.94 per $1,000.", "Town of Brookline, Property Tax Rates"),
         ("K_ResValShare", "Residential share of taxable value, FY2026", "=30758464684/33832309213", PCT1,
          "Residential value over all taxable value.", "Board of Assessors, FY2026 classification"),
         ("K_LevyGrowth", "Yearly levy growth at the recent pace", "=K_LevyCap+K_ResTrail+K_ComTrail", "0.00%",
@@ -600,7 +619,7 @@ A_SECTIONS = [
          "Cross-town estimate.", "350-town spending comparison"),
         ("K_PSPos", "One police or fire position a year (FY2025 $, health included)", 123_639, USD, "",
          "Fire Department overtime memo, March 2025"),
-        ("K_PSRestoreN", "Positions restored: police to 136, fire to 168", "=(136-128)+(168-160)", NUM0,
+        ("K_PSRestoreN", "Positions restored: police to 136, fire to 168", "=(136-K_PolBudget)+(168-160)", NUM0,
          "Police at the FY2018 to FY2020 level, fire at the FY2004 level.", "Financial Plans"),
         ("K_FireSteps", "Fire contract: new 5- and 10-year steps, from FY2028 (FY2028 $)", 909_471, USD,
          "Agreed in the 2025 contract; grows with Public Safety pay after FY2028.", "ERSC Final Report, March 2026, pp.108-109"),
@@ -629,7 +648,7 @@ A_SECTIONS = [
          "FY2024 audit ($12.4M), grown at the actuary's trend and with retirees.", "FY2024 audit; this model"),
         ("K_PSSharePol", "Police part of the police and fire share", "=448/(448+532)", PCT1,
          "RKG's per-household police and fire costs for Brookline.", "RKG fiscal impact study, FY2025"),
-        ("K_PolBudget", "Sworn police, FY2027 budget", 128, NUM0, "", "FY2027 Financial Plan"),
+        ("K_PolBudget", "Sworn police, FY2027 budget", 130, NUM0, "The adopted budget, with the first two refilled positions.", "Combined Reports, Nov 17, 2026 Special Town Meeting, p. 20-16"),
         ("K_PolRatio", "Police per 1,000 homes, median of nearby cities and towns", 4.42, "0.00",
          "Median of the 19 of 21 peers that report.", "FBI staffing data, 2019"),
     ]),
@@ -795,17 +814,18 @@ SET = [
      "Town department cost per added home a year, before schools. The forecast leaves out fire's share, about a fifth, "
      "since fire is counted in steps under Police and fire staffing, and police's share too when police grow with homes."),
     ("ps_staff", "Police and fire staffing", "select", "budget", None, None, "Choose from the list",
-     "The FY2027 budget funds 128 sworn police and 160 firefighters. A fire company (20 firefighters) is added when the "
+     "The FY2027 budget funds 130 sworn police, rising to 134 by FY2029, and 160 firefighters. A fire company (20 firefighters) is added when the "
      "town reaches about 31,200 homes. Police growing with homes keeps 4.42 officers per 1,000 homes; restoring earlier "
-     "staffing adds 16 positions from FY2028."),
+     "staffing adds 14 positions from FY2028."),
     ("chca", "Chestnut Hill redevelopment", "select", "approved", None, None, "Choose from the list",
      "384 homes, a 187-room hotel, retail and medical office, arriving FY2032 to FY2034. The estimates differ only in revenue."),
     ("slip", "Pension full funding slips", "select", 0, None, None, "Choose from the list",
      "If investment returns fall short, full pension contributions continue for longer."),
-    ("ng2728", "New growth in FY2027 and FY2028", "select", "trend", None, None, "Choose from the list",
-     "Building permits show new growth about two years ahead. The 2024 and 2025 permits point to real estate new "
-     "growth well below the trend in FY2027 and FY2028; business equipment stays at its trend. The shortfall then "
-     "carries through every later levy. The Explorer does not have this setting."),
+    ("ng2728", "New growth in FY2028 and FY2029", "select", "permits", None, None, "Choose from the list",
+     "Building permits show new growth about two years ahead. FY2027 is certified, and the forecast uses it; it came "
+     "in within 4% of what the 2024 permits pointed to. The base case takes FY2028's real estate new growth from the "
+     "2025 permits and FY2029's from the 2026 permits so far, both below the trend; business equipment stays at its "
+     "trend. Choose the trend to see what the permits take away. The Explorer does not have this setting."),
     ("ov_amt", "A further override (first-year dollars)", "range", 0, (0, 30e6), USD, "$0 to $30,000,000",
      "An operating override added to the levy, growing 2.5% a year after. The forecast itself never assumes one."),
     ("ov_year", "First year of that override", "whole", 2031, (2029, 2035), YEARFMT, "2029 to 2035",
@@ -878,7 +898,7 @@ DERIVED = [
     ("Migration", "Families moving in, change in each class a year", "In_migration", PTS),
     ("CapFull", "Capital at the full policy (1 yes, 0 no)", f'IF({code_of("capital")}="full",1,0)', "0"),
     ("ChcaEstimate", "Chestnut Hill estimate", code_of("chca"), "@"),
-    ("NgEarlyYears", "New growth in FY2027 and FY2028", code_of("ng2728"), "@"),
+    ("NgEarlyYears", "New growth in FY2028 and FY2029", code_of("ng2728"), "@"),
     ("ChcaOn", "Chestnut Hill counted on top of trend (1 yes, 0 no)", 'IF(ChcaEstimate="in_trend",0,1)', "0"),
     ("PensionSlip", "Years pension full funding slips", code_of("slip"), "0"),
     ("FireStep", "Fire company added at the threshold (1 yes, 0 no)", f'IF({code_of("ps_staff")}="none",0,1)', "0"),
@@ -1008,7 +1028,9 @@ for k, l, f in [("permit_rate", "Building permit fee, share of construction cost
 bplan(None, "Other available funds", section=True)
 bplan("ofund", "Other available funds (Town plan; FY2027 adopted; override fund drawn FY2028 to FY2030; FY2031 level after)")
 bplan(None, "The same at the recent trend, for comparison (the Explorer's planning staff and student counts need it)", section=True)
-for k, l, f in [("t_base", "Last year's levy limit, trend", USD), ("t_ng", "New growth, all, trend", USD),
+for k, l, f in [("t_base", "Last year's levy limit, trend", USD),
+                ("t_k", "FY2028-29 real estate scaled to the permits setting, trend (1 in other years)", "0.000"),
+                ("t_ng", "New growth, all, trend", USD),
                 ("t_diff", "Difference from the Town plan, trend", USD), ("t_levy", "Levy limit, trend", USD),
                 ("t_units", "Homes added this year, trend", NUM1), ("t_re_ng", "Real-estate new growth, trend", USD)]:
     bplan(k, l, f)
@@ -1047,11 +1069,23 @@ BF["plan_levy"] = lambda y: f"{bat('plan_levy0', y)}+{bat('ovcum', y)}" if town(
 # new growth is measured against this forecast's own levy every year: through FY2031 that is the
 # Town plan's levy plus the difference carried so far (2026-10-13)
 BF["base"] = lambda y: ("Levy2025" if y == Y1 else bat("levy", pv(y)))
-# FY2027 is held at the Town's budgeted new growth: every category scaled to that total
-BF["ng_scale"] = lambda y: (f"K_TownNG/((Rate_ResNew+Rate_ResReno+Rate_ComNew+Rate_ComReno+Rate_PP)*{bat('base', y)})"
-                            if y == 2027 else "1")
+# FY2027 is held at the certified new growth: every category scaled to that total
+# FY2028's real estate new growth follows the 2025 permits (the base case, 2026-12-08) unless the setting says
+# otherwise; business equipment stays at its trend that year
+_re_rates = "(Rate_ResNew+Rate_ResReno+Rate_ComNew+Rate_ComReno)"
+_PERM = {2028: "K_Perm28", 2029: "K_Perm29"}   # FY2029 from the 2026 permits (2026-12-09)
+_t_re = "(K_ResNewPct+K_ResRenoPct+K_ComNewPct+K_ComRenoPct)"
+# the permits figure the setting picks; in those years every scenario's real estate new growth equals it exactly
+_perm_sel = lambda y: (f'IF(NgEarlyYears="permits",{_PERM[y]},IF(NgEarlyYears="permits_low",{_PERM[y]}Lo,{_PERM[y]}Hi))')
+BF["ng_scale"] = lambda y: (f"K_NG27/(({_re_rates}+Rate_PP)*{bat('base', y)})" if y == 2027 else
+                            (f'IF(NgEarlyYears="trend",1,IF(NgEarlyYears="permits",{_PERM[y]},IF(NgEarlyYears="permits_low",'
+                             f'{_PERM[y]}Lo,{_PERM[y]}Hi))/({_re_rates}*{bat("base", y)}))') if y in _PERM else "1")
+# in FY2028 every growth setting takes the trend's real estate mix: the 2025 permits already fix that year, so faster
+# or slower growth starts in FY2029 (the Python model does the same)
+_TREND_K = {"ResNew": "K_ResNewPct", "ResReno": "K_ResRenoPct", "ComNew": "K_ComNewPct", "ComReno": "K_ComRenoPct"}
 for k, rk in [("ng_resnew", "ResNew"), ("ng_resreno", "ResReno"), ("ng_comnew", "ComNew"), ("ng_comreno", "ComReno"), ("ng_pp", "PP")]:
-    BF[k] = (lambda rk: lambda y: f"Rate_{rk}*{bat('base', y)}*{bat('ng_scale', y)}")(rk)
+    BF[k] = (lambda rk: lambda y: (f'IF(NgEarlyYears="trend",Rate_{rk}*{bat("base", y)},{_TREND_K[rk]}/{_t_re}*{_perm_sel(y)})' if (y in _PERM and rk != "PP")
+             else f"Rate_{rk}*{bat('base', y)}*" + (bat('ng_scale', y) if (rk != "PP" or y not in _PERM) else "1")))(rk)
 BF["chca_share"] = lambda y: f"IF({yr(y)}<K_ChcaStart,0,MIN(({yr(y)}-K_ChcaStart+1)/K_ChcaSpan,1))"
 BF["chca_inc"] = lambda y: (f"{bat('chca_share', y)}*ChcaProp*" if y == Y1 else
                             f"({bat('chca_share', y)}-{bat('chca_share', pv(y))})*ChcaProp*") + (
@@ -1060,12 +1094,7 @@ BF["chca_inc"] = lambda y: (f"{bat('chca_share', y)}*ChcaProp*" if y == Y1 else
 BF["chca_level"] = lambda y: (bat("chca_inc", y) if y == Y1 else
                               f"{bat('chca_level', pv(y))}*(1+K_LevyCap)+{bat('chca_inc', y)}")
 def _ng(y):
-    trend = f"SUM({bat('ng_resnew', y)}:{bat('ng_pp', y)})+{bat('chca_inc', y)}"
-    if y not in (2027, 2028):
-        return trend
-    k = "K_Perm27" if y == 2027 else "K_Perm28"
-    permits = f'IF(NgEarlyYears="permits",{k},IF(NgEarlyYears="permits_low",{k}Lo,{k}Hi))+{bat("ng_pp", y)}+{bat("chca_inc", y)}'
-    return f'IF(NgEarlyYears="trend",{trend},{permits})'
+    return f"SUM({bat('ng_resnew', y)}:{bat('ng_pp', y)})+{bat('chca_inc', y)}"
 
 
 BF["ng"] = _ng
@@ -1076,15 +1105,23 @@ BF["levy"] = lambda y: (f"{bat('plan_levy', y)}+{bat('diff', y)}" if town(y)
 BF["dex"] = lambda y: dat("plan_dex", y) if town(y) else dat("plan_dex", YL, True)
 BF["prop"] = lambda y: f"{bat('levy', y)}+{bat('dex', y)}"
 BF["val_home"] = lambda y: f"K_ResValUnit*(1+K_ResApp)^({yr(y)}-2026)"
-BF["rate_res"] = lambda y: f"K_ResTax*((1+K_LevyGrowth)/(1+K_BlendApp))^({yr(y)}-2026)"
-BF["rate_com"] = lambda y: f"K_ComTax*((1+K_LevyGrowth)/(1+K_BlendApp))^({yr(y)}-2026)"
+# actual rates for FY2027 and FY2028 new growth, drifting from FY2027's after that (2026-12-09)
+BF["rate_res"] = lambda y: ("K_ResTax" if y == 2026 else "K_ResTax27" if y == 2027 else
+                            f"K_ResTax28*((1+K_LevyGrowth)/(1+K_BlendApp))^({yr(y)}-2028)")
+BF["rate_com"] = lambda y: ("K_ComTax" if y == 2026 else "K_ComTax27" if y == 2027 else
+                            f"K_ComTax28*((1+K_LevyGrowth)/(1+K_BlendApp))^({yr(y)}-2028)")
 BF["val_sqft"] = lambda y: f"K_ComValSqft*(1+K_ComApp)^({yr(y)}-2026)"
 BF["units"] = lambda y: f"{bat('ng_resnew', y)}/({bat('val_home', y)}*{bat('rate_res', y)})"
 BF["sqft"] = lambda y: f"{bat('ng_comnew', y)}/({bat('val_sqft', y)}*{bat('rate_com', y)})"
 BF["re_ng"] = lambda y: f"SUM({bat('ng_resnew', y)}:{bat('ng_comreno', y)})"
 BF["permit_rate"] = lambda y: f"IF({yr(y)}>=2027,K_PermitRate27,K_PermitRate26)"
+# FY2028's fees come from permits issued in FY2028, so they stay at the trend: undo the permits scaling
+# fees in the permits years come from permits issued in those years, so they stay at the trend's mix on this levy
 BF["permits"] = lambda y: (f"{bat('permit_rate', y)}*(({bat('ng_resnew', y)}+{bat('ng_resreno', y)})/{bat('rate_res', y)}"
-                           f"+({bat('ng_comnew', y)}+{bat('ng_comreno', y)})/{bat('rate_com', y)})")
+                           f"+({bat('ng_comnew', y)}+{bat('ng_comreno', y)})/{bat('rate_com', y)})" if y not in _PERM else
+                           f"{bat('permit_rate', y)}*{bat('base', y)}*IF(NgEarlyYears=\"trend\","
+                           f"(Rate_ResNew+Rate_ResReno)/{bat('rate_res', y)}+(Rate_ComNew+Rate_ComReno)/{bat('rate_com', y)},"
+                           f"(K_ResNewPct+K_ResRenoPct)/{bat('rate_res', y)}+(K_ComNewPct+K_ComRenoPct)/{bat('rate_com', y)})")
 BF["meals_org"] = lambda y: f"K_Meals2025*(1+K_MealsGrowth)^({yr(y)}-2025)"
 BF["sqft_cum"] = lambda y: f"SUM({bat('sqft', Y1, True)}:{bat('sqft', y)})"
 BF["meals_new"] = lambda y: f"K_MealsPerSqft*{bat('sqft_cum', y)}"
@@ -1094,14 +1131,18 @@ BF["ofund"] = lambda y: ((f"A_OtherFunds" if y == Y0 else f"{dat('plan_ofund', y
                          else bat("ofund", YL, True))
 # recent trend: the same levy with the trend rates
 BF["t_base"] = lambda y: ("Levy2025" if y == Y1 else bat("t_levy", pv(y)))
-BF["t_ng"] = lambda y: ("K_TownNG" if y == 2027 else
-                        f"(K_ResNewPct+K_ResRenoPct+K_ComNewPct+K_ComRenoPct+K_PP)*{bat('t_base', y)}+{bat('chca_inc', y)}")
+_t_re = "(K_ResNewPct+K_ResRenoPct+K_ComNewPct+K_ComRenoPct)"
+# FY2028: the trend line's real estate part also follows the permits setting, as the Python model's trend does
+BF["t_k"] = lambda y: (f'IF(NgEarlyYears="trend",1,IF(NgEarlyYears="permits",{_PERM[y]},IF(NgEarlyYears="permits_low",'
+                       f'{_PERM[y]}Lo,{_PERM[y]}Hi))/({_t_re}*{bat("t_base", y)}))' if y in _PERM else "1")
+BF["t_ng"] = lambda y: ("K_NG27" if y == 2027 else
+                        f"{_t_re}*{bat('t_base', y)}*{bat('t_k', y)}+K_PP*{bat('t_base', y)}+{bat('chca_inc', y)}")
 BF["t_diff"] = lambda y: (None if not town(y) else
                           ("0" if y == Y1 else f"{bat('t_diff', pv(y))}*(1+K_LevyCap)+({bat('t_ng', y)}-K_TownNG)"))
 BF["t_levy"] = lambda y: (f"{bat('plan_levy', y)}+{bat('t_diff', y)}" if town(y)
                           else f"{bat('t_levy', pv(y))}*(1+K_LevyCap)+{bat('t_ng', y)}")
-BF["t_units"] = lambda y: f"K_ResNewPct*{bat('t_base', y)}/({bat('val_home', y)}*{bat('rate_res', y)})"
-BF["t_re_ng"] = lambda y: f"(K_ResNewPct+K_ResRenoPct+K_ComNewPct+K_ComRenoPct)*{bat('t_base', y)}"
+BF["t_units"] = lambda y: f"K_ResNewPct*{bat('t_base', y)}*{bat('t_k', y)}/({bat('val_home', y)}*{bat('rate_res', y)})"
+BF["t_re_ng"] = lambda y: f"{_t_re}*{bat('t_base', y)}*{bat('t_k', y)}"
 
 for key, (row_, label, fmt) in BROW.items():
     rb.cell(row_, 1, label).alignment = Alignment(wrap_text=False)

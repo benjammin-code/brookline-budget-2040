@@ -70,3 +70,84 @@ The union's 14.7% over three years is about 4.7% a year if it covers all costs.
 
 Parental leave (district accepts 6/9/12 weeks employer-paid over the three years, with year 1 starting
 Jan. 1, 2027) is a new cost that isn't in the model and hasn't been priced.
+
+## Update 2026-12-08: Nov. 4, Nov. 19 and Dec. 1 sessions
+
+Read from the Zoom auto-transcripts linked on the bargaining page (18 recordings, the last
+Dec. 1). No newer press release than Oct. 30, 2026. Still no tentative agreement on wages, and no
+mention of mediation, impasse or fact-finding in any of the three sessions. Timestamps are
+approximate (h:mm:ss into the recording).
+
+### Nov. 4 (about 35 min)
+
+- Union formally rejected the Oct. 27 package (0:01): "We're not accepting that package." It said the
+  package ignored workload, recruitment and retention of BIPOC educators, and "responsible para wages."
+- No new wage numbers from either side. The district (0:20) said it couldn't revisit its para offer,
+  which the union had "expressly rejected," until the union answered on Units A and B, since all
+  wages come from "the same source."
+- The union accepted the district's Oct. 15 language on a plan to mitigate educator harm. The district
+  had nothing yet on early-release days. Both sides said they'd swap running lists of TAs.
+
+### Nov. 19 (about 70 min): union wage counter
+
+Unit A, read from slides the transcript only partly captures:
+- Year 1 (2026-27): 3% COLA, all steps and lanes; 3.5% on other money items; longevity grievance
+  withdrawn.
+- Year 2: eliminate steps 6, 9, 12 and 15 (down from 3, 6, 9, 12, 15) with a crosswalk, plus a "split"
+  COLA: 2% on step, 3.5% at top step.
+- Year 3: 2% on step and a top-step figure the transcript garbles ("2% on the in the staff. 4. top"),
+  read as probably 4%; 3.5% other money items. A stipend counter was promised.
+- Unit B: 3% year 1, 3.5% year 2, 4% year 3, all steps and lanes; remove steps below current step 7.
+- Paras: transcribed as "$5 this school year, 50 next school year, and $6" for 2028-29. Read as
+  probably +$5.00, +$5.50 and +$6.00/hr (down from the June ask of $5/$6/$7); cut to 8 steps in
+  2027-28 and 7 in 2028-29.
+- Accepted: the district's Sept. 23 para long-term-sub language.
+- Superintendent's response (1:05): "If we accepted everything for unit A, B, and C, it exceeds the
+  total amount of the override" for three years, before the cost of family/parental leave.
+  District negotiator: its earlier para offer was "over a 35% increase" and the para proposal
+  cost "over $9 million" in new money over the term (both said at the table, not documented).
+  Next dates: Dec. 1 and Dec. 15.
+
+### Dec. 1 (about 78 min): new district financial package, two options
+
+District (superintendent, 1:08 to 1:17), Option 1:
+- Unit A year 1: "2% for those on-step, 2.5% for those at top step," all advance one step, double step
+  removed, longevity grievance withdrawn. No mid-year split was mentioned. Same total as the old
+  1.5% + 0.5% (2.25% + 0.25% top), but all of it lands at the start of the year.
+- Year 2: drop the first step and add a new top step "$1,750 above the current top step," then 2% on
+  step and 2.5% at the new top step (inclusive of the $1,750); all advance one step.
+- Year 3: 2.5% on step, 3% at top step; all advance one step. "We can't afford to eliminate all the
+  steps that you requested."
+- Unit B: "it's the same."
+- Paras: +$2.25/hr each year on schedules 2, 2A, 3 and 5; +2.25% on all other schedules; all advance
+  one step. The district called it "a total of 19% over 3 years," against about 50% for the union's
+  last para ask. The earlier district para offer was +$2/hr.
+- Parental leave in Option 1: all employees, partners included, can use accrued sick leave for up to
+  12 weeks of paid parental leave. The transcript doesn't say whether the earlier 6/9/12 weeks of
+  employer-paid leave stays in this option.
+
+District Option 2: same para terms. Parental leave as proposed June 3: the district pays the first two
+weeks for both partners, then accrued time, then the sick leave bank, up to 12 weeks, capped at
+$250,000 (the transcript places the cap here). To pay for it, the year-2 COLA for Units A and B is
+lowered. The new figure is on the handout, not spoken.
+
+Superintendent: the package is "everything in our capacity, leaving space for AFSCME," and the
+year-by-year cost is "far above inflation." The union gave no answer on the recording.
+
+Non-wage items agreed Dec. 1:
+- The union accepted the district's Sept. 17 FMLA counter, the nurses' lunch/workday language,
+  the June 3 bereavement/pregnancy-loss language, and the workers'-comp reimbursement increase.
+  It withdrew its required-training proposal.
+- The district accepted pre-K educators for special-ed paperwork days and retention of up to two
+  days while drawing from the sick leave bank. It counter-accepted the anti-discrimination language
+  (placed before Article 1). It still rejects the transit/Blue Bikes pass, the $20,000 BIPOC
+  allocation and the heat-index language.
+
+### Forecasting read (reasoning, not data)
+
+The district's Dec. 1 Option 1 raises the schedule increase to about 2.0% (year 1), about 2.0%
+plus a new top step worth about $1,750 (year 2), and 2.5-3.0% (year 3). That is above the Sept.
+offer (about 2.0% a year on step, 2.5% at top), mostly in year 3. Year 1 also costs more within
+FY2027 because the whole raise comes at the start of the year. Option 2 trades part of the year-2
+raise for paid parental leave capped at $250,000. The model's 3.7% school pay growth looks low for
+FY2029 if Option 1 is the settlement.

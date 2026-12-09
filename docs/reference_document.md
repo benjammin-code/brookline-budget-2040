@@ -124,7 +124,7 @@ retiree health, its largest remaining unfunded liability. Two of them
 together, pay and premiums both running high, would use up the room by about
 2033.
 
-Growth still matters, and Part 3 shows which kinds pay for themselves:
+Growth still matters, and Part 3 shows which kinds cover their costs:
 renovation, commercial space and higher-value homes do, while a typical new
 rental apartment roughly breaks even. But growth is the slow lever. Its value
 compounds over decades, which is the case for starting early rather than for
@@ -153,7 +153,7 @@ one. Making those choices visible is what it is for.
 - **Part 2: What actually happened, FY2005–2025.** Twenty years of
   revenue and spending, why costs outran the cap, and where growth did and
   did not happen.
-- **Part 3: What kind of growth pays for itself.** Not all construction
+- **Part 3: What kind of growth covers its costs.** Not all construction
   affects the Town's finances the same way, and the biggest single factor is
   not the one the debate usually turns on.
 - **Part 4: Where this leads, and what could change it.** A forecast
@@ -593,7 +593,7 @@ Three things follow.
 350,000 square feet of commercial space added $9.5 million a year of
 service cost, 5% of the increase. New homes add real costs; they are small
 next to inflation, debt service and staffing levels. Part 3 takes up whether
-they pay for themselves.
+they cover their costs.
 
 **About a third was Brookline's own choice.** Staffing levels, routine and
 voter-approved borrowing, retiree health prefunding, and pay and benefits
@@ -1078,7 +1078,7 @@ voters for anything.
 
 ---
 
-## Part 3: What kind of growth pays for itself
+## Part 3: What kind of growth covers its costs
 
 Part 2 showed that new growth has been carrying a substantial share of the
 load, and that more of it would have absorbed most of the override burden.
@@ -1288,7 +1288,7 @@ Everything so far has been about categories, rental against ownership,
 new against renovated. Residents and Town Meeting Members do not vote on
 categories. They vote on a specific building, on a specific street, with a
 specific unit mix, and the question in the room is always the same one:
-*does this one pay for itself?*
+*does this one cover its costs?*
 
 That question has an answer, and it is simple enough to work out on the
 back of an envelope. This section sets the test out so it can be applied
@@ -1385,7 +1385,7 @@ by FY2040.
 {{chart:unit-breakeven}}
 
 Read the chart by finding a home's assessed value on the bottom axis and its
-expected children on the side. Below the solid line it pays its way when it
+expected children on the side. Below the solid line it covers its costs when it
 opens; below the dashed line it still does in FY2040. Three things stand
 out.
 
@@ -1410,7 +1410,7 @@ At 0.11 children, a $430,000 home here would come out about $1,700 a year
 ahead when it opens. Which figure fits a given building depends on its
 bedroom mix and who lives in it, the input the test is built around.
 
-**Ownership homes pay their way with room to spare.** An average condominium
+**Ownership homes cover their costs with room to spare.** An average condominium
 covers up to 0.68 children when it opens and 0.55 by FY2040, more than any
 of Brookline's recent developments produces. At the forecast's 0.244 it
 nets about **$7,200 a year**, rising to about $8,600.

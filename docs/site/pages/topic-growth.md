@@ -1,18 +1,18 @@
 ---
 slug: topic-growth
 path: forecast/topics/growth
-title: Growth: when a new home pays for itself
+title: Growth: when a new home covers its costs
 layer: topic
 guide: growth
 question: When does a new home, or new commercial space, add more tax than it costs the Town?
-answer: Schools are most of the cost of growth, so a home pays its way when its value is high enough for the children it is likely to bring. A typical new Brookline home pays a little more than its costs under the usual estimate, and pays well if its children fill seats the schools already have; commercial space adds tax with little added cost.
+answer: Schools are most of the cost of growth, so a home covers its costs when its value is high enough for the children it is likely to bring. A typical new Brookline home brings in a little more than its costs under the usual estimate, and well more if its children fill seats the schools already have; commercial space adds tax with little added cost.
 summary:
 - Schools are most of the cost of growth, so what matters is how many school-age children a project adds and what it is worth, not how much gets built.
 - Tenure matters too: converting an existing apartment building to condominiums raised its assessed value by about four-fifths; for a new building the difference is probably nearer a fifth.
-- A simple breakeven test, children per home against value per home, tells whether a specific building pays for itself; a typical new Brookline home pays a little more than its costs, and an apartment in a large building roughly breaks even.
+- A simple breakeven test, children per home against value per home, tells whether a specific building covers its costs; a typical new Brookline home brings in a little more than its costs, and an apartment in a large building roughly breaks even.
 - Police and fire staffing has not grown with homes, so the Town-services cost of a new home is modest.
 related: topic-growth-value, new-homes, topic-schools, budget-to-2040
-updated: 2026-10-14
+updated: 2026-12-09
 ---
 
 This is the technical companion to [New homes and Brookline's budget](@new-homes) and [Will
@@ -223,7 +223,7 @@ Everything so far has been about categories, rental against ownership,
 new against renovated. Residents and Town Meeting Members do not vote on
 categories. They vote on a specific building, on a specific street, with a
 specific unit mix, and the question in the room is always the same one:
-*does this one pay for itself?*
+*does this one cover its costs?*
 
 That question has an answer, and it is simple enough to work out on the
 back of an envelope. This section sets the test out so it can be applied
@@ -278,8 +278,7 @@ Three inputs, all of which are published:
   of the two is right is a real and unsettled question, and the caveats at the end of
   this page take it up properly.
 
-The residential tax rate is **1.024%** for FY2026; the FY2027 rate is set in
-December 2026.
+The residential tax rate is **1.071%** for FY2027 ($10.71 per $1,000), up from 1.024% in FY2026.
 
 ### Brookline's own numbers, plugged in
 
@@ -288,28 +287,28 @@ projection, the test gives this:
 
 | Unit type | Tax revenue | Breakeven at {{fact:student_cost}}/pupil | at the full average |
 |---|---|---|---|
-| Condominium | $12,042 | **0.66** children/unit | 0.38 |
-| New construction, mean ($794,300) | $8,134 | **0.43** | 0.25 |
-| Apartment, 4–8 units | $6,890 | **0.36** | 0.21 |
-| Apartment, 9+ units | $4,447 | **0.21** | 0.12 |
+| Condominium | $12,594 | **0.69** children/unit | 0.40 |
+| New construction, mean ($794,300) | $8,507 | **0.45** | 0.26 |
+| Apartment, 4–8 units | $7,206 | **0.37** | 0.22 |
+| Apartment, 9+ units | $4,651 | **0.22** | 0.13 |
 
 That first column compares different buildings, so it mixes tenure with
 everything else that separates Brookline's condominiums from its apartment
 buildings. For one new building built either way, the tenure evidence above points to a
-smaller effect. A rental building worth $548,418 a unit breaks even at **0.28** children per unit when it
+smaller effect. A rental building worth $548,418 a unit breaks even at **0.30** children per unit when it
 opens. Built as condominiums at the Assessor's 20% premium, it would break
-even at **0.35**; at the 80% premium older buildings show on conversion,
-**0.55**.
+even at **0.36**; at the 80% premium older buildings show on conversion,
+**0.57**.
 
 **This reproduces the Town's own figure independently, which is worth
 saying.** The ERSC's own fiscal-impact appendix (March 2026) puts the
 breakevens at about **0.21 children per unit as rental** and **0.66 as
 for-sale condominium**. Rebuilding the calculation from Brookline's
 assessment roll and the forecast's own cost estimates, without using their
-result, gives **0.21** and **0.66**. Two routes to the same pair of numbers
-means the finding is not an artefact of either method. The two differ in the
+result, gives **0.21** and **0.66** at the FY2026 tax rate the ERSC used. Two routes to the same
+pair of numbers means the finding is not an artefact of either method. The two differ in the
 residential exemption and the precise value and cost basis each uses, so the
-exact match is partly a matter of rounding.
+exact match is partly a matter of rounding. At the FY2027 rate the pair is 0.22 and 0.69.
 
 ### The same test, fifteen years on
 
@@ -325,17 +324,17 @@ by FY2040.
 {{chart:unit-breakeven}}
 
 Read the chart by finding a home's assessed value on the bottom axis and its
-expected children on the side. Below the solid line it pays its way when it
+expected children on the side. Below the solid line it covers its costs when it
 opens; below the dashed line it still does in FY2040. Three things stand
 out.
 
-**A typical new home in Brookline about pays its way.** The homes the forecast
+**A typical new home in Brookline about covers its costs.** The homes the forecast
 adds are the kind Brookline has been building: mostly rental apartments, with
 some condominiums, adding about {{fact:homes_value}} of assessed value each.
 With the forecast's 0.244 children per home, such a home comes out about
-**$1,000 a year ahead** when it opens and about **even** by FY2040. An
-apartment in a large building, at about $434,000, comes out about **$500
-short**. A home needs to be worth about **$485,000** to cover 0.244 children
+**$1,300 a year ahead** when it opens and about **even** by FY2040. An
+apartment in a large building, at about $434,000, comes out about **$400
+short**. A home needs to be worth about **$468,000** to cover 0.244 children
 in FY2027. That is close enough to zero that the answer for any specific
 building depends on its value and who lives in it, which is the point of the
 test.
@@ -352,10 +351,10 @@ building, about $434,000. At 0.11 children, that apartment would come out
 about $1,700 a year ahead when it opens. Which figure fits a given building depends on its
 bedroom mix and who lives in it, the input the test is built around.
 
-**Ownership homes pay their way with room to spare.** An average condominium
-covers up to 0.66 children when it opens and 0.53 by FY2040, more than any
+**Ownership homes cover their costs with room to spare.** An average condominium
+covers up to 0.69 children when it opens and 0.55 by FY2040, more than any
 of Brookline's recent developments produces. At the forecast's 0.244 it
-nets about **$7,100 a year**, rising to about $8,300.
+nets about **$7,600 a year**, rising to about $9,000.
 
 **The test charges each new home for its own students; the town as a whole
 looks different.** Brookline's enrollment is shaped far more by falling
@@ -385,13 +384,13 @@ the range (breakeven children per home, when it opens and in FY2040):
 
 | If instead | Apartment, 9+ units | Condominium |
 |---|---|---|
-| Base case | 0.21 → 0.17 | 0.66 → 0.53 |
-| Student cost at the full average, grown 3% a year | 0.12 → 0.11 | 0.38 → 0.36 |
-| Student cost grows 5% a year (school pay at the School Department's forecast) | 0.21 → 0.15 | 0.66 → 0.48 |
-| Student cost grows 3% a year (pay and premiums at target) | 0.21 → 0.20 | 0.66 → 0.62 |
-| Town services at RKG's $1,109 a home, before benefits like the $660 | 0.18 → 0.14 | 0.63 → 0.50 |
-| Town services at $230 a home | 0.25 → 0.20 | 0.70 → 0.56 |
-| Tax 10% lower (for example, the residential exemption) | 0.19 → 0.15 | 0.59 → 0.48 |
+| Base case | 0.22 → 0.18 | 0.69 → 0.55 |
+| Student cost at the full average, grown 3% a year | 0.13 → 0.12 | 0.40 → 0.38 |
+| Student cost grows 5% a year (school pay at the School Department's forecast) | 0.22 → 0.16 | 0.69 → 0.50 |
+| Student cost grows 3% a year (pay and premiums at target) | 0.22 → 0.21 | 0.69 → 0.65 |
+| Town services at RKG's $1,109 a home, before benefits like the $660 | 0.19 → 0.15 | 0.66 → 0.52 |
+| Town services at $230 a home | 0.26 → 0.21 | 0.72 → 0.58 |
+| Tax 10% lower (for example, the residential exemption) | 0.20 → 0.16 | 0.62 → 0.49 |
 
 The cost of a student is the assumption that matters. Whether it is the
 marginal or the average cost moves the rental breakeven by almost half; how
@@ -402,11 +401,11 @@ figure, the one most argued over, moves it by about 0.03 either way.
 
 | Home | Assessed value | Breakeven children, FY2027 | FY2040 | Net at 0.244 children, FY2027 |
 |---|---|---|---|---|
-| Condominium, average | $1,175,950 | 0.66 | 0.53 | +$7,068 |
-| New construction, mean | $794,300 | 0.43 | 0.34 | +$3,160 |
-| Apartment, 4–8 units | $672,850 | 0.36 | 0.28 | +$1,916 |
-| Apartment, 9+ units | $434,283 | 0.21 | 0.17 | −$527 |
-| Typical forecast home (apartments and condominiums) | $585,000 | 0.30 | 0.24 | +$1,017 |
+| Condominium, average | $1,175,950 | 0.69 | 0.55 | +$7,587 |
+| New construction, mean | $794,300 | 0.45 | 0.36 | +$3,499 |
+| Apartment, 4–8 units | $672,850 | 0.37 | 0.30 | +$2,199 |
+| Apartment, 9+ units | $434,283 | 0.22 | 0.18 | −$356 |
+| Typical forecast home (apartments and condominiums) | $585,000 | 0.32 | 0.25 | +$1,258 |
 
 ### What to put in for children per unit
 
@@ -494,8 +493,8 @@ has to add a classroom, a teacher, or eventually a building.
 
 Which means the honest answer is that the correct cost basis *changes with
 scale*, and no single number is right for every question. The consequence
-is concrete: at the marginal cost, rental apartments break even at 0.21
-children per unit; at the average cost, at **0.12**, below what the
+is concrete: at the marginal cost, rental apartments break even at 0.22
+children per unit; at the average cost, at **0.13**, below what the
 Town's own model assumes a typical unit produces. Under one defensible
 assumption most rental projects roughly cover their costs; under the other,
 most do not. This page does not resolve that, and any analysis that
